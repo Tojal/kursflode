@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-03T21:10:58+00:00",
+ "hamtad": "2026-12-04T05:09:03+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -361,12 +361,16 @@
   },
   "VOLV-A.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-03",
-   "stangning": 344.0,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 336.6,
-   "forandring_pct": 2.2,
+   "datum": "2026-12-02",
+   "stangning": 336.6,
+   "foregaende_datum": "2026-12-01",
+   "foregaende_stangning": 331.6,
+   "forandring_pct": 1.51,
    "historik": [
+    {
+     "datum": "2026-11-19",
+     "stangning": 320.8
+    },
     {
      "datum": "2026-11-20",
      "stangning": 314.0
@@ -402,22 +406,22 @@
     {
      "datum": "2026-12-02",
      "stangning": 336.6
-    },
-    {
-     "datum": "2026-12-03",
-     "stangning": 344.0
     }
    ],
    "namn": "Volvo A"
   },
   "VOLV-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-03",
-   "stangning": 343.5,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 336.0,
-   "forandring_pct": 2.23,
+   "datum": "2026-12-02",
+   "stangning": 336.0,
+   "foregaende_datum": "2026-12-01",
+   "foregaende_stangning": 331.4,
+   "forandring_pct": 1.39,
    "historik": [
+    {
+     "datum": "2026-11-19",
+     "stangning": 320.2
+    },
     {
      "datum": "2026-11-20",
      "stangning": 313.7
@@ -453,22 +457,22 @@
     {
      "datum": "2026-12-02",
      "stangning": 336.0
-    },
-    {
-     "datum": "2026-12-03",
-     "stangning": 343.5
     }
    ],
    "namn": "Volvo B"
   },
   "VOLCAR-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-03",
-   "stangning": 9.43,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 9.79,
-   "forandring_pct": -3.68,
+   "datum": "2026-12-02",
+   "stangning": 9.79,
+   "foregaende_datum": "2026-12-01",
+   "foregaende_stangning": 9.874,
+   "forandring_pct": -0.85,
    "historik": [
+    {
+     "datum": "2026-11-19",
+     "stangning": 10.6
+    },
     {
      "datum": "2026-11-20",
      "stangning": 10.205
@@ -504,22 +508,22 @@
     {
      "datum": "2026-12-02",
      "stangning": 9.79
-    },
-    {
-     "datum": "2026-12-03",
-     "stangning": 9.43
     }
    ],
    "namn": "Volvo Cars"
   },
   "NOVO-B.CO": {
    "valuta": "DKK",
-   "datum": "2026-12-03",
-   "stangning": 288.1,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 283.45,
-   "forandring_pct": 1.64,
+   "datum": "2026-12-02",
+   "stangning": 283.45,
+   "foregaende_datum": "2026-12-01",
+   "foregaende_stangning": 284.4,
+   "forandring_pct": -0.33,
    "historik": [
+    {
+     "datum": "2026-11-19",
+     "stangning": 265.15
+    },
     {
      "datum": "2026-11-20",
      "stangning": 264.5
@@ -555,10 +559,6 @@
     {
      "datum": "2026-12-02",
      "stangning": 283.45
-    },
-    {
-     "datum": "2026-12-03",
-     "stangning": 288.1
     }
    ],
    "namn": "Novo Nordisk B"
@@ -566,7 +566,7 @@
   "^OMX": {
    "valuta": "SEK",
    "datum": "2026-12-03",
-   "stangning": 3362.4783,
+   "stangning": 3362.48,
    "foregaende_datum": "2026-12-02",
    "foregaende_stangning": 3335.3101,
    "forandring_pct": 0.81,
@@ -609,23 +609,19 @@
     },
     {
      "datum": "2026-12-03",
-     "stangning": 3362.4783
+     "stangning": 3362.48
     }
    ],
    "namn": "OMXS30"
   },
   "USDSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-03",
-   "stangning": 10.3521,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 10.3092,
-   "forandring_pct": 0.42,
+   "datum": "2026-12-04",
+   "stangning": 10.3644,
+   "foregaende_datum": "2026-12-03",
+   "foregaende_stangning": 10.3178,
+   "forandring_pct": 0.45,
    "historik": [
-    {
-     "datum": "2026-11-20",
-     "stangning": 10.1957
-    },
     {
      "datum": "2026-11-23",
      "stangning": 10.2245
@@ -660,23 +656,23 @@
     },
     {
      "datum": "2026-12-03",
-     "stangning": 10.3521
+     "stangning": 10.3178
+    },
+    {
+     "datum": "2026-12-04",
+     "stangning": 10.3644
     }
    ],
    "namn": "USD/SEK"
   },
   "DKKSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-03",
-   "stangning": 1.496,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 1.4979,
-   "forandring_pct": -0.13,
+   "datum": "2026-12-04",
+   "stangning": 1.4971,
+   "foregaende_datum": "2026-12-03",
+   "foregaende_stangning": 1.4972,
+   "forandring_pct": -0.01,
    "historik": [
-    {
-     "datum": "2026-11-20",
-     "stangning": 1.4963
-    },
     {
      "datum": "2026-11-23",
      "stangning": 1.5009
@@ -711,7 +707,11 @@
     },
     {
      "datum": "2026-12-03",
-     "stangning": 1.496
+     "stangning": 1.4972
+    },
+    {
+     "datum": "2026-12-04",
+     "stangning": 1.4971
     }
    ],
    "namn": "DKK/SEK"
@@ -782,9 +782,9 @@
    ]
   },
   "Spiltan Aktiefond Investmentbolag": {
-   "datum": "2026-12-02",
-   "nav": 1033.36,
-   "forandring_pct": 0.87,
+   "datum": "2026-12-03",
+   "nav": 1038.47,
+   "forandring_pct": 0.49,
    "avanza_id": 325406,
    "historik": [
     {
@@ -846,6 +846,11 @@
      "datum": "2026-12-02",
      "nav": 1033.36,
      "forandring_pct": 0.87
+    },
+    {
+     "datum": "2026-12-03",
+     "nav": 1038.47,
+     "forandring_pct": 0.49
     }
    ]
   }
@@ -928,42 +933,6 @@
    "instrument": "Volvo A",
    "symbol": "VOLV-A.ST",
    "typ": "Nyhet",
-   "datum": "2026-11-30",
-   "rubrik": "Volvo Cars (OM:VOLCAR B) Stock Could Be A Bargain Despite An 86% Slump",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/volvo-cars-om-volcar-b-121333587.html",
-   "kalla": "Simply Wall St."
-  },
-  {
-   "instrument": "Volvo A",
-   "symbol": "VOLV-A.ST",
-   "typ": "Nyhet",
-   "datum": "2026-11-30",
-   "rubrik": "Congress's 'permanent' Chinese car ban has an expiration date",
-   "lank": "https://www.thestreet.com/automotive/congresss-permanent-chinese-car-ban-has-an-expiration-date",
-   "kalla": "TheStreet"
-  },
-  {
-   "instrument": "Volvo B",
-   "symbol": "VOLV-B.ST",
-   "typ": "Nyhet",
-   "datum": "2026-11-30",
-   "rubrik": "Volvo Cars (OM:VOLCAR B) Stock Could Be A Bargain Despite An 86% Slump",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/volvo-cars-om-volcar-b-121333587.html",
-   "kalla": "Simply Wall St."
-  },
-  {
-   "instrument": "Volvo B",
-   "symbol": "VOLV-B.ST",
-   "typ": "Nyhet",
-   "datum": "2026-11-30",
-   "rubrik": "Congress's 'permanent' Chinese car ban has an expiration date",
-   "lank": "https://www.thestreet.com/automotive/congresss-permanent-chinese-car-ban-has-an-expiration-date",
-   "kalla": "TheStreet"
-  },
-  {
-   "instrument": "Volvo A",
-   "symbol": "VOLV-A.ST",
-   "typ": "Nyhet",
    "datum": "2026-12-02",
    "rubrik": "Volvo Car Sales Drop as Weakness in China, U.S. Persists",
    "lank": "https://www.wsj.com/business/autos/volvo-car-sales-drop-as-weakness-in-china-u-s-persists-e9b6499c?siteid=yhoof2&yptr=yahoo",
@@ -1019,17 +988,8 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-03",
-   "rubrik": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-   "lank": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-03",
-   "rubrik": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-   "lank": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+   "rubrik": "Nvidia admits its chips reach China: What that costs shareholders",
+   "lank": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
    "kalla": "Yahoo Finance Video"
   },
   {
@@ -1037,9 +997,18 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-03",
-   "rubrik": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
-   "lank": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
-   "kalla": "Yahoo Finance"
+   "rubrik": "Why Trump is backing away from being Jensen Huang's political shield",
+   "lank": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-03",
+   "rubrik": "What to make of Jensen Huang's admission on Chinese smuggling",
+   "lank": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "Polestar",
@@ -1055,8 +1024,8 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-03",
-   "rubrik": "Tesla and SpaceX could merge by Christmas: Report",
-   "lank": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html",
+   "rubrik": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+   "lank": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
    "kalla": "Yahoo Finance"
   },
   {
@@ -1064,22 +1033,13 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-03",
-   "rubrik": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
-   "lank": "https://finance.yahoo.com/video/tesla-shareholder-meeting-will-elon-musk-discuss-spacex-merger-144132288.html",
+   "rubrik": "Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’",
+   "lank": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html",
    "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-03",
-   "rubrik": "Rocket Lab Stock Is Down Over 60% From Its Peak, but Customers Are Paying More to Wait in Line",
-   "lank": "https://www.fool.com/investing/2026/12/03/rocket-lab-stock-is-down-over-60-from-its-peak-but-customers-are-paying-more-to-wait-in-line/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-03",
    "rubrik": "Tesla and SpaceX could merge by Christmas: Report",
@@ -1091,8 +1051,8 @@
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-03",
-   "rubrik": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-   "lank": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+   "rubrik": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
+   "lank": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
    "kalla": "Yahoo Finance Video"
   },
   {
@@ -1100,9 +1060,18 @@
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-03",
-   "rubrik": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html",
+   "rubrik": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+   "lank": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
    "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-03",
+   "rubrik": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
+   "lank": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "AMD",
@@ -1112,24 +1081,6 @@
    "rubrik": "Jensen's rough Senate hearing: What it means for Nvidia stock",
    "lank": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
    "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-03",
-   "rubrik": "Wall Street ends mixed after US senators grill Nvidia CEO",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-   "kalla": "Reuters"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-03",
-   "rubrik": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-   "kalla": "Simply Wall St."
   },
   {
    "instrument": "Volvo Cars",
@@ -1154,27 +1105,45 @@
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
    "datum": "2026-12-03",
-   "rubrik": "Novo Nordisk (NVO) Stock Could Be Undervalued Despite Its 55% Slump",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-nvo-stock-could-201205355.html",
+   "rubrik": "Stocks to Watch Recap: Strategy, Coinbase, Nvidia, Palo Alto",
+   "lank": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/stocks-to-watch-nvidia-strategy-palo-alto-v5wKPENh4o85mt3a71mB?siteid=yhoof2&yptr=yahoo",
+   "kalla": "The Wall Street Journal"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-03",
+   "rubrik": "Novo Nordisk (NVO) After The Downgrade Is The Obesity Story Still Mispriced",
+   "lank": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-nvo-downgrade-obesity-220946056.html",
    "kalla": "Simply Wall St."
   },
   {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
+   "instrument": "AMD",
+   "symbol": "AMD",
    "typ": "Nyhet",
-   "datum": "2026-12-03",
-   "rubrik": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy?",
-   "lank": "https://247wallst.com/investing/2026/12/03/novo-nordisk-stock-is-72-below-its-record-does-the-new-ozempic-pill-make-it-a-buy/",
-   "kalla": "24/7 Wall St."
+   "datum": "2026-12-04",
+   "rubrik": "Asian Stocks Fall as Investors Weigh Nvidia Testimony",
+   "lank": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?siteid=yhoof2&yptr=yahoo",
+   "kalla": "The Wall Street Journal"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-04",
+   "rubrik": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear",
+   "lank": "https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html",
+   "kalla": "Reuters"
   },
   {
    "instrument": "Novo Nordisk B",
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
-   "datum": "2026-12-03",
-   "rubrik": "FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad",
-   "lank": "https://www.investors.com/news/technology/novo-stock-ozempic-pill-high-dose/?src=A00220&yptr=yahoo",
-   "kalla": "Investor's Business Daily"
+   "datum": "2026-12-04",
+   "rubrik": "Prediction: Novo Stock Will Be Worth This Much by 2030",
+   "lank": "https://www.fool.com/investing/2026/12/03/prediction-novo-stock-will-be-worth-this-much-by-2030/",
+   "kalla": "Motley Fool"
   }
  ]
 }
