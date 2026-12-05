@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-05T03:04:00+00:00",
+ "hamtad": "2026-12-05T13:14:50+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -361,16 +361,12 @@
   },
   "VOLV-A.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-03",
-   "stangning": 344.0,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 336.6,
-   "forandring_pct": 2.2,
+   "datum": "2026-12-04",
+   "stangning": 345.8,
+   "foregaende_datum": "2026-12-03",
+   "foregaende_stangning": 344.0,
+   "forandring_pct": 0.52,
    "historik": [
-    {
-     "datum": "2026-11-20",
-     "stangning": 314.0
-    },
     {
      "datum": "2026-11-23",
      "stangning": 321.4
@@ -406,22 +402,22 @@
     {
      "datum": "2026-12-03",
      "stangning": 344.0
+    },
+    {
+     "datum": "2026-12-04",
+     "stangning": 345.8
     }
    ],
    "namn": "Volvo A"
   },
   "VOLV-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-03",
-   "stangning": 343.5,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 336.0,
-   "forandring_pct": 2.23,
+   "datum": "2026-12-04",
+   "stangning": 345.3,
+   "foregaende_datum": "2026-12-03",
+   "foregaende_stangning": 343.5,
+   "forandring_pct": 0.52,
    "historik": [
-    {
-     "datum": "2026-11-20",
-     "stangning": 313.7
-    },
     {
      "datum": "2026-11-23",
      "stangning": 321.0
@@ -457,22 +453,22 @@
     {
      "datum": "2026-12-03",
      "stangning": 343.5
+    },
+    {
+     "datum": "2026-12-04",
+     "stangning": 345.3
     }
    ],
    "namn": "Volvo B"
   },
   "VOLCAR-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-03",
-   "stangning": 9.43,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 9.79,
-   "forandring_pct": -3.68,
+   "datum": "2026-12-04",
+   "stangning": 9.548,
+   "foregaende_datum": "2026-12-03",
+   "foregaende_stangning": 9.43,
+   "forandring_pct": 1.25,
    "historik": [
-    {
-     "datum": "2026-11-20",
-     "stangning": 10.205
-    },
     {
      "datum": "2026-11-23",
      "stangning": 10.405
@@ -508,22 +504,22 @@
     {
      "datum": "2026-12-03",
      "stangning": 9.43
+    },
+    {
+     "datum": "2026-12-04",
+     "stangning": 9.548
     }
    ],
    "namn": "Volvo Cars"
   },
   "NOVO-B.CO": {
    "valuta": "DKK",
-   "datum": "2026-12-03",
-   "stangning": 288.1,
-   "foregaende_datum": "2026-12-02",
-   "foregaende_stangning": 283.45,
-   "forandring_pct": 1.64,
+   "datum": "2026-12-04",
+   "stangning": 286.2,
+   "foregaende_datum": "2026-12-03",
+   "foregaende_stangning": 288.1,
+   "forandring_pct": -0.66,
    "historik": [
-    {
-     "datum": "2026-11-20",
-     "stangning": 264.5
-    },
     {
      "datum": "2026-11-23",
      "stangning": 266.35
@@ -559,6 +555,10 @@
     {
      "datum": "2026-12-03",
      "stangning": 288.1
+    },
+    {
+     "datum": "2026-12-04",
+     "stangning": 286.2
     }
    ],
    "namn": "Novo Nordisk B"
@@ -1039,15 +1039,6 @@
    "kalla": "TipRanks"
   },
   {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "Could This Beaten-Down Space Stock Set You Up for Life?",
-   "lank": "https://www.fool.com/investing/2026/12/04/could-this-beaten-down-space-stock-set-you-up-for-life/",
-   "kalla": "Motley Fool"
-  },
-  {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
@@ -1057,69 +1048,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
-   "lank": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "What a combined Tesla and SpaceX would look like in one chart",
-   "lank": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "What is SpaceX's Starmind, Elon Musk's plan to put data centers in space?",
-   "lank": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "Tesla shareholders are still waiting for answers about a SpaceX merger",
-   "lank": "https://finance.yahoo.com/video/tesla-shareholders-are-still-waiting-for-answers-about-a-spacex-merger-145030591.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "What a combined Tesla and SpaceX would look like in one chart",
-   "lank": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-   "lank": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1127,24 +1055,6 @@
    "rubrik": "OpenAI's miss exposes the AI trade's concentration problem",
    "lank": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
    "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
-   "kalla": "TipRanks"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
-   "lank": "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/",
-   "kalla": "Motley Fool"
   },
   {
    "instrument": "Novo Nordisk B",
@@ -1165,13 +1075,13 @@
    "kalla": "TIKR"
   },
   {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-04",
-   "rubrik": "Eli Lilly Stock Trades Above 50- and 200-Day SMAs: Buy, Sell or Hold?",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stock-trades-above-110600421.html",
-   "kalla": "Zacks"
+   "datum": "2026-12-05",
+   "rubrik": "My 5 Boldest Predictions for Space Stocks in 2027",
+   "lank": "https://www.fool.com/investing/2026/12/05/my-5-boldest-predictions-for-space-stocks-in-2027/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "NVIDIA",
@@ -1181,6 +1091,96 @@
    "rubrik": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
    "lank": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
    "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+   "lank": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "Tesla Says Terafab Will Produce “1 Million Wafers a Month” After 2032. First Comes the Capex Bill",
+   "lank": "https://www.tikr.com/blog/tesla-says-terafab-will-produce-1-million-wafers-a-month-after-2032-first-comes-the-capex-bill?ref=yahoofinance&tlnk=yf-261205-gcxc52m6",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "Only SpaceX Has Permission to Launch 1 Million Satellites -- and Only SpaceX Can",
+   "lank": "https://www.fool.com/investing/2026/12/05/spacex-permission-1-million-satellites-only-spacex-can/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "My 5 Boldest Predictions for Space Stocks in 2027",
+   "lank": "https://www.fool.com/investing/2026/12/05/my-5-boldest-predictions-for-space-stocks-in-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "Tesla Says Terafab Will Produce “1 Million Wafers a Month” After 2032. First Comes the Capex Bill",
+   "lank": "https://www.tikr.com/blog/tesla-says-terafab-will-produce-1-million-wafers-a-month-after-2032-first-comes-the-capex-bill?ref=yahoofinance&tlnk=yf-261205-gcxc52m6",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "Musk Says “Memory Bandwidth Is a Constraint” for Tesla’s Next AI Chip. That’s Good News for Micron",
+   "lank": "https://www.tikr.com/blog/musk-says-memory-bandwidth-is-a-constraint-for-teslas-next-ai-chip-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261205-r9c7w36f",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here’s What That Means for Alphabet",
+   "lank": "https://www.tikr.com/blog/waymo-shareholders-may-get-to-sell-at-a-140-billion-valuation-heres-what-that-means-for-alphabet?ref=yahoofinance&tlnk=yf-261205-r3v26mwx",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
+   "lank": "https://247wallst.com/investing/2026/12/05/trump-said-365-billion-tsmc-says-its-arizona-investment-is-still-265-billion/",
+   "kalla": "24/7 Wall St."
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed",
+   "lank": "https://www.tikr.com/blog/senator-mark-warner-calls-nvidia-the-central-bank-of-ai-finance-heres-what-it-has-guaranteed?ref=yahoofinance&tlnk=yf-261205-6vj5mj3w",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-05",
+   "rubrik": "Novo Nordisk’s Wegovy Pill Is Changing the Mix of Its Obesity Sales",
+   "lank": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-wegovy-pill-changing-125826983.html",
+   "kalla": "Insider Monkey"
   }
  ]
 }
