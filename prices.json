@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-12T11:29:40+00:00",
+ "hamtad": "2026-12-12T19:32:10+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -1008,51 +1008,6 @@
    "kalla": "Motley Fool"
   },
   {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-11",
-   "rubrik": "AST SpaceMobile Is Down 28% in a Month and 67% This Year as Launch Delays Weigh. What Will It Take to Get ASTS Stock Back to $30?",
-   "lank": "https://247wallst.com/investing/2026/12/11/ast-spacemobile-is-down-28-in-a-month-and-67-this-year-as-launch-delays-weigh-what-will-it-take-to-get-asts-stock-back-to-30/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-11",
-   "rubrik": "Anthropic is winning as cracks emerge in the AI boom",
-   "lank": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-11",
-   "rubrik": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html",
-   "kalla": "Simply Wall St."
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-11",
-   "rubrik": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
-   "lank": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-11",
-   "rubrik": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside",
-   "lank": "https://www.tikr.com/blog/chip-earnings-estimates-are-just-too-high-for-2027-per-a-closing-bell-guest-nvidia-and-amd-have-more-downside?ref=yahoofinance&tlnk=yf-261211-43qg7f24",
-   "kalla": "TIKR"
-  },
-  {
    "instrument": "Volvo A",
    "symbol": "VOLV-A.ST",
    "typ": "Nyhet",
@@ -1089,22 +1044,13 @@
    "kalla": "GuruFocus.com"
   },
   {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-11",
-   "rubrik": "Hims & Hers Just Hit a New 52-Week Low, Down 13% in a Week. Is the Selling Overdone?",
-   "lank": "https://www.tikr.com/blog/hims-hers-just-hit-a-new-52-week-low-down-13-in-a-week-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261211-6r2893m7",
+   "datum": "2026-12-12",
+   "rubrik": "AST SpaceMobile Slips 4% Despite AT&T Handoff Win, Now Down 67% in 2026",
+   "lank": "https://www.tikr.com/blog/ast-spacemobile-slips-4-despite-att-handoff-win-now-down-67-in-2026?ref=yahoofinance&tlnk=yf-261212-cp6gwmvp",
    "kalla": "TIKR"
-  },
-  {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-11",
-   "rubrik": "A $260 Million Reason Why Novo Nordisk Stock Is Rising Today",
-   "lank": "https://finance.yahoo.com/healthcare/articles/260-million-reason-why-novo-163102424.html",
-   "kalla": "GuruFocus.com"
   },
   {
    "instrument": "AST SpaceMobile",
@@ -1120,8 +1066,17 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-12",
-   "rubrik": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
-   "lank": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/",
+   "rubrik": "The stock market is losing its most important asset. Investors should be worried.",
+   "lank": "https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-12",
+   "rubrik": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
+   "lank": "https://www.fool.com/investing/2026/12/12/not-nvidia-not-micron-the-ai-chip-stock-i-m-buying-on-the-dip-heading-into-2027/",
    "kalla": "Motley Fool"
   },
   {
@@ -1129,17 +1084,8 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-12",
-   "rubrik": "Should You Buy Mastercard Stock With $10,000 in December?",
-   "lank": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-12",
-   "rubrik": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
-   "lank": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2",
+   "rubrik": "Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right?",
+   "lank": "https://www.tikr.com/blog/nvidia-at-130-is-still-wildly-overpriced-per-george-noble-its-forward-p-e-disagrees-whos-right?ref=yahoofinance&tlnk=yf-261212-v2jfwrwp",
    "kalla": "TIKR"
   },
   {
@@ -1147,8 +1093,8 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-12",
-   "rubrik": "AST SpaceMobile Is Down 67% in 2026. Is It Time to Sell, or Load Up?",
-   "lank": "https://www.tikr.com/blog/ast-spacemobile-is-down-67-in-2026-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261212-mwrf39w5",
+   "rubrik": "“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End",
+   "lank": "https://www.tikr.com/blog/the-bid-that-carried-this-stock-for-six-weeks-is-gone-tesla-sinks-11-in-a-month-as-spacex-talks-end?ref=yahoofinance&tlnk=yf-261212-6w225rw4",
    "kalla": "TIKR"
   },
   {
@@ -1156,17 +1102,17 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-12",
-   "rubrik": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-   "lank": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/",
+   "rubrik": "Prediction: $100 a Week Invested in SpaceX Stock Will Be Worth This Much in 10 Years",
+   "lank": "https://www.fool.com/investing/2026/12/12/prediction-100-a-week-invested-in-spacex-stock-will-be-worth-this-much-in-10-years/",
    "kalla": "Motley Fool"
   },
   {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-12",
-   "rubrik": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
-   "lank": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2",
+   "rubrik": "“Fake News”: Musk Attacks Merger Report. And Now Tesla’s Slide Has Shrunk the Gap That Killed the SpaceX Deal",
+   "lank": "https://www.tikr.com/blog/fake-news-musk-attacks-merger-report-and-now-teslas-slide-has-shrunk-the-gap-that-killed-the-spacex-deal?ref=yahoofinance&tlnk=yf-261212-m9xpmw58",
    "kalla": "TIKR"
   },
   {
@@ -1174,18 +1120,72 @@
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-12",
-   "rubrik": "Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html",
-   "kalla": "Benzinga"
+   "rubrik": "Billionaire Alan Howard’s Brevan Howard Reported a $13.6 Billion 13F Portfolio, and Options Make Up More Than Half of It",
+   "lank": "https://247wallst.com/investing/2026/12/12/billionaire-alan-howards-brevan-howard-reported-a-13-6-billion-13f-portfolio-and-options-make-up-more-than-half-of-it/",
+   "kalla": "24/7 Wall St."
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-12",
-   "rubrik": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-   "lank": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/",
+   "rubrik": "“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End",
+   "lank": "https://www.tikr.com/blog/the-bid-that-carried-this-stock-for-six-weeks-is-gone-tesla-sinks-11-in-a-month-as-spacex-talks-end?ref=yahoofinance&tlnk=yf-261212-6w225rw4",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-12",
+   "rubrik": "Is Tesla (TSLA) Building A $10 Billion Texas Solar And AI Hub?",
+   "lank": "https://finance.yahoo.com/energy/articles/tesla-tsla-building-10-billion-171702154.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-12",
+   "rubrik": "Forget Microsoft: AMD Has More to Lose if OpenAI Is “the WeWork of AI”",
+   "lank": "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-is-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261212-422487wr",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-12",
+   "rubrik": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
+   "lank": "https://www.fool.com/investing/2026/12/12/prediction-this-artificial-intelligence-ai-stock-will-beat-nvidia-and-amd-in-2027/",
    "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-12",
+   "rubrik": "Why AMD Could Be a Top AI Stock for 2027",
+   "lank": "https://www.fool.com/investing/2026/12/12/why-amd-could-be-top-ai-stock-for-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-12",
+   "rubrik": "Warren Buffett's 27-Year-Old Investing Rule Could Change How You View Eli Lilly and Novo Nordisk",
+   "lank": "https://www.fool.com/investing/2026/12/12/warren-buffetts-27-year-old-investing-rule-could-change-how-you-view-eli-lilly-and-novo-nordisk/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-12",
+   "rubrik": "MarketBeat Week in Review - 12/7 - 12/11",
+   "lank": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "kalla": "MarketBeat"
   }
  ]
 }
