@@ -19,6 +19,7 @@ SYMBOLS = {
     "SPCX": "SpaceX",
     "TSLA": "Tesla",
     "AMD": "AMD",
+    "ANT": "Anthropic",
     # Stockholm (SEK)
     "VOLV-A.ST": "Volvo A",
     "VOLV-B.ST": "Volvo B",
@@ -41,8 +42,71 @@ AVANZA_FUND_URL = "https://www.avanza.se/_api/fund-guide/guide/{}"
 
 HISTORY_DAYS = 10  # antal handelsdagar som sparas per instrument
 
-# Händelser hämtas bara för aktier (inte index eller valutor)
-NO_EVENTS = {"^OMX", "USDSEK=X", "DKKSEK=X"}
+# Händelser hämtas bara för aktier (inte index eller valutor).
+# Volvo A hoppas över: samma bolag som Volvo B, annars blir allt dubbelt.
+NO_EVENTS = {"^OMX", "USDSEK=X", "DKKSEK=X", "VOLV-A.ST"}
+
+# En nyhet tas bara med om rubriken nämner bolaget (filtrerar bort artiklar
+# om andra bolag som Yahoo kopplat till aktien). "utom" = ord som visar att
+# nyheten gäller ett annat bolag med liknande namn.
+NEWS_KEYWORDS = {
+    "ALVO": {"ord": ["alvotech"]},
+    "ASTS": {"ord": ["ast spacemobile", "asts"]},
+    "NVDA": {"ord": ["nvidia", "nvda", "jensen huang"]},
+    "PSNY": {"ord": ["polestar", "psny"]},
+    "SPCX": {"ord": ["spacex", "starlink", "starship"]},
+    "TSLA": {"ord": ["tesla", "tsla", "elon musk"]},
+    "AMD": {"ord": ["amd", "advanced micro", "lisa su"]},
+    "ANT": {"ord": ["anthropic", "claude"]},
+    "VOLV-B.ST": {"ord": ["volvo group", "ab volvo", "volvo truck",
+                          "volvo construction", "volvo penta", "volvo buses",
+                          "mack truck", "renault truck"]},
+    "VOLCAR-B.ST": {"ord": ["volvo"],
+                    "utom": ["volvo group", "ab volvo", "volvo truck",
+                             "volvo construction", "volvo penta", "volvo buses"]},
+    "NOVO-B.CO": {"ord": ["novo nordisk", "novo", "wegovy", "ozempic"]},
+}
+
+# Börsernas stängning (lokal tid). En dagsrad för i dag tas bara med när
+# börsen har stängt, annars blir en kurs mitt under dagen en "stängningskurs".
+from zoneinfo import ZoneInfo
+MARKETS = {
+    "US": (ZoneInfo("America/New_York"), (16, 0)),
+    ".ST": (ZoneInfo("Europe/Stockholm"), (17, 30)),
+    ".CO": (ZoneInfo("Europe/Copenhagen"), (17, 0)),
+    "^OMX": (ZoneInfo("Europe/Stockholm"), (17, 30)),
+}
+CLOSE_MARGIN_MIN = 20  # vänta så här länge efter stängning innan dagen räknas som klar
+
+
+def market_of(symbol):
+    if symbol.endswith("=X"):
+        return None  # valutor handlas dygnet runt; ingen spärr
+    if symbol == "^OMX":
+        return MARKETS["^OMX"]
+    for suffix in (".ST", ".CO"):
+        if symbol.endswith(suffix):
+            return MARKETS[suffix]
+    return MARKETS["US"]
+
+
+def day_is_closed(symbol, day_iso, now_utc):
+    """True om handelsdagen day_iso är avslutad för symbolens börs.
+
+    Tidig stängning i USA (t.ex. dagen efter Thanksgiving) fångas inte här,
+    men då är dagen ändå klar efter ordinarie stängningstid.
+    """
+    m = market_of(symbol)
+    if m is None:
+        return True
+    tz, (h, mi) = m
+    now_local = now_utc.astimezone(tz)
+    if day_iso < now_local.date().isoformat():
+        return True
+    if day_iso > now_local.date().isoformat():
+        return False
+    close = now_local.replace(hour=h, minute=mi, second=0, microsecond=0)
+    return (now_local - close).total_seconds() >= CLOSE_MARGIN_MIN * 60
 EVENT_DAYS_AHEAD = 90   # kommande rapporter/utdelningar så här långt fram
 NEWS_DAYS_BACK = 3      # nyheter så här många dagar bakåt
 NEWS_PER_STOCK = 3
@@ -58,7 +122,7 @@ def num(x):
     return round(x, 4)
 
 
-def fetch(symbol):
+def fetch(symbol, now_utc):
     t = yf.Ticker(symbol)
     df = t.history(period="1mo", interval="1d", auto_adjust=False)
     df = df.dropna(subset=["Close"])
@@ -67,8 +131,15 @@ def fetch(symbol):
 
     rows = [
         {"datum": idx.date().isoformat(), "stangning": num(r["Close"])}
-        for idx, r in df.tail(HISTORY_DAYS).iterrows()
+        for idx, r in df.iterrows()
     ]
+    # Ta bort dagens rad om börsen inte har stängt än (kursen är då inte slutkurs)
+    pagaende = None
+    if rows and not day_is_closed(symbol, rows[-1]["datum"], now_utc):
+        pagaende = rows.pop()
+    if not rows:
+        raise ValueError("ingen avslutad handelsdag")
+    rows = rows[-HISTORY_DAYS:]
     last, prev = rows[-1], (rows[-2] if len(rows) > 1 else None)
     change = None
     if prev and prev["stangning"]:
@@ -87,6 +158,8 @@ def fetch(symbol):
         "foregaende_datum": prev["datum"] if prev else None,
         "foregaende_stangning": prev["stangning"] if prev else None,
         "forandring_pct": change,
+        "slutkurs": True,                # bara avslutade handelsdagar finns med
+        "pagaende_datum": pagaende["datum"] if pagaende else None,
         "historik": rows,
     }
 
@@ -169,6 +242,21 @@ def fetch_events(symbol, name, today):
                      "datum": exdiv, "rubrik": "X-dag för utdelning (köp senast dagen innan)",
                      "lank": None, "kalla": "Yahoo Finance"})
 
+    kw = NEWS_KEYWORDS.get(symbol, {"ord": [name.lower()]})
+
+    def about_company(title):
+        t_low = title.lower()
+        if any(u in t_low for u in kw.get("utom", [])):
+            return False
+        for w in kw["ord"]:
+            # korta ord (t.ex. "amd") måste stå som eget ord
+            if len(w) <= 4:
+                if any(tok.strip(".,:;!?()'\"’") == w for tok in t_low.split()):
+                    return True
+            elif w in t_low:
+                return True
+        return False
+
     news = []
     try:
         news = t.news or []
@@ -183,7 +271,7 @@ def fetch_events(symbol, name, today):
         url = ((c.get("canonicalUrl") or {}).get("url") or (c.get("clickThroughUrl") or {}).get("url")
                or c.get("link"))
         src = (c.get("provider") or {}).get("displayName") or c.get("publisher")
-        if not title or not when or title in seen:
+        if not title or not when or title in seen or not about_company(title):
             continue
         try:
             if datetime.fromisoformat(when).date().toordinal() < cutoff:
@@ -210,8 +298,9 @@ def load_previous():
 
 def main():
     prev_file = load_previous()
+    now_utc = datetime.now(timezone.utc)
     out = {
-        "hamtad": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "hamtad": now_utc.isoformat(timespec="seconds"),
         "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
         "kurser": {},
         "fonder": {},
@@ -237,7 +326,7 @@ def main():
             print(f"FEL  {name[:12]:12} {e}")
     for symbol, name in SYMBOLS.items():
         try:
-            q = fetch(symbol)
+            q = fetch(symbol, now_utc)
             q["namn"] = name
             out["kurser"][symbol] = q
             print(f"OK   {symbol:12} {q['datum']} {q['stangning']} ({q['forandring_pct']} %)")
