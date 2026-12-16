@@ -1,21 +1,17 @@
 {
- "hamtad": "2026-12-15T20:33:47+00:00",
+ "hamtad": "2026-12-16T00:16:32+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
    "valuta": "USD",
-   "datum": "2026-12-14",
-   "stangning": 2.63,
-   "foregaende_datum": "2026-12-11",
-   "foregaende_stangning": 2.96,
-   "forandring_pct": -11.15,
+   "datum": "2026-12-15",
+   "stangning": 2.6,
+   "foregaende_datum": "2026-12-14",
+   "foregaende_stangning": 2.63,
+   "forandring_pct": -1.14,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-15",
+   "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-01",
-     "stangning": 3.91
-    },
     {
      "datum": "2026-12-02",
      "stangning": 3.8
@@ -51,24 +47,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 2.63
+    },
+    {
+     "datum": "2026-12-15",
+     "stangning": 2.6
     }
    ],
    "namn": "Alvotech"
   },
   "ASTS": {
    "valuta": "USD",
-   "datum": "2026-12-14",
-   "stangning": 23.43,
-   "foregaende_datum": "2026-12-11",
-   "foregaende_stangning": 23.91,
-   "forandring_pct": -2.01,
+   "datum": "2026-12-15",
+   "stangning": 22.98,
+   "foregaende_datum": "2026-12-14",
+   "foregaende_stangning": 23.43,
+   "forandring_pct": -1.92,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-15",
+   "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-01",
-     "stangning": 29.55
-    },
     {
      "datum": "2026-12-02",
      "stangning": 30.13
@@ -104,24 +100,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 23.43
+    },
+    {
+     "datum": "2026-12-15",
+     "stangning": 22.98
     }
    ],
    "namn": "AST SpaceMobile"
   },
   "NVDA": {
    "valuta": "USD",
-   "datum": "2026-12-14",
-   "stangning": 123.62,
-   "foregaende_datum": "2026-12-11",
-   "foregaende_stangning": 127.53,
-   "forandring_pct": -3.07,
+   "datum": "2026-12-15",
+   "stangning": 119.22,
+   "foregaende_datum": "2026-12-14",
+   "foregaende_stangning": 123.62,
+   "forandring_pct": -3.56,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-15",
+   "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-01",
-     "stangning": 156.67
-    },
     {
      "datum": "2026-12-02",
      "stangning": 151.72
@@ -157,24 +153,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 123.62
+    },
+    {
+     "datum": "2026-12-15",
+     "stangning": 119.22
     }
    ],
    "namn": "NVIDIA"
   },
   "PSNY": {
    "valuta": "USD",
-   "datum": "2026-12-14",
+   "datum": "2026-12-15",
    "stangning": 2.11,
-   "foregaende_datum": "2026-12-11",
-   "foregaende_stangning": 2.2,
-   "forandring_pct": -4.09,
+   "foregaende_datum": "2026-12-14",
+   "foregaende_stangning": 2.11,
+   "forandring_pct": 0.0,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-15",
+   "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-01",
-     "stangning": 2.23
-    },
     {
      "datum": "2026-12-02",
      "stangning": 2.06
@@ -210,24 +206,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 2.11
+    },
+    {
+     "datum": "2026-12-15",
+     "stangning": 2.11
     }
    ],
    "namn": "Polestar"
   },
   "SPCX": {
    "valuta": "USD",
-   "datum": "2026-12-14",
-   "stangning": 146.95,
-   "foregaende_datum": "2026-12-11",
-   "foregaende_stangning": 144.76,
-   "forandring_pct": 1.51,
+   "datum": "2026-12-15",
+   "stangning": 149.25,
+   "foregaende_datum": "2026-12-14",
+   "foregaende_stangning": 146.95,
+   "forandring_pct": 1.57,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-15",
+   "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-01",
-     "stangning": 137.5
-    },
     {
      "datum": "2026-12-02",
      "stangning": 139.87
@@ -263,24 +259,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 146.95
+    },
+    {
+     "datum": "2026-12-15",
+     "stangning": 149.25
     }
    ],
    "namn": "SpaceX"
   },
   "TSLA": {
    "valuta": "USD",
-   "datum": "2026-12-14",
-   "stangning": 362.57,
-   "foregaende_datum": "2026-12-11",
-   "foregaende_stangning": 349.17,
-   "forandring_pct": 3.84,
+   "datum": "2026-12-15",
+   "stangning": 366.18,
+   "foregaende_datum": "2026-12-14",
+   "foregaende_stangning": 362.57,
+   "forandring_pct": 1.0,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-15",
+   "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-01",
-     "stangning": 424.46
-    },
     {
      "datum": "2026-12-02",
      "stangning": 424.59
@@ -316,24 +312,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 362.57
+    },
+    {
+     "datum": "2026-12-15",
+     "stangning": 366.18
     }
    ],
    "namn": "Tesla"
   },
   "AMD": {
    "valuta": "USD",
-   "datum": "2026-12-14",
-   "stangning": 408.5,
-   "foregaende_datum": "2026-12-11",
-   "foregaende_stangning": 420.28,
-   "forandring_pct": -2.8,
+   "datum": "2026-12-15",
+   "stangning": 415.79,
+   "foregaende_datum": "2026-12-14",
+   "foregaende_stangning": 408.5,
+   "forandring_pct": 1.78,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-15",
+   "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-01",
-     "stangning": 463.7
-    },
     {
      "datum": "2026-12-02",
      "stangning": 457.75
@@ -369,24 +365,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 408.5
+    },
+    {
+     "datum": "2026-12-15",
+     "stangning": 415.79
     }
    ],
    "namn": "AMD"
   },
   "ANT": {
    "valuta": "USD",
-   "datum": "2026-12-14",
-   "stangning": 123.21,
-   "foregaende_datum": "2026-12-11",
-   "foregaende_stangning": 121.64,
-   "forandring_pct": 1.29,
+   "datum": "2026-12-15",
+   "stangning": 129.22,
+   "foregaende_datum": "2026-12-14",
+   "foregaende_stangning": 123.21,
+   "forandring_pct": 4.88,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-15",
+   "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-01",
-     "stangning": 110.76
-    },
     {
      "datum": "2026-12-02",
      "stangning": 111.78
@@ -422,20 +418,28 @@
     {
      "datum": "2026-12-14",
      "stangning": 123.21
+    },
+    {
+     "datum": "2026-12-15",
+     "stangning": 129.22
     }
    ],
    "namn": "Anthropic"
   },
   "VOLV-A.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 336.0,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 343.0,
-   "forandring_pct": -2.04,
+   "datum": "2026-12-14",
+   "stangning": 343.0,
+   "foregaende_datum": "2026-12-11",
+   "foregaende_stangning": 341.6,
+   "forandring_pct": 0.41,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
+    {
+     "datum": "2026-12-01",
+     "stangning": 331.6
+    },
     {
      "datum": "2026-12-02",
      "stangning": 336.6
@@ -471,24 +475,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 343.0
-    },
-    {
-     "datum": "2026-12-15",
-     "stangning": 336.0
     }
    ],
    "namn": "Volvo A"
   },
   "VOLV-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 335.8,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 342.4,
-   "forandring_pct": -1.93,
+   "datum": "2026-12-14",
+   "stangning": 342.4,
+   "foregaende_datum": "2026-12-11",
+   "foregaende_stangning": 341.1,
+   "forandring_pct": 0.38,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
+    {
+     "datum": "2026-12-01",
+     "stangning": 331.4
+    },
     {
      "datum": "2026-12-02",
      "stangning": 336.0
@@ -524,24 +528,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 342.4
-    },
-    {
-     "datum": "2026-12-15",
-     "stangning": 335.8
     }
    ],
    "namn": "Volvo B"
   },
   "VOLCAR-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 9.472,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 9.166,
-   "forandring_pct": 3.34,
+   "datum": "2026-12-14",
+   "stangning": 9.166,
+   "foregaende_datum": "2026-12-11",
+   "foregaende_stangning": 8.9,
+   "forandring_pct": 2.99,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
+    {
+     "datum": "2026-12-01",
+     "stangning": 9.874
+    },
     {
      "datum": "2026-12-02",
      "stangning": 9.79
@@ -577,24 +581,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 9.166
-    },
-    {
-     "datum": "2026-12-15",
-     "stangning": 9.472
     }
    ],
    "namn": "Volvo Cars"
   },
   "NOVO-B.CO": {
    "valuta": "DKK",
-   "datum": "2026-12-15",
-   "stangning": 274.35,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 278.9,
-   "forandring_pct": -1.63,
+   "datum": "2026-12-14",
+   "stangning": 278.9,
+   "foregaende_datum": "2026-12-11",
+   "foregaende_stangning": 286.55,
+   "forandring_pct": -2.67,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
+    {
+     "datum": "2026-12-01",
+     "stangning": 284.4
+    },
     {
      "datum": "2026-12-02",
      "stangning": 283.45
@@ -630,24 +634,24 @@
     {
      "datum": "2026-12-14",
      "stangning": 278.9
-    },
-    {
-     "datum": "2026-12-15",
-     "stangning": 274.35
     }
    ],
    "namn": "Novo Nordisk B"
   },
   "^OMX": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 3247.0151,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 3291.6101,
-   "forandring_pct": -1.35,
+   "datum": "2026-12-14",
+   "stangning": 3291.6101,
+   "foregaende_datum": "2026-12-11",
+   "foregaende_stangning": 3287.9399,
+   "forandring_pct": 0.11,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
+    {
+     "datum": "2026-12-01",
+     "stangning": 3312.21
+    },
     {
      "datum": "2026-12-02",
      "stangning": 3335.3101
@@ -683,28 +687,20 @@
     {
      "datum": "2026-12-14",
      "stangning": 3291.6101
-    },
-    {
-     "datum": "2026-12-15",
-     "stangning": 3247.0151
     }
    ],
    "namn": "OMXS30"
   },
   "USDSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 10.5249,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 10.4474,
-   "forandring_pct": 0.74,
+   "datum": "2026-12-16",
+   "stangning": 10.5398,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 10.5361,
+   "forandring_pct": 0.04,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 10.3092
-    },
     {
      "datum": "2026-12-03",
      "stangning": 10.3178
@@ -739,25 +735,25 @@
     },
     {
      "datum": "2026-12-15",
-     "stangning": 10.5249
+     "stangning": 10.5361
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 10.5398
     }
    ],
    "namn": "USD/SEK"
   },
   "DKKSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 1.5142,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 1.5072,
-   "forandring_pct": 0.46,
+   "datum": "2026-12-16",
+   "stangning": 1.5149,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 1.5142,
+   "forandring_pct": 0.05,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 1.4979
-    },
     {
      "datum": "2026-12-03",
      "stangning": 1.4972
@@ -793,6 +789,10 @@
     {
      "datum": "2026-12-15",
      "stangning": 1.5142
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 1.5149
     }
    ],
    "namn": "DKK/SEK"
@@ -1093,28 +1093,19 @@
    "instrument": "AST SpaceMobile",
    "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-14",
-   "rubrik": "AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027?",
-   "lank": "https://www.fool.com/coverage/better-buy/2026/12/14/ast-spacemobile-vs-rocket-lab-which-space-stock-is-a-better-buy-for-2027/",
-   "kalla": "Motley Fool"
+   "datum": "2026-12-15",
+   "rubrik": "SpaceX Has More Satellites. Can AST SpaceMobile Still Win the Race to Connect Smartphones?",
+   "lank": "https://finance.yahoo.com/technology/articles/spacex-more-satellites-ast-spacemobile-230006458.html",
+   "kalla": "Benzinga"
   },
   {
    "instrument": "AST SpaceMobile",
    "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-14",
-   "rubrik": "SpaceX Wins FCC Nod for 1M Satellites—AST SpaceMobile Runs Out of Rockets",
-   "lank": "https://247wallst.com/investing/2026/12/14/spacex-wins-fcc-nod-for-1m-satellites-ast-spacemobile-runs-out-of-rockets/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-14",
-   "rubrik": "Novo Nordisk (CPSE:NOVO B) Reported Wegovy Weight Loss Benefits Across Menopausal Stages",
-   "lank": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-cpse-novo-b-171325920.html",
-   "kalla": "Simply Wall St."
+   "datum": "2026-12-15",
+   "rubrik": "AST SpaceMobile (ASTS) Is Asking Investors to Take an Irrational Risk",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-asking-investors-211600806.html",
+   "kalla": "TipRanks"
   },
   {
    "instrument": "AST SpaceMobile",
@@ -1130,7 +1121,16 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-15",
-   "rubrik": "Nvidia stock sinks 2%, on pace for lowest close since May 2025",
+   "rubrik": "Nvidia stock hits lowest level since May 2025",
+   "lank": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-15",
+   "rubrik": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
    "lank": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
    "kalla": "Yahoo Finance"
   },
@@ -1144,40 +1144,31 @@
    "kalla": "Yahoo Finance Video"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-15",
-   "rubrik": "Nvidia stopping shipments of approved AI chips to China: Report",
-   "lank": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html",
-   "kalla": "Yahoo Finance"
+   "rubrik": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+   "lank": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
+   "kalla": "Investor's Business Daily"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-15",
-   "rubrik": "SpaceX Secures Starlink Operating License in Syria",
-   "lank": "https://finance.yahoo.com/technology/articles/spacex-secures-starlink-operating-license-195549988.html",
-   "kalla": "GuruFocus.com"
+   "rubrik": "SpaceX Has More Satellites. Can AST SpaceMobile Still Win the Race to Connect Smartphones?",
+   "lank": "https://finance.yahoo.com/technology/articles/spacex-more-satellites-ast-spacemobile-230006458.html",
+   "kalla": "Benzinga"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-15",
-   "rubrik": "Wells Fargo sends clear message to SpaceX stock investors",
-   "lank": "https://www.thestreet.com/investing/stocks/wells-fargo-cuts-spacex-target-stock-investors",
-   "kalla": "TheStreet"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "SpaceX Is Ending 2026 Just Above Its $135 IPO Price. Here's the Price Where I'd Buy for 2027.",
-   "lank": "https://www.fool.com/investing/2026/12/15/spacex-is-ending-2026-just-above-its-usd135-ipo-price-here-s-the-price-where-i-d-buy-for-2027/",
-   "kalla": "Motley Fool"
+   "rubrik": "SPCX Stock Edges Higher As FAA Clears Starship Flight 16 Dual-Catch Attempt Later This Month",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-as-faa-clears-starship-flight-16-dual-catch-attempt-later-this-month/cN5y0x1Rabz",
+   "kalla": "Stocktwits"
   },
   {
    "instrument": "Tesla",
@@ -1202,9 +1193,18 @@
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-15",
-   "rubrik": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/tesla-ceo-elon-musk-eyes-fsd-approval-in-uk-by-q1-2027-after-eu-greenlight/cN5yXA7RabD",
-   "kalla": "Stocktwits"
+   "rubrik": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
+   "lank": "https://www.tikr.com/blog/musk-tesla-maintenance-costs-are-already-much-lower-that-makes-cybercabs-cost-per-mile-math-easier?ref=yahoofinance&tlnk=yf-261215-25r3hr8g",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-15",
+   "rubrik": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+   "lank": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "AMD",
@@ -1223,15 +1223,6 @@
    "rubrik": "AMD Stocks Move Lower After Bank of America Cuts Target to $550",
    "lank": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-move-lower-bank-185231725.html",
    "kalla": "GuruFocus.com"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "Advanced Micro Devices (AMD): Why BofA Kept Its Buy After a Cut",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-why-172041953.html",
-   "kalla": "Insider Monkey"
   },
   {
    "instrument": "Anthropic",
@@ -1256,9 +1247,9 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-15",
-   "rubrik": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-   "lank": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-   "kalla": "decrypt"
+   "rubrik": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+   "lank": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
+   "kalla": "Investor's Business Daily"
   },
   {
    "instrument": "Volvo Cars",
@@ -1268,6 +1259,24 @@
    "rubrik": "Volvo confirms talks with Geely over Belgium and China factories",
    "lank": "https://finance.yahoo.com/markets/stocks/articles/volvo-confirms-talks-geely-over-190932322.html",
    "kalla": "Investing.com"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-15",
+   "rubrik": "Novo Nordisk (CPSE:NOVO B) Stock Looks Like A Bargain As Shares Fell 56%",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-cpse-novo-b-232052849.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-15",
+   "rubrik": "Novo Nordisk Is Down 21% in 2026 Despite the “Strongest Ever GLP-1 Launch by Volume.” Time to Buy?",
+   "lank": "https://www.tikr.com/blog/novo-nordisk-is-down-20-in-2026-despite-the-strongest-ever-glp-1-launch-by-volume-time-to-buy?ref=yahoofinance&tlnk=yf-261215-f2f33mch",
+   "kalla": "TIKR"
   },
   {
    "instrument": "Novo Nordisk B",
