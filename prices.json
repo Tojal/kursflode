@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-16T09:37:46+00:00",
+ "hamtad": "2026-12-16T12:38:37+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-16",
-   "stangning": 10.6092,
+   "stangning": 10.6183,
    "foregaende_datum": "2026-12-15",
    "foregaende_stangning": 10.5361,
-   "forandring_pct": 0.69,
+   "forandring_pct": 0.78,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-16",
-     "stangning": 10.6092
+     "stangning": 10.6183
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-16",
-   "stangning": 1.5195,
+   "stangning": 1.5186,
    "foregaende_datum": "2026-12-15",
    "foregaende_stangning": 1.5142,
-   "forandring_pct": 0.35,
+   "forandring_pct": 0.29,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-16",
-     "stangning": 1.5195
+     "stangning": 1.5186
     }
    ],
    "namn": "DKK/SEK"
@@ -1122,60 +1122,6 @@
    "kalla": "Stocktwits"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "Nvidia stock hits lowest level since May 2025",
-   "lank": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
-   "lank": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
-   "lank": "https://www.tikr.com/blog/musk-tesla-maintenance-costs-are-already-much-lower-that-makes-cybercabs-cost-per-mile-math-easier?ref=yahoofinance&tlnk=yf-261215-25r3hr8g",
-   "kalla": "TIKR"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gains-market-dips-214504766.html",
-   "kalla": "Zacks"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
-   "lank": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "Anthropic stock jumps to record intraday high as more analysts set lofty targets",
-   "lank": "https://finance.yahoo.com/technology/article/anthropic-stock-jumps-to-record-intraday-high-as-more-analysts-set-lofty-targets-175539453.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "Volvo Cars",
    "symbol": "VOLCAR-B.ST",
    "typ": "Nyhet",
@@ -1221,6 +1167,42 @@
    "kalla": "Yahoo Finance"
   },
   {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-16",
+   "rubrik": "Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression'",
+   "lank": "https://finance.yahoo.com/markets/article/trump-on-nvidia-and-jensen-huang-i-dont-want-to-preside-over-a-depression-115024938.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-16",
+   "rubrik": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books",
+   "lank": "https://finance.yahoo.com/markets/article/nvidias-3-trillion-wipeout-in-just-49-sessions-is-one-for-the-history-books-102422016.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-16",
+   "rubrik": "Two Big Dates Could Move SpaceX Stock and Anthropic Stock",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/two-big-dates-could-move-111149035.html",
+   "kalla": "GuruFocus.com"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-16",
+   "rubrik": "If Wall Street Is Right, SpaceX Stock Will Be Worth This Much in 2027",
+   "lank": "https://www.fool.com/investing/2026/12/16/if-wall-street-is-right-spacex-stock-will-be-worth-this-much-in-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
@@ -1230,31 +1212,40 @@
    "kalla": "Stocktwits"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
+   "instrument": "Tesla",
+   "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-16",
-   "rubrik": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
-   "lank": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-16",
-   "rubrik": "Elon Musk gives update on SpaceX Trump account shares — here’s how to sign your kids up",
-   "lank": "https://nypost.com/2026/12/15/business/elon-musk-gives-update-on-spacex-trump-account-shares-heres-how-to-sign-your-kids-up/",
-   "kalla": "NY Post"
+   "rubrik": "‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html",
+   "kalla": "Benzinga"
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-16",
-   "rubrik": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
-   "lank": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/",
-   "kalla": "Motley Fool"
+   "rubrik": "EU approves Tesla’s self-driving system",
+   "lank": "https://www.just-auto.com/news/eu-approves-teslas-self-driving-system/",
+   "kalla": "Just Auto"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-16",
+   "rubrik": "Tesla Jumps as EU States Approve Its Assisted Driving System, Formerly FSD. “The Software Is Ready to Go”",
+   "lank": "https://www.tikr.com/blog/tesla-jumps-as-eu-states-approve-its-assisted-driving-system-formerly-fsd-the-software-is-ready-to-go?ref=yahoofinance&tlnk=yf-261216-5m459ghr",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-16",
+   "rubrik": "Stocks to Watch: Anthropic, Nvidia, AMD",
+   "lank": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
+   "kalla": "The Wall Street Journal"
   },
   {
    "instrument": "AMD",
@@ -1279,18 +1270,27 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-16",
-   "rubrik": "Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period",
-   "lank": "https://247wallst.com/videos/anthropic-stock-draws-bullish-wall-street-price-targets-up-to-300-after-ipo-quiet-period/",
-   "kalla": "24/7 Wall St."
+   "rubrik": "Anthropic's $125 billion cash burn problem is getting lost in the AI hype",
+   "lank": "https://finance.yahoo.com/markets/article/anthropics-125-billion-cash-burn-problem-is-getting-lost-in-the-ai-hype-103257386.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Anthropic",
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-16",
-   "rubrik": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
-   "kalla": "Zacks"
+   "rubrik": "Dow Jones Futures: Techs Signal Strong Open Again, What Could Go Wrong? Anthropic, Nvidia Rise",
+   "lank": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
+   "kalla": "Investor's Business Daily"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-16",
+   "rubrik": "Buying Anthropic At $129? Its Research Bill Comes First",
+   "lank": "https://www.trefis.com/stock/ant/articles/635277/buying-anthropic-at-129-its-research-bill-comes-first/2026-12-16",
+   "kalla": "Trefis"
   }
  ]
 }
