@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-17T07:29:06+00:00",
+ "hamtad": "2026-12-17T10:55:19+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -428,18 +428,14 @@
   },
   "VOLV-A.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 336.0,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 343.0,
-   "forandring_pct": -2.04,
+   "datum": "2026-12-16",
+   "stangning": 331.2,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 336.0,
+   "forandring_pct": -1.43,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-17",
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 336.6
-    },
     {
      "datum": "2026-12-03",
      "stangning": 344.0
@@ -475,24 +471,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 336.0
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 331.2
     }
    ],
    "namn": "Volvo A"
   },
   "VOLV-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 335.8,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 342.4,
-   "forandring_pct": -1.93,
+   "datum": "2026-12-16",
+   "stangning": 331.1,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 335.8,
+   "forandring_pct": -1.4,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-17",
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 336.0
-    },
     {
      "datum": "2026-12-03",
      "stangning": 343.5
@@ -528,24 +524,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 335.8
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 331.1
     }
    ],
    "namn": "Volvo B"
   },
   "VOLCAR-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 9.472,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 9.166,
-   "forandring_pct": 3.34,
+   "datum": "2026-12-16",
+   "stangning": 9.04,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 9.472,
+   "forandring_pct": -4.56,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-17",
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 9.79
-    },
     {
      "datum": "2026-12-03",
      "stangning": 9.43
@@ -581,24 +577,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 9.472
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 9.04
     }
    ],
    "namn": "Volvo Cars"
   },
   "NOVO-B.CO": {
    "valuta": "DKK",
-   "datum": "2026-12-15",
-   "stangning": 274.35,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 278.9,
-   "forandring_pct": -1.63,
+   "datum": "2026-12-16",
+   "stangning": 278.0,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 274.35,
+   "forandring_pct": 1.33,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-17",
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 283.45
-    },
     {
      "datum": "2026-12-03",
      "stangning": 288.1
@@ -634,6 +630,10 @@
     {
      "datum": "2026-12-15",
      "stangning": 274.35
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 278.0
     }
    ],
    "namn": "Novo Nordisk B"
@@ -646,7 +646,7 @@
    "foregaende_stangning": 3247.02,
    "forandring_pct": -1.11,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-17",
    "historik": [
     {
      "datum": "2026-12-03",
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-17",
-   "stangning": 10.6459,
+   "stangning": 10.5822,
    "foregaende_datum": "2026-12-16",
    "foregaende_stangning": 10.5368,
-   "forandring_pct": 1.04,
+   "forandring_pct": 0.43,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-17",
-     "stangning": 10.6459
+     "stangning": 10.5822
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-17",
-   "stangning": 1.5184,
+   "stangning": 1.5126,
    "foregaende_datum": "2026-12-16",
    "foregaende_stangning": 1.5166,
-   "forandring_pct": 0.12,
+   "forandring_pct": -0.26,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-17",
-     "stangning": 1.5184
+     "stangning": 1.5126
     }
    ],
    "namn": "DKK/SEK"
@@ -800,9 +800,9 @@
  },
  "fonder": {
   "Avanza Zero": {
-   "datum": "2026-12-15",
-   "nav": 563.57,
-   "forandring_pct": -1.35,
+   "datum": "2026-12-16",
+   "nav": 557.45,
+   "forandring_pct": -1.09,
    "avanza_id": 41567,
    "historik": [
     {
@@ -899,6 +899,11 @@
      "datum": "2026-12-15",
      "nav": 563.57,
      "forandring_pct": -1.35
+    },
+    {
+     "datum": "2026-12-16",
+     "nav": 557.45,
+     "forandring_pct": -1.09
     }
    ]
   },
@@ -1140,15 +1145,6 @@
    "kalla": "TIKR"
   },
   {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "The Obesity-Drug Boom Is Aging. Here's My Honest Take on Whether Investors Should Still Buy Eli Lilly and Novo Nordisk",
-   "lank": "https://www.fool.com/investing/2026/12/15/the-obesity-drug-boom-is-aging-heres-my-honest-take-on-whether-investors-should-still-buy-eli-lilly-and-novo-nordisk/",
-   "kalla": "Motley Fool"
-  },
-  {
    "instrument": "Alvotech",
    "symbol": "ALVO",
    "typ": "Nyhet",
@@ -1171,6 +1167,15 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-16",
+   "rubrik": "Anthropic in talks to buy $17 billion in Nvidia chips",
+   "lank": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-16",
    "rubrik": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
    "lank": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html",
    "kalla": "Yahoo Finance"
@@ -1180,17 +1185,8 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-16",
-   "rubrik": "What's being misread about Nvidia's chip financing as GPU prices rise",
-   "lank": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-16",
-   "rubrik": "Nvidia's board faces growing scrutiny over the decision to reinstate Jensen Huang",
-   "lank": "https://finance.yahoo.com/technology/article/nvidias-board-faces-growing-scrutiny-over-the-decision-to-reinstate-jensen-huang-193641996.html",
+   "rubrik": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship",
+   "lank": "https://finance.yahoo.com/technology/ai/article/new-york-attorney-general-investigating-nvidia-over-affairs-megaspeed-relationship-173849172.html",
    "kalla": "Yahoo Finance"
   },
   {
@@ -1207,15 +1203,6 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-16",
-   "rubrik": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
-   "lank": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-16",
    "rubrik": "Anthropic in talks to buy $17 billion in Nvidia chips",
    "lank": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
    "kalla": "Yahoo Finance"
@@ -1225,9 +1212,9 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-16",
-   "rubrik": "Anthropic stock falls as states sue to halt advanced AI development",
-   "lank": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-as-states-sue-to-halt-advanced-ai-development-162547644.html",
-   "kalla": "Yahoo Finance"
+   "rubrik": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
+   "lank": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "Volvo Cars",
@@ -1243,26 +1230,35 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-17",
-   "rubrik": "SpaceX waives Musk shares lock-up for Trump Account stock distribution",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/spacex-waives-musk-shares-lock-052941394.html",
-   "kalla": "Investing.com"
+   "rubrik": "Elon Musk says millions of kids to receive free SpaceX shares next week",
+   "lank": "https://www.independent.co.uk/tech/elon-musk-spacex-shares-children-b3104381.html",
+   "kalla": "The Independent"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-17",
-   "rubrik": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
-   "lank": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/",
-   "kalla": "24/7 Wall St."
+   "rubrik": "SpaceX Is Reportedly Building an AI Chip With Broadcom. Elon Musk Says That's 'Not True.' Is Broadcom Stock a Buy?",
+   "lank": "https://www.fool.com/investing/2026/12/17/spacex-is-reportedly-building-an-ai-chip-with-broadcom-elon-musk-says-that-s-not-true-is-broadcom-stock-a-buy/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-17",
-   "rubrik": "Prediction: A $5,000 Investment in SpaceX Made Now Will Be Worth This Much by the End of 2027",
-   "lank": "https://www.fool.com/investing/2026/12/16/prediction-a-usd5-000-investment-in-spacex-made-now-will-be-worth-this-much-by-the-end-of-2027/",
+   "rubrik": "SpaceX says Musk can gift shares to children after lock-up waiver",
+   "lank": "https://nypost.com/2026/12/17/business/spacex-says-musk-can-gift-shares-to-children-after-lock-up-waiver/",
+   "kalla": "NY Post"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-17",
+   "rubrik": "SpaceX Is Reportedly Building an AI Chip With Broadcom. Elon Musk Says That's 'Not True.' Is Broadcom Stock a Buy?",
+   "lank": "https://www.fool.com/investing/2026/12/17/spacex-is-reportedly-building-an-ai-chip-with-broadcom-elon-musk-says-that-s-not-true-is-broadcom-stock-a-buy/",
    "kalla": "Motley Fool"
   },
   {
@@ -1270,27 +1266,36 @@
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-17",
+   "rubrik": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/elon-musk-recalls-berkshire-legend-charlie-munger-calling-tesla-dumb-idea-and-the-byd-bet-he-never-mentioned/cNdca1vRacC",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-17",
    "rubrik": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
    "lank": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/",
    "kalla": "24/7 Wall St."
   },
   {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
+   "instrument": "Anthropic",
+   "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-17",
-   "rubrik": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
-   "lank": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/",
-   "kalla": "24/7 Wall St."
+   "rubrik": "If Wall Street Is Right, Anthropic Stock Will Be Worth This Much in 2027",
+   "lank": "https://www.fool.com/investing/2026/12/17/if-wall-street-right-anthropic-stock-worth-this-much-2027/",
+   "kalla": "Motley Fool"
   },
   {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
    "datum": "2026-12-17",
-   "rubrik": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html",
-   "kalla": "Benzinga"
+   "rubrik": "Is Novo Nordisk the Cheapest Way to Own the Obesity Boom? Here's My Honest Take",
+   "lank": "https://www.fool.com/investing/2026/12/17/is-novo-nordisk-the-cheapest-way-to-own-the-obesity-boom-heres-my-honest-take/",
+   "kalla": "Motley Fool"
   }
  ]
 }
