@@ -1,21 +1,17 @@
 {
- "hamtad": "2026-12-17T01:55:17+00:00",
+ "hamtad": "2026-12-17T07:29:06+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
    "valuta": "USD",
-   "datum": "2026-12-15",
-   "stangning": 2.6,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 2.63,
-   "forandring_pct": -1.14,
+   "datum": "2026-12-16",
+   "stangning": 2.82,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 2.6,
+   "forandring_pct": 8.46,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 3.8
-    },
     {
      "datum": "2026-12-03",
      "stangning": 3.53
@@ -51,24 +47,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 2.6
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 2.82
     }
    ],
    "namn": "Alvotech"
   },
   "ASTS": {
    "valuta": "USD",
-   "datum": "2026-12-15",
-   "stangning": 22.98,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 23.43,
-   "forandring_pct": -1.92,
+   "datum": "2026-12-16",
+   "stangning": 23.02,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 22.98,
+   "forandring_pct": 0.17,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 30.13
-    },
     {
      "datum": "2026-12-03",
      "stangning": 30.39
@@ -104,24 +100,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 22.98
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 23.02
     }
    ],
    "namn": "AST SpaceMobile"
   },
   "NVDA": {
    "valuta": "USD",
-   "datum": "2026-12-15",
-   "stangning": 119.22,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 123.62,
-   "forandring_pct": -3.56,
+   "datum": "2026-12-16",
+   "stangning": 123.28,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 119.22,
+   "forandring_pct": 3.41,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 151.72
-    },
     {
      "datum": "2026-12-03",
      "stangning": 150.57
@@ -157,24 +153,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 119.22
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 123.28
     }
    ],
    "namn": "NVIDIA"
   },
   "PSNY": {
    "valuta": "USD",
-   "datum": "2026-12-15",
-   "stangning": 2.11,
-   "foregaende_datum": "2026-12-14",
+   "datum": "2026-12-16",
+   "stangning": 2.3,
+   "foregaende_datum": "2026-12-15",
    "foregaende_stangning": 2.11,
-   "forandring_pct": 0.0,
+   "forandring_pct": 9.0,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 2.06
-    },
     {
      "datum": "2026-12-03",
      "stangning": 2.2
@@ -210,24 +206,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 2.11
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 2.3
     }
    ],
    "namn": "Polestar"
   },
   "SPCX": {
    "valuta": "USD",
-   "datum": "2026-12-15",
-   "stangning": 149.25,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 146.95,
-   "forandring_pct": 1.57,
+   "datum": "2026-12-16",
+   "stangning": 147.21,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 149.25,
+   "forandring_pct": -1.37,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 139.87
-    },
     {
      "datum": "2026-12-03",
      "stangning": 138.74
@@ -263,24 +259,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 149.25
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 147.21
     }
    ],
    "namn": "SpaceX"
   },
   "TSLA": {
    "valuta": "USD",
-   "datum": "2026-12-15",
-   "stangning": 366.18,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 362.57,
-   "forandring_pct": 1.0,
+   "datum": "2026-12-16",
+   "stangning": 363.56,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 366.18,
+   "forandring_pct": -0.72,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 424.59
-    },
     {
      "datum": "2026-12-03",
      "stangning": 424.76
@@ -316,24 +312,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 366.18
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 363.56
     }
    ],
    "namn": "Tesla"
   },
   "AMD": {
    "valuta": "USD",
-   "datum": "2026-12-15",
-   "stangning": 415.79,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 408.5,
-   "forandring_pct": 1.78,
+   "datum": "2026-12-16",
+   "stangning": 454.45,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 415.79,
+   "forandring_pct": 9.3,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 457.75
-    },
     {
      "datum": "2026-12-03",
      "stangning": 490.43
@@ -369,24 +365,24 @@
     {
      "datum": "2026-12-15",
      "stangning": 415.79
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 454.45
     }
    ],
    "namn": "AMD"
   },
   "ANT": {
    "valuta": "USD",
-   "datum": "2026-12-15",
-   "stangning": 129.22,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 123.21,
-   "forandring_pct": 4.88,
+   "datum": "2026-12-16",
+   "stangning": 131.4,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 129.22,
+   "forandring_pct": 1.69,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 111.78
-    },
     {
      "datum": "2026-12-03",
      "stangning": 121.04
@@ -422,6 +418,10 @@
     {
      "datum": "2026-12-15",
      "stangning": 129.22
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 131.4
     }
    ],
    "namn": "Anthropic"
@@ -640,18 +640,14 @@
   },
   "^OMX": {
    "valuta": "SEK",
-   "datum": "2026-12-15",
-   "stangning": 3247.02,
-   "foregaende_datum": "2026-12-14",
-   "foregaende_stangning": 3291.6101,
-   "forandring_pct": -1.35,
+   "datum": "2026-12-16",
+   "stangning": 3210.96,
+   "foregaende_datum": "2026-12-15",
+   "foregaende_stangning": 3247.02,
+   "forandring_pct": -1.11,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-02",
-     "stangning": 3335.3101
-    },
     {
      "datum": "2026-12-03",
      "stangning": 3362.48
@@ -687,6 +683,10 @@
     {
      "datum": "2026-12-15",
      "stangning": 3247.02
+    },
+    {
+     "datum": "2026-12-16",
+     "stangning": 3210.96
     }
    ],
    "namn": "OMXS30"
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-17",
-   "stangning": 10.6484,
+   "stangning": 10.6459,
    "foregaende_datum": "2026-12-16",
    "foregaende_stangning": 10.5368,
-   "forandring_pct": 1.06,
+   "forandring_pct": 1.04,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-17",
-     "stangning": 10.6484
+     "stangning": 10.6459
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-17",
-   "stangning": 1.5185,
+   "stangning": 1.5184,
    "foregaende_datum": "2026-12-16",
    "foregaende_stangning": 1.5166,
-   "forandring_pct": 0.13,
+   "forandring_pct": 0.12,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-17",
-     "stangning": 1.5185
+     "stangning": 1.5184
     }
    ],
    "namn": "DKK/SEK"
@@ -1194,51 +1194,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-16",
-   "rubrik": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/space-x-and-broadcom-are-reportedly-building-ai-chip-that-could-arrive-as-early-as-2028-in-fresh-blow-to-nvidia/cNdGouhRacc",
-   "kalla": "Stocktwits"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-16",
-   "rubrik": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
-   "lank": "https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161?siteid=yhoof2&yptr=yahoo",
-   "kalla": "Barrons.com"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-16",
-   "rubrik": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-16",
-   "rubrik": "Tesla kicks off regulatory push to bring robotaxi service to California",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/tesla-kicks-off-regulatory-push-223049179.html",
-   "kalla": "TechCrunch"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-16",
-   "rubrik": "Musk Admits “Traffic Will Get Much Worse With Autonomous Vehicles.” Tesla’s Robotaxi Collects on Every Extra Mile",
-   "lank": "https://www.tikr.com/blog/musk-admits-traffic-will-get-much-worse-with-autonomous-vehicles-teslas-robotaxi-collects-on-every-extra-mile?ref=yahoofinance&tlnk=yf-261216-gg8qhg8w",
-   "kalla": "TIKR"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1284,13 +1239,58 @@
    "kalla": "Just Auto"
   },
   {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-17",
+   "rubrik": "SpaceX waives Musk shares lock-up for Trump Account stock distribution",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/spacex-waives-musk-shares-lock-052941394.html",
+   "kalla": "Investing.com"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-17",
+   "rubrik": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
+   "lank": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/",
+   "kalla": "24/7 Wall St."
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-17",
+   "rubrik": "Prediction: A $5,000 Investment in SpaceX Made Now Will Be Worth This Much by the End of 2027",
+   "lank": "https://www.fool.com/investing/2026/12/16/prediction-a-usd5-000-investment-in-spacex-made-now-will-be-worth-this-much-by-the-end-of-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-17",
-   "rubrik": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-   "lank": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-   "kalla": "Investor's Business Daily"
+   "rubrik": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
+   "lank": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/",
+   "kalla": "24/7 Wall St."
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-17",
+   "rubrik": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
+   "lank": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/",
+   "kalla": "24/7 Wall St."
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-17",
+   "rubrik": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html",
+   "kalla": "Benzinga"
   }
  ]
 }
