@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-18T00:59:08+00:00",
+ "hamtad": "2026-12-18T06:52:51+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -640,18 +640,14 @@
   },
   "^OMX": {
    "valuta": "SEK",
-   "datum": "2026-12-16",
-   "stangning": 3210.96,
-   "foregaende_datum": "2026-12-15",
-   "foregaende_stangning": 3247.02,
-   "forandring_pct": -1.11,
+   "datum": "2026-12-17",
+   "stangning": 3245.4399,
+   "foregaende_datum": "2026-12-16",
+   "foregaende_stangning": 3210.96,
+   "forandring_pct": 1.07,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-03",
-     "stangning": 3362.48
-    },
     {
      "datum": "2026-12-04",
      "stangning": 3359.21
@@ -687,6 +683,10 @@
     {
      "datum": "2026-12-16",
      "stangning": 3210.96
+    },
+    {
+     "datum": "2026-12-17",
+     "stangning": 3245.4399
     }
    ],
    "namn": "OMXS30"
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-18",
-   "stangning": 10.5345,
+   "stangning": 10.5169,
    "foregaende_datum": "2026-12-17",
    "foregaende_stangning": 10.6499,
-   "forandring_pct": -1.08,
+   "forandring_pct": -1.25,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-18",
-     "stangning": 10.5345
+     "stangning": 10.5169
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-18",
-   "stangning": 1.5102,
+   "stangning": 1.5085,
    "foregaende_datum": "2026-12-17",
    "foregaende_stangning": 1.5204,
-   "forandring_pct": -0.67,
+   "forandring_pct": -0.78,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-18",
-     "stangning": 1.5102
+     "stangning": 1.5085
     }
    ],
    "namn": "DKK/SEK"
@@ -1118,15 +1118,6 @@
    "kalla": "Simply Wall St."
   },
   {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-16",
-   "rubrik": "Anthropic in talks to buy $17 billion in Nvidia chips",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "Volvo Cars",
    "symbol": "VOLCAR-B.ST",
    "typ": "Nyhet",
@@ -1152,15 +1143,6 @@
    "rubrik": "AST SpaceMobile (ASTS) Achieves FirstNet Satellite To Terrestrial Handoffs",
    "lank": "https://finance.yahoo.com/technology/articles/ast-spacemobile-asts-achieves-firstnet-180734152.html",
    "kalla": "Simply Wall St."
-  },
-  {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Why AST SpaceMobile Stock Just Popped",
-   "lank": "https://www.fool.com/investing/2026/12/17/why-ast-spacemobile-stock-just-popped/",
-   "kalla": "Motley Fool"
   },
   {
    "instrument": "NVIDIA",
@@ -1199,24 +1181,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Elon Musk's SpaceX faces a $400 billion debt mountain as AI spending goes wild",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/elon-musks-spacex-faces-a-400-billion-debt-mountain-as-ai-spending-goes-wild-140025167.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman",
-   "lank": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-and-the-anti-ai-trade-reed-rayman-142214512.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
@@ -1235,15 +1199,6 @@
    "kalla": "Motley Fool"
   },
   {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Elon Musk says owning a Tesla, or any car, will soon be optional",
-   "lank": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional",
-   "kalla": "TheStreet"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1251,24 +1206,6 @@
    "rubrik": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
    "lank": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html",
    "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
-   "lank": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
-   "lank": "https://www.investors.com/news/sp-500-nasdaq-anthropic-coreweave-cheniere-energy-roivant/?src=A00220&yptr=yahoo",
-   "kalla": "Investor's Business Daily"
   },
   {
    "instrument": "Novo Nordisk B",
@@ -1296,6 +1233,78 @@
    "rubrik": "Novo Nordisk (NVO) Advances But Underperforms Market: Key Facts",
    "lank": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-nvo-advances-underperforms-214504869.html",
    "kalla": "Zacks"
+  },
+  {
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/spcx-outruns-pl-rklb-cant-catch-asts-week-space-race-yss-trails-by-a-mile/cNddXkdRaPi",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Anthropic or SpaceX: If You'd Invested $10,000 at Each IPO, Here's How Much You'd Have Today",
+   "lank": "https://www.fool.com/investing/2026/12/18/anthropic-or-spacex-if-you-d-invested-10000-at-each-ipo-heres-how-much-you-d-have-today/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
+   "lank": "https://www.thestreet.com/investing/stocks/elon-musk-denies-plans-for-broadcom-chip-changes-spacex-story",
+   "kalla": "TheStreet"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+   "lank": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Advanced Micro Devices (AMD) Gets 20% Faster AI Math On Existing GPUs",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-032016301.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-owns-013855631.html",
+   "kalla": "Insider Monkey"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Anthropic or SpaceX: If You'd Invested $10,000 at Each IPO, Here's How Much You'd Have Today",
+   "lank": "https://www.fool.com/investing/2026/12/18/anthropic-or-spacex-if-you-d-invested-10000-at-each-ipo-heres-how-much-you-d-have-today/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Jim Cramer gives blunt warning about Anthropic stock",
+   "lank": "https://www.thestreet.com/investing/stocks/jim-cramer-gives-blunt-warning-about-anthropic-stock",
+   "kalla": "TheStreet"
   }
  ]
 }
