@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-18T06:52:51+00:00",
+ "hamtad": "2026-12-18T10:29:17+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -428,18 +428,14 @@
   },
   "VOLV-A.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-16",
-   "stangning": 331.2,
-   "foregaende_datum": "2026-12-15",
-   "foregaende_stangning": 336.0,
-   "forandring_pct": -1.43,
+   "datum": "2026-12-17",
+   "stangning": 330.4,
+   "foregaende_datum": "2026-12-16",
+   "foregaende_stangning": 331.2,
+   "forandring_pct": -0.24,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-18",
    "historik": [
-    {
-     "datum": "2026-12-03",
-     "stangning": 344.0
-    },
     {
      "datum": "2026-12-04",
      "stangning": 345.8
@@ -475,24 +471,24 @@
     {
      "datum": "2026-12-16",
      "stangning": 331.2
+    },
+    {
+     "datum": "2026-12-17",
+     "stangning": 330.4
     }
    ],
    "namn": "Volvo A"
   },
   "VOLV-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-16",
-   "stangning": 331.1,
-   "foregaende_datum": "2026-12-15",
-   "foregaende_stangning": 335.8,
-   "forandring_pct": -1.4,
+   "datum": "2026-12-17",
+   "stangning": 330.3,
+   "foregaende_datum": "2026-12-16",
+   "foregaende_stangning": 331.1,
+   "forandring_pct": -0.24,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-18",
    "historik": [
-    {
-     "datum": "2026-12-03",
-     "stangning": 343.5
-    },
     {
      "datum": "2026-12-04",
      "stangning": 345.3
@@ -528,24 +524,24 @@
     {
      "datum": "2026-12-16",
      "stangning": 331.1
+    },
+    {
+     "datum": "2026-12-17",
+     "stangning": 330.3
     }
    ],
    "namn": "Volvo B"
   },
   "VOLCAR-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-16",
-   "stangning": 9.04,
-   "foregaende_datum": "2026-12-15",
-   "foregaende_stangning": 9.472,
-   "forandring_pct": -4.56,
+   "datum": "2026-12-17",
+   "stangning": 9.006,
+   "foregaende_datum": "2026-12-16",
+   "foregaende_stangning": 9.04,
+   "forandring_pct": -0.38,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-18",
    "historik": [
-    {
-     "datum": "2026-12-03",
-     "stangning": 9.43
-    },
     {
      "datum": "2026-12-04",
      "stangning": 9.548
@@ -581,24 +577,24 @@
     {
      "datum": "2026-12-16",
      "stangning": 9.04
+    },
+    {
+     "datum": "2026-12-17",
+     "stangning": 9.006
     }
    ],
    "namn": "Volvo Cars"
   },
   "NOVO-B.CO": {
    "valuta": "DKK",
-   "datum": "2026-12-16",
-   "stangning": 278.0,
-   "foregaende_datum": "2026-12-15",
-   "foregaende_stangning": 274.35,
-   "forandring_pct": 1.33,
+   "datum": "2026-12-17",
+   "stangning": 279.2,
+   "foregaende_datum": "2026-12-16",
+   "foregaende_stangning": 278.0,
+   "forandring_pct": 0.43,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-18",
    "historik": [
-    {
-     "datum": "2026-12-03",
-     "stangning": 288.1
-    },
     {
      "datum": "2026-12-04",
      "stangning": 286.2
@@ -634,6 +630,10 @@
     {
      "datum": "2026-12-16",
      "stangning": 278.0
+    },
+    {
+     "datum": "2026-12-17",
+     "stangning": 279.2
     }
    ],
    "namn": "Novo Nordisk B"
@@ -646,7 +646,7 @@
    "foregaende_stangning": 3210.96,
    "forandring_pct": 1.07,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-18",
    "historik": [
     {
      "datum": "2026-12-04",
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-18",
-   "stangning": 10.5169,
+   "stangning": 10.5393,
    "foregaende_datum": "2026-12-17",
    "foregaende_stangning": 10.6499,
-   "forandring_pct": -1.25,
+   "forandring_pct": -1.04,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-18",
-     "stangning": 10.5169
+     "stangning": 10.5393
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-18",
-   "stangning": 1.5085,
+   "stangning": 1.5091,
    "foregaende_datum": "2026-12-17",
    "foregaende_stangning": 1.5204,
-   "forandring_pct": -0.78,
+   "forandring_pct": -0.74,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-18",
-     "stangning": 1.5085
+     "stangning": 1.5091
     }
    ],
    "namn": "DKK/SEK"
@@ -800,16 +800,11 @@
  },
  "fonder": {
   "Avanza Zero": {
-   "datum": "2026-12-16",
-   "nav": 557.45,
-   "forandring_pct": -1.09,
+   "datum": "2026-12-17",
+   "nav": 563.4,
+   "forandring_pct": 1.07,
    "avanza_id": 41567,
    "historik": [
-    {
-     "datum": "2026-11-17",
-     "nav": 570.38,
-     "forandring_pct": -1.61
-    },
     {
      "datum": "2026-11-18",
      "nav": 565.05,
@@ -904,6 +899,11 @@
      "datum": "2026-12-16",
      "nav": 557.45,
      "forandring_pct": -1.09
+    },
+    {
+     "datum": "2026-12-17",
+     "nav": 563.4,
+     "forandring_pct": 1.07
     }
    ]
   },
@@ -1154,85 +1154,13 @@
    "kalla": "Yahoo Finance Video"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang",
-   "lank": "https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Could Nvidia be 'dead money' for a while?",
-   "lank": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Musk disputes SpaceX chip report as Broadcom says 5 customers drive half its sales",
-   "lank": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcom-says-5-customers-drive-half-its-sales-165851446.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-151419262.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
-   "lank": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
-   "lank": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
    "instrument": "Novo Nordisk B",
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
    "datum": "2026-12-17",
-   "rubrik": "Novo Nordisk wins FDA approval for next-generation obesity shot Glemway",
+   "rubrik": "Novo Nordisk wins FDA approval for next-generation obesity shot Glemway; stock up",
    "lank": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-wins-fda-approval-231200991.html",
    "kalla": "Investing.com"
-  },
-  {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
-   "lank": "https://www.fool.com/investing/2026/12/17/2-weight-loss-drug-stocks-to-buy-that-arent-eli-lilly-or-novo-nordisk/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Novo Nordisk (NVO) Advances But Underperforms Market: Key Facts",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-nvo-advances-underperforms-214504869.html",
-   "kalla": "Zacks"
   },
   {
    "instrument": "AST SpaceMobile",
@@ -1242,6 +1170,33 @@
    "rubrik": "SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile",
    "lank": "https://stocktwits.com/news-articles/markets/equity/spcx-outruns-pl-rklb-cant-catch-asts-week-space-race-yss-trails-by-a-mile/cNddXkdRaPi",
    "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Investors are having a risky love affair with Nvidia",
+   "lank": "https://www.usatoday.com/story/money/personal-finance/2026/12/18/investment-portfolio-diversification-risk/93281112007/",
+   "kalla": "USA TODAY"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "‘I bet £7,000 on the Nvidia honeypot scandal’",
+   "lank": "https://uk.finance.yahoo.com/news/bet-7-000-nvidia-honeypot-100000613.html",
+   "kalla": "The Telegraph"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
+   "lank": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "SpaceX",
@@ -1260,6 +1215,24 @@
    "rubrik": "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
    "lank": "https://www.thestreet.com/investing/stocks/elon-musk-denies-plans-for-broadcom-chip-changes-spacex-story",
    "kalla": "TheStreet"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
+   "lank": "https://www.fool.com/investing/2026/12/18/tesla-robotaxi-fleet-passed-1500-cars-how-many-needs-justify-stock-price/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
+   "lank": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "Tesla",
@@ -1293,8 +1266,17 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "Anthropic or SpaceX: If You'd Invested $10,000 at Each IPO, Here's How Much You'd Have Today",
-   "lank": "https://www.fool.com/investing/2026/12/18/anthropic-or-spacex-if-you-d-invested-10000-at-each-ipo-heres-how-much-you-d-have-today/",
+   "rubrik": "Anthropic Has “Lost Nine Points of Market Share” in Six Months, per Ramp. Its Premium Valuation Assumes the Opposite",
+   "lank": "https://www.tikr.com/blog/anthropic-has-lost-nine-points-of-market-share-in-six-months-per-ramp-its-premium-valuation-assumes-the-opposite?ref=yahoofinance&tlnk=yf-261218-9gm9gqvv",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock?",
+   "lank": "https://www.fool.com/investing/2026/12/18/anthropic-is-already-worth-more-than-all-but-7-companies-in-the-s-and-p-500-is-it-too-late-to-buy-the-stock/",
    "kalla": "Motley Fool"
   },
   {
@@ -1302,9 +1284,27 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "Jim Cramer gives blunt warning about Anthropic stock",
-   "lank": "https://www.thestreet.com/investing/stocks/jim-cramer-gives-blunt-warning-about-anthropic-stock",
-   "kalla": "TheStreet"
+   "rubrik": "Anthropic or SpaceX: If You'd Invested $10,000 at Each IPO, Here's How Much You'd Have Today",
+   "lank": "https://www.fool.com/investing/2026/12/18/anthropic-or-spacex-if-you-d-invested-10000-at-each-ipo-heres-how-much-you-d-have-today/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Novo Nordisk Shares Gain on U.S. Approval of Next-Generation Weight-Loss Drug",
+   "lank": "https://www.wsj.com/health/pharma/novo-nordisk-shares-gain-on-u-s-approval-of-next-generation-weight-loss-drug-b1a6fe87?siteid=yhoof2&yptr=yahoo",
+   "kalla": "The Wall Street Journal"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "European shares steady as investors digest ECB decision; Novo Nordisk gains",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/european-shares-steady-investors-digest-082742082.html",
+   "kalla": "Reuters"
   }
  ]
 }
