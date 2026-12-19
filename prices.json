@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-19T00:53:15+00:00",
+ "hamtad": "2026-12-19T06:36:47+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -640,18 +640,14 @@
   },
   "^OMX": {
    "valuta": "SEK",
-   "datum": "2026-12-17",
-   "stangning": 3245.4399,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 3210.96,
-   "forandring_pct": 1.07,
+   "datum": "2026-12-18",
+   "stangning": 3282.4299,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 3245.4399,
+   "forandring_pct": 1.14,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 3359.21
-    },
     {
      "datum": "2026-12-07",
      "stangning": 3357.02
@@ -687,6 +683,10 @@
     {
      "datum": "2026-12-17",
      "stangning": 3245.4399
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 3282.4299
     }
    ],
    "namn": "OMXS30"
@@ -1190,51 +1190,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
-   "lank": "https://www.tikr.com/blog/forget-nvidia-spacex-has-more-to-lose-from-anthropics-possible-17-billion-chip-borrowing?ref=yahoofinance&tlnk=yf-261218-85x4ccw8",
-   "kalla": "TIKR"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s",
-   "kalla": "Stocktwits"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-no-longer-trillionaire-233008016.html",
-   "kalla": "Benzinga"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s",
-   "kalla": "Stocktwits"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-   "lank": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-   "kalla": "Barrons.com"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1251,15 +1206,6 @@
    "rubrik": "Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD",
    "lank": "https://www.tikr.com/blog/nvidia-has-now-been-removed-from-the-broader-semi-trade-per-ted-mortonson-its-troubles-wont-sink-broadcom-and-amd?ref=yahoofinance&tlnk=yf-261218-23m64ffg",
    "kalla": "TIKR"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/wells-fargo-sets-650-amd-170313571.html",
-   "kalla": "GuruFocus.com"
   },
   {
    "instrument": "Anthropic",
@@ -1323,6 +1269,60 @@
    "rubrik": "Novo Nordisk Gets a Second Shot at Lilly",
    "lank": "https://app.moby.co/home/news/news-novo-nordisk-gets-a-second-shot-at-lilly?utm_source=yahoo_finance&utm_medium=rss",
    "kalla": "Moby"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-19",
+   "rubrik": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html",
+   "kalla": "Benzinga"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-19",
+   "rubrik": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "lank": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
+   "kalla": "Investor's Business Daily"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-19",
+   "rubrik": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
+   "lank": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla",
+   "kalla": "TheStreet"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-19",
+   "rubrik": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
+   "lank": "https://www.fool.com/investing/2026/12/18/not-robotaxis-not-energy-the-business-elon-musk-says-will-be-80-of-teslas-revenue-doesnt-have-a-single-paying-customer-yet/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-19",
+   "rubrik": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "lank": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
+   "kalla": "Investor's Business Daily"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-19",
+   "rubrik": "Wells Fargo rethinks AMD, Micron stocks ahead of 2027",
+   "lank": "https://www.thestreet.com/investing/stocks/wells-fargo-rethinks-amd-micron-stocks-2027",
+   "kalla": "TheStreet"
   }
  ]
 }
