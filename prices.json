@@ -1,21 +1,17 @@
 {
- "hamtad": "2026-12-18T10:29:17+00:00",
+ "hamtad": "2026-12-19T00:53:15+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
    "valuta": "USD",
-   "datum": "2026-12-17",
-   "stangning": 3.09,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 2.82,
-   "forandring_pct": 9.57,
+   "datum": "2026-12-18",
+   "stangning": 3.04,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 3.09,
+   "forandring_pct": -1.62,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 4.21
-    },
     {
      "datum": "2026-12-07",
      "stangning": 3.565
@@ -51,24 +47,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 3.09
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 3.04
     }
    ],
    "namn": "Alvotech"
   },
   "ASTS": {
    "valuta": "USD",
-   "datum": "2026-12-17",
-   "stangning": 25.96,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 23.02,
-   "forandring_pct": 12.77,
+   "datum": "2026-12-18",
+   "stangning": 28.12,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 25.96,
+   "forandring_pct": 8.32,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 27.94
-    },
     {
      "datum": "2026-12-07",
      "stangning": 26.89
@@ -104,24 +100,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 25.96
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 28.12
     }
    ],
    "namn": "AST SpaceMobile"
   },
   "NVDA": {
    "valuta": "USD",
-   "datum": "2026-12-17",
-   "stangning": 137.77,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 123.28,
-   "forandring_pct": 11.75,
+   "datum": "2026-12-18",
+   "stangning": 141.22,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 137.77,
+   "forandring_pct": 2.5,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 138.81
-    },
     {
      "datum": "2026-12-07",
      "stangning": 130.87
@@ -157,24 +153,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 137.77
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 141.22
     }
    ],
    "namn": "NVIDIA"
   },
   "PSNY": {
    "valuta": "USD",
-   "datum": "2026-12-17",
-   "stangning": 2.15,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 2.3,
-   "forandring_pct": -6.52,
+   "datum": "2026-12-18",
+   "stangning": 2.57,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 2.15,
+   "forandring_pct": 19.53,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 2.83
-    },
     {
      "datum": "2026-12-07",
      "stangning": 2.34
@@ -210,24 +206,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 2.15
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 2.57
     }
    ],
    "namn": "Polestar"
   },
   "SPCX": {
    "valuta": "USD",
-   "datum": "2026-12-17",
-   "stangning": 152.41,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 147.21,
-   "forandring_pct": 3.53,
+   "datum": "2026-12-18",
+   "stangning": 154.0,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 152.41,
+   "forandring_pct": 1.04,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 132.01
-    },
     {
      "datum": "2026-12-07",
      "stangning": 128.2
@@ -263,24 +259,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 152.41
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 154.0
     }
    ],
    "namn": "SpaceX"
   },
   "TSLA": {
    "valuta": "USD",
-   "datum": "2026-12-17",
-   "stangning": 376.03,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 363.56,
-   "forandring_pct": 3.43,
+   "datum": "2026-12-18",
+   "stangning": 393.33,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 376.03,
+   "forandring_pct": 4.6,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 410.65
-    },
     {
      "datum": "2026-12-07",
      "stangning": 368.12
@@ -316,24 +312,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 376.03
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 393.33
     }
    ],
    "namn": "Tesla"
   },
   "AMD": {
    "valuta": "USD",
-   "datum": "2026-12-17",
-   "stangning": 507.18,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 454.45,
-   "forandring_pct": 11.6,
+   "datum": "2026-12-18",
+   "stangning": 512.84,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 507.18,
+   "forandring_pct": 1.12,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 451.14
-    },
     {
      "datum": "2026-12-07",
      "stangning": 428.69
@@ -369,24 +365,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 507.18
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 512.84
     }
    ],
    "namn": "AMD"
   },
   "ANT": {
    "valuta": "USD",
-   "datum": "2026-12-17",
-   "stangning": 137.5,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 131.4,
-   "forandring_pct": 4.64,
+   "datum": "2026-12-18",
+   "stangning": 155.07,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 137.5,
+   "forandring_pct": 12.78,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 126.0
-    },
     {
      "datum": "2026-12-07",
      "stangning": 115.68
@@ -422,6 +418,10 @@
     {
      "datum": "2026-12-17",
      "stangning": 137.5
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 155.07
     }
    ],
    "namn": "Anthropic"
@@ -434,7 +434,7 @@
    "foregaende_stangning": 331.2,
    "forandring_pct": -0.24,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-18",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-04",
@@ -487,7 +487,7 @@
    "foregaende_stangning": 331.1,
    "forandring_pct": -0.24,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-18",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-04",
@@ -540,7 +540,7 @@
    "foregaende_stangning": 9.04,
    "forandring_pct": -0.38,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-18",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-04",
@@ -593,7 +593,7 @@
    "foregaende_stangning": 278.0,
    "forandring_pct": 0.43,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-18",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-04",
@@ -646,7 +646,7 @@
    "foregaende_stangning": 3210.96,
    "forandring_pct": 1.07,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-18",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-04",
@@ -693,18 +693,14 @@
   },
   "USDSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-18",
-   "stangning": 10.5393,
-   "foregaende_datum": "2026-12-17",
-   "foregaende_stangning": 10.6499,
-   "forandring_pct": -1.04,
+   "datum": "2026-12-19",
+   "stangning": 10.5399,
+   "foregaende_datum": "2026-12-18",
+   "foregaende_stangning": 10.5427,
+   "forandring_pct": -0.03,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-07",
-     "stangning": 10.3756
-    },
     {
      "datum": "2026-12-08",
      "stangning": 10.3213
@@ -739,25 +735,25 @@
     },
     {
      "datum": "2026-12-18",
-     "stangning": 10.5393
+     "stangning": 10.5427
+    },
+    {
+     "datum": "2026-12-19",
+     "stangning": 10.5399
     }
    ],
    "namn": "USD/SEK"
   },
   "DKKSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-18",
-   "stangning": 1.5091,
-   "foregaende_datum": "2026-12-17",
-   "foregaende_stangning": 1.5204,
-   "forandring_pct": -0.74,
+   "datum": "2026-12-19",
+   "stangning": 1.5016,
+   "foregaende_datum": "2026-12-18",
+   "foregaende_stangning": 1.5132,
+   "forandring_pct": -0.77,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-07",
-     "stangning": 1.5023
-    },
     {
      "datum": "2026-12-08",
      "stangning": 1.5015
@@ -792,7 +788,11 @@
     },
     {
      "datum": "2026-12-18",
-     "stangning": 1.5091
+     "stangning": 1.5132
+    },
+    {
+     "datum": "2026-12-19",
+     "stangning": 1.5016
     }
    ],
    "namn": "DKK/SEK"
@@ -908,16 +908,11 @@
    ]
   },
   "Spiltan Aktiefond Investmentbolag": {
-   "datum": "2026-12-17",
-   "nav": 1018.05,
-   "forandring_pct": 1.34,
+   "datum": "2026-12-18",
+   "nav": 1028.55,
+   "forandring_pct": 1.03,
    "avanza_id": 325406,
    "historik": [
-    {
-     "datum": "2026-11-20",
-     "nav": 989.63,
-     "forandring_pct": -2.62
-    },
     {
      "datum": "2026-11-23",
      "nav": 1016.44,
@@ -1012,6 +1007,11 @@
      "datum": "2026-12-17",
      "nav": 1018.05,
      "forandring_pct": 1.34
+    },
+    {
+     "datum": "2026-12-18",
+     "nav": 1028.55,
+     "forandring_pct": 1.03
     }
    ]
   }
@@ -1100,15 +1100,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "Volvo Cars",
-   "symbol": "VOLCAR-B.ST",
-   "typ": "Nyhet",
-   "datum": "2026-12-15",
-   "rubrik": "Volvo confirms talks with Geely over Belgium and China factories",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/volvo-confirms-talks-geely-over-190932322.html",
-   "kalla": "Investing.com"
-  },
-  {
    "instrument": "Alvotech",
    "symbol": "ALVO",
    "typ": "Nyhet",
@@ -1136,31 +1127,22 @@
    "kalla": "24/7 Wall St."
   },
   {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
+   "instrument": "Alvotech",
+   "symbol": "ALVO",
    "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "AST SpaceMobile (ASTS) Achieves FirstNet Satellite To Terrestrial Handoffs",
-   "lank": "https://finance.yahoo.com/technology/articles/ast-spacemobile-asts-achieves-firstnet-180734152.html",
+   "datum": "2026-12-18",
+   "rubrik": "Could FDA Approvals Alter The Investment Case For Alvotech (ALVO)?",
+   "lank": "https://finance.yahoo.com/healthcare/articles/could-fda-approvals-alter-investment-181210229.html",
    "kalla": "Simply Wall St."
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
-   "lank": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-17",
-   "rubrik": "Novo Nordisk wins FDA approval for next-generation obesity shot Glemway; stock up",
-   "lank": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-wins-fda-approval-231200991.html",
-   "kalla": "Investing.com"
+   "datum": "2026-12-18",
+   "rubrik": "Hold AST SpaceMobile Near $26: Why 670% Trailing Growth Still Faces a $628M Reality Check",
+   "lank": "https://247wallst.com/investing/2026/12/18/hold-ast-spacemobile-near-26-why-670-trailing-growth-still-faces-a-628m-reality-check/",
+   "kalla": "24/7 Wall St."
   },
   {
    "instrument": "AST SpaceMobile",
@@ -1176,125 +1158,143 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "Investors are having a risky love affair with Nvidia",
-   "lank": "https://www.usatoday.com/story/money/personal-finance/2026/12/18/investment-portfolio-diversification-risk/93281112007/",
-   "kalla": "USA TODAY"
+   "rubrik": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
+   "lank": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "‘I bet £7,000 on the Nvidia honeypot scandal’",
-   "lank": "https://uk.finance.yahoo.com/news/bet-7-000-nvidia-honeypot-100000613.html",
-   "kalla": "The Telegraph"
+   "rubrik": "Nvidia board talked to administration on Huang return day after removal: NYT",
+   "lank": "https://finance.yahoo.com/video/nvidia-board-talked-to-administration-on-huang-return-day-after-removal-nyt-213710445.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
+   "lank": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
-   "lank": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/",
-   "kalla": "Motley Fool"
+   "rubrik": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+   "lank": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "Anthropic or SpaceX: If You'd Invested $10,000 at Each IPO, Here's How Much You'd Have Today",
-   "lank": "https://www.fool.com/investing/2026/12/18/anthropic-or-spacex-if-you-d-invested-10000-at-each-ipo-heres-how-much-you-d-have-today/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
-   "lank": "https://www.thestreet.com/investing/stocks/elon-musk-denies-plans-for-broadcom-chip-changes-spacex-story",
-   "kalla": "TheStreet"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
-   "lank": "https://www.fool.com/investing/2026/12/18/tesla-robotaxi-fleet-passed-1500-cars-how-many-needs-justify-stock-price/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
-   "lank": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
-   "lank": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Advanced Micro Devices (AMD) Gets 20% Faster AI Math On Existing GPUs",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-032016301.html",
-   "kalla": "Simply Wall St."
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-owns-013855631.html",
-   "kalla": "Insider Monkey"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Anthropic Has “Lost Nine Points of Market Share” in Six Months, per Ramp. Its Premium Valuation Assumes the Opposite",
-   "lank": "https://www.tikr.com/blog/anthropic-has-lost-nine-points-of-market-share-in-six-months-per-ramp-its-premium-valuation-assumes-the-opposite?ref=yahoofinance&tlnk=yf-261218-9gm9gqvv",
+   "rubrik": "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
+   "lank": "https://www.tikr.com/blog/forget-nvidia-spacex-has-more-to-lose-from-anthropics-possible-17-billion-chip-borrowing?ref=yahoofinance&tlnk=yf-261218-85x4ccw8",
    "kalla": "TIKR"
   },
   {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock?",
-   "lank": "https://www.fool.com/investing/2026/12/18/anthropic-is-already-worth-more-than-all-but-7-companies-in-the-s-and-p-500-is-it-too-late-to-buy-the-stock/",
-   "kalla": "Motley Fool"
+   "rubrik": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-no-longer-trillionaire-233008016.html",
+   "kalla": "Benzinga"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+   "lank": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
+   "kalla": "Barrons.com"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
+   "lank": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD",
+   "lank": "https://www.tikr.com/blog/nvidia-has-now-been-removed-from-the-broader-semi-trade-per-ted-mortonson-its-troubles-wont-sink-broadcom-and-amd?ref=yahoofinance&tlnk=yf-261218-23m64ffg",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/wells-fargo-sets-650-amd-170313571.html",
+   "kalla": "GuruFocus.com"
   },
   {
    "instrument": "Anthropic",
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "Anthropic or SpaceX: If You'd Invested $10,000 at Each IPO, Here's How Much You'd Have Today",
-   "lank": "https://www.fool.com/investing/2026/12/18/anthropic-or-spacex-if-you-d-invested-10000-at-each-ipo-heres-how-much-you-d-have-today/",
-   "kalla": "Motley Fool"
+   "rubrik": "Anthropic market cap tops $2 trillion as stock soars to record high",
+   "lank": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html",
+   "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
+   "instrument": "Anthropic",
+   "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "Novo Nordisk Shares Gain on U.S. Approval of Next-Generation Weight-Loss Drug",
-   "lank": "https://www.wsj.com/health/pharma/novo-nordisk-shares-gain-on-u-s-approval-of-next-generation-weight-loss-drug-b1a6fe87?siteid=yhoof2&yptr=yahoo",
+   "rubrik": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
+   "lank": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Could Anthropic set the pace for consolidating AI revenue?",
+   "lank": "https://finance.yahoo.com/video/could-anthropic-set-the-pace-for-consolidating-ai-revenue-181542476.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "Volvo Cars",
+   "symbol": "VOLCAR-B.ST",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Volvo Car Sells China Plant to Geely Auto, Forms JV to Run Belgian Factory",
+   "lank": "https://www.wsj.com/business/volvo-car-sells-china-plant-to-geely-auto-forms-jv-to-run-belgian-factory-217d8fd3?siteid=yhoof2&yptr=yahoo",
    "kalla": "The Wall Street Journal"
   },
   {
@@ -1302,9 +1302,27 @@
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
    "datum": "2026-12-18",
-   "rubrik": "European shares steady as investors digest ECB decision; Novo Nordisk gains",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/european-shares-steady-investors-digest-082742082.html",
-   "kalla": "Reuters"
+   "rubrik": "Novo Wins Approval For Next-Gen Obesity Drug. But Lilly's Lead Looks Unassailable.",
+   "lank": "https://www.investors.com/news/technology/novo-stock-glemway-cagrisema-approved-eli-lilly-stock/?src=A00220&yptr=yahoo",
+   "kalla": "Investor's Business Daily"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Novo Nordisk Stocks Fall 3.95% Despite FDA Approval of Glemway",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-stocks-fall-3-180022399.html",
+   "kalla": "GuruFocus.com"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-18",
+   "rubrik": "Novo Nordisk Gets a Second Shot at Lilly",
+   "lank": "https://app.moby.co/home/news/news-novo-nordisk-gets-a-second-shot-at-lilly?utm_source=yahoo_finance&utm_medium=rss",
+   "kalla": "Moby"
   }
  ]
 }
