@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-19T06:36:47+00:00",
+ "hamtad": "2026-12-19T09:59:06+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -428,18 +428,14 @@
   },
   "VOLV-A.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-17",
-   "stangning": 330.4,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 331.2,
-   "forandring_pct": -0.24,
+   "datum": "2026-12-18",
+   "stangning": 335.0,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 330.4,
+   "forandring_pct": 1.39,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 345.8
-    },
     {
      "datum": "2026-12-07",
      "stangning": 346.4
@@ -475,24 +471,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 330.4
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 335.0
     }
    ],
    "namn": "Volvo A"
   },
   "VOLV-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-17",
-   "stangning": 330.3,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 331.1,
-   "forandring_pct": -0.24,
+   "datum": "2026-12-18",
+   "stangning": 335.1,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 330.3,
+   "forandring_pct": 1.45,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 345.3
-    },
     {
      "datum": "2026-12-07",
      "stangning": 346.1
@@ -528,24 +524,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 330.3
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 335.1
     }
    ],
    "namn": "Volvo B"
   },
   "VOLCAR-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-17",
-   "stangning": 9.006,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 9.04,
-   "forandring_pct": -0.38,
+   "datum": "2026-12-18",
+   "stangning": 8.826,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 9.006,
+   "forandring_pct": -2.0,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 9.548
-    },
     {
      "datum": "2026-12-07",
      "stangning": 9.75
@@ -581,24 +577,24 @@
     {
      "datum": "2026-12-17",
      "stangning": 9.006
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 8.826
     }
    ],
    "namn": "Volvo Cars"
   },
   "NOVO-B.CO": {
    "valuta": "DKK",
-   "datum": "2026-12-17",
-   "stangning": 279.2,
-   "foregaende_datum": "2026-12-16",
-   "foregaende_stangning": 278.0,
-   "forandring_pct": 0.43,
+   "datum": "2026-12-18",
+   "stangning": 272.95,
+   "foregaende_datum": "2026-12-17",
+   "foregaende_stangning": 279.2,
+   "forandring_pct": -2.24,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-04",
-     "stangning": 286.2
-    },
     {
      "datum": "2026-12-07",
      "stangning": 282.75
@@ -634,6 +630,10 @@
     {
      "datum": "2026-12-17",
      "stangning": 279.2
+    },
+    {
+     "datum": "2026-12-18",
+     "stangning": 272.95
     }
    ],
    "namn": "Novo Nordisk B"
@@ -1172,24 +1172,6 @@
    "kalla": "Yahoo Finance Video"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
-   "lank": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-18",
-   "rubrik": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1271,6 +1253,33 @@
    "kalla": "Moby"
   },
   {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-19",
+   "rubrik": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shock-investors-looking-okta-071106617.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-19",
+   "rubrik": "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
+   "lank": "https://www.fool.com/investing/2026/12/19/prediction-spacex-will-be-the-most-watched-stock-of-2027-and-elon-musk-is-only-part-of-the-reason/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-19",
+   "rubrik": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
+   "lank": "https://www.fool.com/investing/2026/12/19/spacex-32-billion-in-new-debt-comes-with-a-costly-surprise/",
+   "kalla": "Motley Fool"
+  },
+  {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
@@ -1280,13 +1289,13 @@
    "kalla": "Benzinga"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
+   "instrument": "Tesla",
+   "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-19",
-   "rubrik": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-   "lank": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
-   "kalla": "Investor's Business Daily"
+   "rubrik": "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
+   "lank": "https://www.fool.com/investing/2026/12/19/prediction-spacex-will-be-the-most-watched-stock-of-2027-and-elon-musk-is-only-part-of-the-reason/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "Tesla",
@@ -1305,15 +1314,6 @@
    "rubrik": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
    "lank": "https://www.fool.com/investing/2026/12/18/not-robotaxis-not-energy-the-business-elon-musk-says-will-be-80-of-teslas-revenue-doesnt-have-a-single-paying-customer-yet/",
    "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-19",
-   "rubrik": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-   "lank": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
-   "kalla": "Investor's Business Daily"
   },
   {
    "instrument": "AMD",
