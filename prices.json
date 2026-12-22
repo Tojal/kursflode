@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T02:51:43+00:00",
+ "hamtad": "2026-12-22T07:41:53+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-22",
-   "stangning": 10.5087,
+   "stangning": 10.5182,
    "foregaende_datum": "2026-12-21",
    "foregaende_stangning": 10.5332,
-   "forandring_pct": -0.23,
+   "forandring_pct": -0.14,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-22",
-     "stangning": 10.5087
+     "stangning": 10.5182
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-22",
-   "stangning": 1.5004,
+   "stangning": 1.5009,
    "foregaende_datum": "2026-12-21",
    "foregaende_stangning": 1.5048,
-   "forandring_pct": -0.29,
+   "forandring_pct": -0.26,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-22",
-     "stangning": 1.5004
+     "stangning": 1.5009
     }
    ],
    "namn": "DKK/SEK"
@@ -1109,24 +1109,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Device Partner",
-   "lank": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-ast-spacemobile-jumps-on-carrier-joint-venture-naming-it-direct-to-device-partner/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Is AST SpaceMobile Stock a Buy After AT&T, Verizon, and T-Mobile's Joint Venture Picked It as a Satellite Partner?",
-   "lank": "https://www.fool.com/investing/2026/12/21/is-ast-spacemobile-stock-a-buy-after-at-and-t-verizon-and-t-mobile-s-joint-venture-picked-it-as-a-satellite-partner/",
-   "kalla": "Motley Fool"
-  },
-  {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
@@ -1143,15 +1125,6 @@
    "rubrik": "Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says",
    "lank": "https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html",
    "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
-   "lank": "https://finance.yahoo.com/video/ways-to-survive-the-ai-trade-in-2027-catalysts-to-nvidia-rally-150432878.html",
-   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "SpaceX",
@@ -1172,13 +1145,13 @@
    "kalla": "Yahoo Finance Video"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
+   "instrument": "Tesla",
+   "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-21",
-   "rubrik": "SpaceX eyes Starship launch retry after scrubbing over leak",
-   "lank": "https://finance.yahoo.com/video/spacex-eyes-starship-launch-retry-after-scrubbing-over-leak-143540167.html",
-   "kalla": "Yahoo Finance Video"
+   "rubrik": "A $40 Million Reason to Buy Tesla Stock Today",
+   "lank": "https://www.barchart.com/story/news/9385144/a-40-million-reason-to-buy-tesla-stock-today",
+   "kalla": "Barchart"
   },
   {
    "instrument": "Tesla",
@@ -1188,15 +1161,6 @@
    "rubrik": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
    "lank": "https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/",
    "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/cNdQmMQRaES",
-   "kalla": "Stocktwits"
   },
   {
    "instrument": "AMD",
@@ -1296,6 +1260,42 @@
    "rubrik": "What Could Novo Nordisk (CPSE:NOVO B) FDA Approval Mean For Its Obesity Push?",
    "lank": "https://finance.yahoo.com/healthcare/articles/could-novo-nordisk-cpse-novo-171158465.html",
    "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broadband Plan",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/asts-nokia-ligado-fcc-96-satellite-broadband-plan/cNdhIP9Ra44",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "AST SpaceMobile (ASTS) Skyrockets After Landing This Massive New Deal",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-skyrockets-landing-041144850.html",
+   "kalla": "Insider Monkey"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First — Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/dan-ives-march-2027-tech-recovery-3-things-right-jim-cramer-nvda-orcl-turning-tide/cNdhIPYRa4I",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
+   "lank": "https://www.fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "Tesla",
