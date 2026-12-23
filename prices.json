@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-23T01:44:17+00:00",
+ "hamtad": "2026-12-23T07:30:36+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-23",
-   "stangning": 10.5191,
+   "stangning": 10.5392,
    "foregaende_datum": "2026-12-22",
    "foregaende_stangning": 10.4983,
-   "forandring_pct": 0.2,
+   "forandring_pct": 0.39,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-23",
-     "stangning": 10.5191
+     "stangning": 10.5392
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-23",
-   "stangning": 1.5028,
+   "stangning": 1.5041,
    "foregaende_datum": "2026-12-22",
    "foregaende_stangning": 1.5034,
-   "forandring_pct": -0.04,
+   "forandring_pct": 0.05,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-23",
-     "stangning": 1.5028
+     "stangning": 1.5041
     }
    ],
    "namn": "DKK/SEK"
@@ -1208,24 +1208,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-22",
-   "rubrik": "The 3 events that shaped Tesla in 2026",
-   "lank": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-22",
-   "rubrik": "Tesla: 3 wild events that defined an eventful 2026",
-   "lank": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1280,13 +1262,49 @@
    "kalla": "Insider Monkey"
   },
   {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-23",
+   "rubrik": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/dan-ives-jensen-huang-wrong-nvidia-succession-battle-spill-into-2027/cNdKOFeRaIH",
+   "kalla": "Stocktwits"
+  },
+  {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-23",
-   "rubrik": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
-   "kalla": "Moneywise"
+   "rubrik": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html",
+   "kalla": "Benzinga"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-23",
+   "rubrik": "NIO Stock Trails TSLA, RIVN, LI In 2026 — The EV Maker Is Betting On CATL And Tesla-Style Battery Tech For 2027 Comeback",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/nio-stock-trails-tsla-rivn-li-2026-betting-catl-tesla-style-battery-tech-2027/cNdKJCuRaI8",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-23",
+   "rubrik": "Moderna Stock’s 745% Surge Beats Tesla’s Historic 2020 Rally — Here’s How One Strategist Is Playing MRNA Into 2027",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/moderna-stock-s-745-surge-beats-tesla-s-historic-2020-rally-here-s-how-one-strategist-is-playing-mrna-into-2027/cNdK7WaRaIV",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-23",
+   "rubrik": "Why Advanced Micro Devices (AMD) Doubters Were Wrong Before A 121% Gain",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-amd-051044622.html",
+   "kalla": "Simply Wall St."
   }
  ]
 }
