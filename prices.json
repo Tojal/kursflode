@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-22T11:27:33+00:00",
+ "hamtad": "2026-12-23T01:44:17+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -434,7 +434,7 @@
    "foregaende_stangning": 335.0,
    "forandring_pct": 1.97,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-22",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-08",
@@ -487,7 +487,7 @@
    "foregaende_stangning": 335.1,
    "forandring_pct": 1.73,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-22",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-08",
@@ -540,7 +540,7 @@
    "foregaende_stangning": 8.826,
    "forandring_pct": 3.81,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-22",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-08",
@@ -593,7 +593,7 @@
    "foregaende_stangning": 272.95,
    "forandring_pct": -1.23,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-22",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-08",
@@ -646,7 +646,7 @@
    "foregaende_stangning": 3282.4299,
    "forandring_pct": 0.64,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-22",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-08",
@@ -693,18 +693,14 @@
   },
   "USDSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-22",
-   "stangning": 10.5091,
-   "foregaende_datum": "2026-12-21",
-   "foregaende_stangning": 10.5332,
-   "forandring_pct": -0.23,
+   "datum": "2026-12-23",
+   "stangning": 10.5191,
+   "foregaende_datum": "2026-12-22",
+   "foregaende_stangning": 10.4983,
+   "forandring_pct": 0.2,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-09",
-     "stangning": 10.3461
-    },
     {
      "datum": "2026-12-10",
      "stangning": 10.3222
@@ -739,25 +735,25 @@
     },
     {
      "datum": "2026-12-22",
-     "stangning": 10.5091
+     "stangning": 10.4983
+    },
+    {
+     "datum": "2026-12-23",
+     "stangning": 10.5191
     }
    ],
    "namn": "USD/SEK"
   },
   "DKKSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-22",
-   "stangning": 1.5016,
-   "foregaende_datum": "2026-12-21",
-   "foregaende_stangning": 1.5048,
-   "forandring_pct": -0.21,
+   "datum": "2026-12-23",
+   "stangning": 1.5028,
+   "foregaende_datum": "2026-12-22",
+   "foregaende_stangning": 1.5034,
+   "forandring_pct": -0.04,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-09",
-     "stangning": 1.5043
-    },
     {
      "datum": "2026-12-10",
      "stangning": 1.504
@@ -792,7 +788,11 @@
     },
     {
      "datum": "2026-12-22",
-     "stangning": 1.5016
+     "stangning": 1.5034
+    },
+    {
+     "datum": "2026-12-23",
+     "stangning": 1.5028
     }
    ],
    "namn": "DKK/SEK"
@@ -908,16 +908,11 @@
    ]
   },
   "Spiltan Aktiefond Investmentbolag": {
-   "datum": "2026-12-21",
-   "nav": 1033.6,
-   "forandring_pct": 0.49,
+   "datum": "2026-12-22",
+   "nav": 1040.78,
+   "forandring_pct": 0.69,
    "avanza_id": 325406,
    "historik": [
-    {
-     "datum": "2026-11-24",
-     "nav": 1004.91,
-     "forandring_pct": -1.13
-    },
     {
      "datum": "2026-11-25",
      "nav": 999.39,
@@ -1012,6 +1007,11 @@
      "datum": "2026-12-21",
      "nav": 1033.6,
      "forandring_pct": 0.49
+    },
+    {
+     "datum": "2026-12-22",
+     "nav": 1040.78,
+     "forandring_pct": 0.69
     }
    ]
   }
@@ -1100,67 +1100,13 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-   "lank": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-21",
-   "rubrik": "SpaceX catches Super Heavy booster for first time in latest Starship launch",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-super-heavy-booster-for-first-time-in-latest-starship-launch-220345941.html",
+   "rubrik": "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry",
+   "lank": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-both-starship-and-super-heavy-booster-in-major-milestone-for-space-industry-200041514.html",
    "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "SpaceX launches Starship 16 following fuel leak delay",
-   "lank": "https://finance.yahoo.com/video/spacex-launches-starship-16-following-fuel-leak-delay-213244899.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "A $40 Million Reason to Buy Tesla Stock Today",
-   "lank": "https://www.barchart.com/story/news/9385144/a-40-million-reason-to-buy-tesla-stock-today",
-   "kalla": "Barchart"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
-   "lank": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
-   "lank": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Anthropic stock stumbles after joining the Nasdaq-100",
-   "lank": "https://finance.yahoo.com/video/anthropic-stock-stumbles-after-joining-the-nasdaq-100-213939969.html",
-   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "Volvo Cars",
@@ -1199,48 +1145,39 @@
    "kalla": "TIKR"
   },
   {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "What Could Novo Nordisk (CPSE:NOVO B) FDA Approval Mean For Its Obesity Push?",
-   "lank": "https://finance.yahoo.com/healthcare/articles/could-novo-nordisk-cpse-novo-171158465.html",
-   "kalla": "Simply Wall St."
+   "datum": "2026-12-22",
+   "rubrik": "Is AST SpaceMobile Stock A Buy At $33?",
+   "lank": "https://www.trefis.com/stock/asts/articles/637550/is-ast-spacemobile-stock-a-buy-at-33/2026-12-22",
+   "kalla": "Trefis"
   },
   {
    "instrument": "AST SpaceMobile",
    "symbol": "ASTS",
    "typ": "Nyhet",
    "datum": "2026-12-22",
-   "rubrik": "ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broadband Plan",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/asts-nokia-ligado-fcc-96-satellite-broadband-plan/cNdhIP9Ra44",
-   "kalla": "Stocktwits"
+   "rubrik": "AST SpaceMobile Is Down 7% Today and 58% This Year Despite a Big Three Wireless Carrier Win. Can ASTS Hit $53 by 2028?",
+   "lank": "https://247wallst.com/investing/2026/12/22/ast-spacemobile-is-down-7-today-and-58-this-year-despite-a-big-three-wireless-carrier-win-can-asts-hit-53-by-2028/",
+   "kalla": "24/7 Wall St."
   },
   {
    "instrument": "AST SpaceMobile",
    "symbol": "ASTS",
    "typ": "Nyhet",
    "datum": "2026-12-22",
-   "rubrik": "AST SpaceMobile (ASTS) Skyrockets After Landing This Massive New Deal",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-skyrockets-landing-041144850.html",
-   "kalla": "Insider Monkey"
-  },
-  {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-22",
-   "rubrik": "ASTS Stock Faces Worst Year Ever Despite A Big Three Telecom Win — Analyst Sees Shot At Wooing Elon Musk’s Starlink Partner",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/asts-stock-worst-year-ever-big-three-telecom-win-analyst-wooing-elon-musk-starlink-partner/cNdW6HiRaEA",
-   "kalla": "Stocktwits"
+   "rubrik": "Can ASTS' New Satellite Deal With Major U.S. Carriers Drive Growth?",
+   "lank": "https://finance.yahoo.com/technology/articles/asts-satellite-deal-major-u-153800234.html",
+   "kalla": "Zacks"
   },
   {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-22",
-   "rubrik": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
-   "lank": "https://finance.yahoo.com/markets/article/trump-held-millions-in-nvidia-just-before-scrutiny-intensified-and-stock-foundered-100000227.html",
+   "rubrik": "Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight",
+   "lank": "https://finance.yahoo.com/markets/stocks/article/mohamed-el-erian-has-a-warning-for-jensen-huang-as-the-nvidia-ceo-returns-to-the-spotlight-182704642.html",
    "kalla": "Yahoo Finance"
   },
   {
@@ -1248,18 +1185,36 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-22",
-   "rubrik": "Nvidia CEO Jensen Huang Sends Stark Year-End Message as Stock Sinks 24% YTD",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-sends-112344277.html",
-   "kalla": "GuruFocus.com"
+   "rubrik": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+   "lank": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-22",
-   "rubrik": "SpaceX Insiders Can Finally Sell Shares in June 2027. Here's What History Says Happens After a Lockup Expires.",
-   "lank": "https://www.fool.com/investing/2026/12/22/spacex-insiders-sell-shares-june-2027-what-history-says-happens-after-lockup-expires/",
-   "kalla": "Motley Fool"
+   "rubrik": "SpaceX completes 'double catch' of booster rocket, Starship vehicle",
+   "lank": "https://finance.yahoo.com/video/spacex-completes-double-catch-of-booster-rocket-starship-vehicle-213308407.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "Elon Musk just answered my biggest question about getting free SpaceX stock for my kids",
+   "lank": "https://finance.yahoo.com/technology/article/elon-musk-just-answered-my-biggest-question-about-getting-free-spacex-stock-for-my-kids-155814076.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "The 3 events that shaped Tesla in 2026",
+   "lank": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "Tesla",
@@ -1271,40 +1226,67 @@
    "kalla": "Yahoo Finance"
   },
   {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html",
+   "kalla": "Zacks"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/mizuho-lifts-amd-stock-target-201704250.html",
+   "kalla": "GuruFocus.com"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
+   "lank": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements",
+   "lank": "https://finance.yahoo.com/technology/article/anthropic-stock-extends-losses-after-nasdaq-100-debut-despite-flurry-of-product-announcements-140033635.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "Anthropic's new public limits with its models come with a twist",
+   "lank": "https://finance.yahoo.com/video/anthropics-new-public-limits-with-its-models-come-with-a-twist-154916483.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-22",
+   "rubrik": "Conservative Targets Pressured Novo Nordisk (NVO) in Q3",
+   "lank": "https://finance.yahoo.com/healthcare/articles/conservative-targets-pressured-novo-nordisk-152358452.html",
+   "kalla": "Insider Monkey"
+  },
+  {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
-   "datum": "2026-12-22",
-   "rubrik": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-   "lank": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-22",
-   "rubrik": "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy?",
-   "lank": "https://www.fool.com/coverage/better-buy/2026/12/22/applied-materials-vs-advanced-micro-devices-amd-could-deliver-explosive-ai-growth-in-2027-but-is-applied-materials-the-smarter-buy/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-22",
-   "rubrik": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027",
-   "lank": "https://www.fool.com/investing/2026/12/22/micron-just-delivered-incredible-news-for-amd-and-intel-stock-investors-for-2027/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-22",
-   "rubrik": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/mu-nvda-amd-beth-kindig-next-gen-ai-memory-worsen-dram-shortage/cNdhIOaRa4B",
-   "kalla": "Stocktwits"
+   "datum": "2026-12-23",
+   "rubrik": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
+   "kalla": "Moneywise"
   }
  ]
 }
