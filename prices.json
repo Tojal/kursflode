@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-24T07:36:46+00:00",
+ "hamtad": "2026-12-24T11:24:52+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -428,18 +428,14 @@
   },
   "VOLV-A.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-22",
-   "stangning": 348.2,
-   "foregaende_datum": "2026-12-21",
-   "foregaende_stangning": 341.6,
-   "forandring_pct": 1.93,
+   "datum": "2026-12-23",
+   "stangning": 353.2,
+   "foregaende_datum": "2026-12-22",
+   "foregaende_stangning": 348.2,
+   "forandring_pct": 1.44,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-09",
-     "stangning": 349.2
-    },
     {
      "datum": "2026-12-10",
      "stangning": 341.6
@@ -475,24 +471,24 @@
     {
      "datum": "2026-12-22",
      "stangning": 348.2
+    },
+    {
+     "datum": "2026-12-23",
+     "stangning": 353.2
     }
    ],
    "namn": "Volvo A"
   },
   "VOLV-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-22",
-   "stangning": 348.0,
-   "foregaende_datum": "2026-12-21",
-   "foregaende_stangning": 340.9,
-   "forandring_pct": 2.08,
+   "datum": "2026-12-23",
+   "stangning": 353.2,
+   "foregaende_datum": "2026-12-22",
+   "foregaende_stangning": 348.0,
+   "forandring_pct": 1.49,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-09",
-     "stangning": 348.7
-    },
     {
      "datum": "2026-12-10",
      "stangning": 341.6
@@ -528,24 +524,24 @@
     {
      "datum": "2026-12-22",
      "stangning": 348.0
+    },
+    {
+     "datum": "2026-12-23",
+     "stangning": 353.2
     }
    ],
    "namn": "Volvo B"
   },
   "VOLCAR-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-22",
-   "stangning": 9.408,
-   "foregaende_datum": "2026-12-21",
-   "foregaende_stangning": 9.162,
-   "forandring_pct": 2.69,
+   "datum": "2026-12-23",
+   "stangning": 9.41,
+   "foregaende_datum": "2026-12-22",
+   "foregaende_stangning": 9.408,
+   "forandring_pct": 0.02,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-09",
-     "stangning": 9.422
-    },
     {
      "datum": "2026-12-10",
      "stangning": 9.36
@@ -581,24 +577,24 @@
     {
      "datum": "2026-12-22",
      "stangning": 9.408
+    },
+    {
+     "datum": "2026-12-23",
+     "stangning": 9.41
     }
    ],
    "namn": "Volvo Cars"
   },
   "NOVO-B.CO": {
    "valuta": "DKK",
-   "datum": "2026-12-22",
-   "stangning": 273.45,
-   "foregaende_datum": "2026-12-21",
-   "foregaende_stangning": 269.6,
-   "forandring_pct": 1.43,
+   "datum": "2026-12-23",
+   "stangning": 273.95,
+   "foregaende_datum": "2026-12-22",
+   "foregaende_stangning": 273.45,
+   "forandring_pct": 0.18,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-09",
-     "stangning": 285.15
-    },
     {
      "datum": "2026-12-10",
      "stangning": 286.2
@@ -634,6 +630,10 @@
     {
      "datum": "2026-12-22",
      "stangning": 273.45
+    },
+    {
+     "datum": "2026-12-23",
+     "stangning": 273.95
     }
    ],
    "namn": "Novo Nordisk B"
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-24",
-   "stangning": 10.4928,
+   "stangning": 10.5114,
    "foregaende_datum": "2026-12-23",
    "foregaende_stangning": 10.5071,
-   "forandring_pct": -0.14,
+   "forandring_pct": 0.04,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-24",
-     "stangning": 10.4928
+     "stangning": 10.5114
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-24",
-   "stangning": 1.4978,
+   "stangning": 1.5003,
    "foregaende_datum": "2026-12-23",
    "foregaende_stangning": 1.5045,
-   "forandring_pct": -0.45,
+   "forandring_pct": -0.28,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-24",
-     "stangning": 1.4978
+     "stangning": 1.5003
     }
    ],
    "namn": "DKK/SEK"
@@ -1100,15 +1100,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/spacex-stock-pops-after-unprecedented-starship-double-catch-reported-nvidia-chip-plan-172203851.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "Volvo Cars",
    "symbol": "VOLCAR-B.ST",
    "typ": "Nyhet",
@@ -1163,33 +1154,6 @@
    "kalla": "Insider Monkey"
   },
   {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers",
-   "lank": "https://www.marketbeat.com/articles/ast-spacemobile-gets-a-stronger-signal-from-americas-big-3-carriers/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "kalla": "MarketBeat"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
-   "lank": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "Why Jensen Huang's apology tour doesn't matter",
-   "lank": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
@@ -1197,15 +1161,6 @@
    "rubrik": "Tesla delivers its first Cybercab to a private owner",
    "lank": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html",
    "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "Tesla delivers first Cybercab to private individual",
-   "lank": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
-   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "AMD",
@@ -1223,24 +1178,6 @@
    "datum": "2026-12-23",
    "rubrik": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
    "lank": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "Anthropic was 2026's biggest market mover — and it didn't have a ticker for 10 months: Chart of the Day",
-   "lank": "https://finance.yahoo.com/markets/article/anthropic-was-2026s-biggest-market-mover--and-it-didnt-have-a-ticker-for-10-months-chart-of-the-day-173041075.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "Two lawmakers — one Republican and one Democrat — disclose purchases of Anthropic stock",
-   "lank": "https://finance.yahoo.com/markets/article/two-lawmakers--one-republican-and-one-democrat--disclose-purchases-of-anthropic-stock-171344035.html",
    "kalla": "Yahoo Finance"
   },
   {
@@ -1266,6 +1203,15 @@
    "symbol": "ASTS",
    "typ": "Nyhet",
    "datum": "2026-12-24",
+   "rubrik": "What Is Going On With AST SpaceMobile Stock Now?",
+   "lank": "https://www.trefis.com/stock/asts/articles/638237/what-is-going-on-with-ast-spacemobile-stock-now-2/2026-12-24",
+   "kalla": "Trefis"
+  },
+  {
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
    "rubrik": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide",
    "lank": "https://stocktwits.com/news-articles/markets/equity/spacex-starship-double-catch-retail-bulls-asts-leads-weekly-gains-spcx-edges-past-voyg-rklb-rdw-lunr-slide/cNdkWIcRa7J",
    "kalla": "Stocktwits"
@@ -1275,18 +1221,36 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
-   "lank": "https://beincrypto.com/nvidia-downgrade-ai-customers-openai-risk/?utm_source=yahoo&utm_medium=syndication",
-   "kalla": "BeInCrypto"
+   "rubrik": "Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/singapore-to-reportedly-charge-nvidia-customer-megaspeed-as-alleged-china-chip-smuggling-scandal-widens/cNdkAXjRaJE",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Could a $10,000 Investment in Nvidia Set You Up for Life?",
+   "lank": "https://www.fool.com/investing/2026/12/24/could-a-usd10-000-investment-in-nvidia-set-you-up-for-life/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/spacex-starship-double-catch-retail-bulls-asts-leads-weekly-gains-spcx-edges-past-voyg-rklb-rdw-lunr-slide/cNdkWIcRa7J",
-   "kalla": "Stocktwits"
+   "rubrik": "Elon Musk Just Said ‘Doesn’t Sound Like the Humans Are Fully in Control’ About Anthropic’s AI Agents. The Stock Added $200 Billion the Next Day, and Anthropic Has Agreed to Pay His SpaceX About $3 Billion a Month",
+   "lank": "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3/",
+   "kalla": "24/7 Wall St."
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/seemingly-impossible-william-blair-bullish-082818975.html",
+   "kalla": "Investing.com"
   },
   {
    "instrument": "Tesla",
@@ -1298,6 +1262,24 @@
    "kalla": "Benzinga"
   },
   {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "SpaceX Will Raise Tesla’s Lifetime Capital “Every Three Months,” per Jim Chanos. Its Reported $250 Billion Nvidia Bill Is Why",
+   "lank": "https://www.tikr.com/blog/spacex-will-raise-teslas-lifetime-capital-every-three-months-per-jim-chanos-its-reported-250-billion-nvidia-bill-is-why?ref=yahoofinance&tlnk=yf-261224-rw6cwxfv",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/amd-stock-2-ai-chip-081153627.html",
+   "kalla": "Simply Wall St."
+  },
+  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1305,6 +1287,24 @@
    "rubrik": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
    "lank": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html",
    "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Elon Musk Just Said ‘Doesn’t Sound Like the Humans Are Fully in Control’ About Anthropic’s AI Agents. The Stock Added $200 Billion the Next Day, and Anthropic Has Agreed to Pay His SpaceX About $3 Billion a Month",
+   "lank": "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3/",
+   "kalla": "24/7 Wall St."
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "US Chip Export Curbs, Anthropic’s Nasdaq-100 Inclusion And OpenAI Agents Going Off-Script Kept Tech Investors Glued In Christmas Week",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/us-chip-export-curbs-anthropic-s-nasdaq-100-and-open-ai-agents-going-off-script/cNdk8k0Ra7U",
+   "kalla": "Stocktwits"
   }
  ]
 }
