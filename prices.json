@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-25T07:49:48+00:00",
+ "hamtad": "2026-12-25T11:28:30+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-25",
-   "stangning": 10.4847,
+   "stangning": 10.4894,
    "foregaende_datum": "2026-12-24",
    "foregaende_stangning": 10.5099,
-   "forandring_pct": -0.24,
+   "forandring_pct": -0.2,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-25",
-     "stangning": 10.4847
+     "stangning": 10.4894
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-25",
-   "stangning": 1.5003,
+   "stangning": 1.5001,
    "foregaende_datum": "2026-12-24",
    "foregaende_stangning": 1.5006,
-   "forandring_pct": -0.02,
+   "forandring_pct": -0.03,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-25",
-     "stangning": 1.5003
+     "stangning": 1.5001
     }
    ],
    "namn": "DKK/SEK"
@@ -1109,6 +1109,15 @@
    "kalla": "Insider Monkey"
   },
   {
+   "instrument": "Volvo Cars",
+   "symbol": "VOLCAR-B.ST",
+   "typ": "Nyhet",
+   "datum": "2026-12-23",
+   "rubrik": "Volvo Cars CEO warns of ‘very tough headwinds’ for Europe’s auto industry",
+   "lank": "https://finance.yahoo.com/economy/articles/volvo-cars-ceo-warns-very-115038482.html",
+   "kalla": "Fortune"
+  },
+  {
    "instrument": "Novo Nordisk B",
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
@@ -1154,33 +1163,6 @@
    "kalla": "Stocktwits"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-   "lank": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-   "lank": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
-   "lank": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
@@ -1188,33 +1170,6 @@
    "rubrik": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
    "lank": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
    "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
-   "lank": "https://www.fool.com/investing/2026/12/24/prediction-a-usd10-000-investment-in-spacex-made-now-would-be-worth-this-much-by-year-end-if-it-adds-20-gigawatts-of-compute-capacity/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST SpaceMobile",
-   "lank": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
-   "kalla": "TIKR"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
-   "lank": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html",
-   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "AMD",
@@ -1226,42 +1181,6 @@
    "kalla": "TheStreet"
   },
   {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
-   "lank": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
-   "kalla": "TipRanks"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-   "lank": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
-   "lank": "https://www.fool.com/investing/2026/12/24/how-much-alphabet-stake-spacex-anthropic-worth-now-significant-part-of-market-cap/",
-   "kalla": "Motley Fool"
-  },
-  {
    "instrument": "Novo Nordisk B",
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
@@ -1269,6 +1188,60 @@
    "rubrik": "Novo Nordisk's New Weight Loss Drug Is Here. Is the Stock Finally a Buy?",
    "lank": "https://www.fool.com/investing/2026/12/24/novo-nordisk-s-new-weight-loss-drug-is-here-is-the-stock-finally-a-buy/",
    "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
+   "lank": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
+   "lank": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance&tlnk=yf-261225-4xr2923v",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+   "lank": "https://www.fool.com/investing/2026/12/25/anthropic-vs-spacex-which-stock-is-the-better-buy/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "‘Fair and Non-Discriminatory’: India Defends Satellite Rules as Elon Musk’s SpaceX Awaits Starlink Launch Clearance",
+   "lank": "https://finance.yahoo.com/technology/articles/fair-non-discriminatory-india-defends-083730002.html",
+   "kalla": "Benzinga"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+   "lank": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
+   "kalla": "TIKR"
   },
   {
    "instrument": "Tesla",
@@ -1287,6 +1260,33 @@
    "rubrik": "Uber founder sends Elon Musk a rare message",
    "lank": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab",
    "kalla": "TheStreet"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+   "lank": "https://www.fool.com/investing/2026/12/25/anthropic-vs-spacex-which-stock-is-the-better-buy/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
+   "lank": "https://www.tikr.com/blog/warning-for-anthropic-at-2-1-trillion-its-producing-risk-faster-than-we-can-assess-it-per-david-sacks?ref=yahoofinance&tlnk=yf-261225-fhp2hxvj",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
+   "lank": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx",
+   "kalla": "TIKR"
   }
  ]
 }
