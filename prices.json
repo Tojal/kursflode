@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-24T11:24:52+00:00",
+ "hamtad": "2026-12-25T01:46:49+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -693,18 +693,14 @@
   },
   "USDSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-24",
-   "stangning": 10.5114,
-   "foregaende_datum": "2026-12-23",
-   "foregaende_stangning": 10.5071,
-   "forandring_pct": 0.04,
+   "datum": "2026-12-25",
+   "stangning": 10.4679,
+   "foregaende_datum": "2026-12-24",
+   "foregaende_stangning": 10.5099,
+   "forandring_pct": -0.4,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-11",
-     "stangning": 10.4926
-    },
     {
      "datum": "2026-12-14",
      "stangning": 10.4474
@@ -739,25 +735,25 @@
     },
     {
      "datum": "2026-12-24",
-     "stangning": 10.5114
+     "stangning": 10.5099
+    },
+    {
+     "datum": "2026-12-25",
+     "stangning": 10.4679
     }
    ],
    "namn": "USD/SEK"
   },
   "DKKSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-24",
-   "stangning": 1.5003,
-   "foregaende_datum": "2026-12-23",
-   "foregaende_stangning": 1.5045,
-   "forandring_pct": -0.28,
+   "datum": "2026-12-25",
+   "stangning": 1.4982,
+   "foregaende_datum": "2026-12-24",
+   "foregaende_stangning": 1.5006,
+   "forandring_pct": -0.16,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-11",
-     "stangning": 1.5105
-    },
     {
      "datum": "2026-12-14",
      "stangning": 1.5072
@@ -792,7 +788,11 @@
     },
     {
      "datum": "2026-12-24",
-     "stangning": 1.5003
+     "stangning": 1.5006
+    },
+    {
+     "datum": "2026-12-25",
+     "stangning": 1.4982
     }
    ],
    "namn": "DKK/SEK"
@@ -1100,42 +1100,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "Volvo Cars",
-   "symbol": "VOLCAR-B.ST",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Volvo sells plants in Belgium and China to Geely",
-   "lank": "https://www.wardsauto.com/news/volvo-sells-plants-in-belgium-and-china-to-geely/886375/",
-   "kalla": "Wards Auto"
-  },
-  {
-   "instrument": "Volvo Cars",
-   "symbol": "VOLCAR-B.ST",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Volvo Cars to sell stake in Ghent plant and divest Chengdu facility to Geely",
-   "lank": "https://www.just-auto.com/news/volvo-cars-sell-stake-ghent-chengdu-geely/",
-   "kalla": "Just Auto"
-  },
-  {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-21",
-   "rubrik": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
-   "lank": "https://247wallst.com/investing/2026/12/21/novo-nordisk-stock-at-11-times-earnings-vs-eli-lilly-at-43-which-is-the-better-buy/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-22",
-   "rubrik": "SpaceX stock donations sparked 2.3 million Trump Account sign-ups. There's still time to claim yours.",
-   "lank": "https://finance.yahoo.com/technology/article/spacex-stock-donations-sparked-23-million-trump-account-sign-ups-theres-still-time-to-claim-yours-202344377.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "Novo Nordisk B",
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
@@ -1143,42 +1107,6 @@
    "rubrik": "Conservative Targets Pressured Novo Nordisk (NVO) in Q3",
    "lank": "https://finance.yahoo.com/healthcare/articles/conservative-targets-pressured-novo-nordisk-152358452.html",
    "kalla": "Insider Monkey"
-  },
-  {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "Can AST SpaceMobile (ASTS) Turn a Carrier Venture Into Revenue?",
-   "lank": "https://finance.yahoo.com/technology/articles/ast-spacemobile-asts-turn-carrier-201547253.html",
-   "kalla": "Insider Monkey"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "Tesla delivers its first Cybercab to a private owner",
-   "lank": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
-   "lank": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html",
-   "kalla": "GuruFocus.com"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
-   "lank": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Volvo Cars",
@@ -1197,6 +1125,24 @@
    "rubrik": "Novo Nordisk A/S (NVO) Is a Trending Stock: Facts to Know Before Betting on It",
    "lank": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-nvo-trending-stock-130005177.html",
    "kalla": "Zacks"
+  },
+  {
+   "instrument": "Alvotech",
+   "symbol": "ALVO",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Implied Volatility Surging for Alvotech Stock Options",
+   "lank": "https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-alvotech-stock-132600689.html",
+   "kalla": "Zacks"
+  },
+  {
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST SpaceMobile",
+   "lank": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
+   "kalla": "TIKR"
   },
   {
    "instrument": "AST SpaceMobile",
@@ -1221,80 +1167,98 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/singapore-to-reportedly-charge-nvidia-customer-megaspeed-as-alleged-china-chip-smuggling-scandal-widens/cNdkAXjRaJE",
-   "kalla": "Stocktwits"
+   "rubrik": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+   "lank": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "Could a $10,000 Investment in Nvidia Set You Up for Life?",
-   "lank": "https://www.fool.com/investing/2026/12/24/could-a-usd10-000-investment-in-nvidia-set-you-up-for-life/",
+   "rubrik": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+   "lank": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+   "lank": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "US-China extend trade truce, SK Hynix commits $10B to AI, SpaceX admits slowing Ukraine Starlink",
+   "lank": "https://finance.yahoo.com/video/us-china-extend-trade-truce-sk-hynix-commits-10b-to-ai-spacex-admits-slowing-ukraine-starlink-144212130.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "How Starship is rapidly becoming SpaceX's 'secret weapon'",
+   "lank": "https://finance.yahoo.com/video/how-starship-is-rapidly-becoming-spacexs-secret-weapon-140141797.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+   "lank": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
    "kalla": "Motley Fool"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
+   "instrument": "Tesla",
+   "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "Elon Musk Just Said ‘Doesn’t Sound Like the Humans Are Fully in Control’ About Anthropic’s AI Agents. The Stock Added $200 Billion the Next Day, and Anthropic Has Agreed to Pay His SpaceX About $3 Billion a Month",
-   "lank": "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/seemingly-impossible-william-blair-bullish-082818975.html",
-   "kalla": "Investing.com"
+   "rubrik": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
+   "lank": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-may-pulling-plug-033006064.html",
-   "kalla": "Benzinga"
+   "rubrik": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
+   "lank": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "SpaceX Will Raise Tesla’s Lifetime Capital “Every Three Months,” per Jim Chanos. Its Reported $250 Billion Nvidia Bill Is Why",
-   "lank": "https://www.tikr.com/blog/spacex-will-raise-teslas-lifetime-capital-every-three-months-per-jim-chanos-its-reported-250-billion-nvidia-bill-is-why?ref=yahoofinance&tlnk=yf-261224-rw6cwxfv",
-   "kalla": "TIKR"
+   "rubrik": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
+   "lank": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/amd-stock-2-ai-chip-081153627.html",
-   "kalla": "Simply Wall St."
+   "rubrik": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+   "lank": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning",
+   "kalla": "TheStreet"
   },
   {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html",
-   "kalla": "Simply Wall St."
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Elon Musk Just Said ‘Doesn’t Sound Like the Humans Are Fully in Control’ About Anthropic’s AI Agents. The Stock Added $200 Billion the Next Day, and Anthropic Has Agreed to Pay His SpaceX About $3 Billion a Month",
-   "lank": "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3/",
+   "rubrik": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
+   "lank": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/",
    "kalla": "24/7 Wall St."
   },
   {
@@ -1302,9 +1266,36 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "US Chip Export Curbs, Anthropic’s Nasdaq-100 Inclusion And OpenAI Agents Going Off-Script Kept Tech Investors Glued In Christmas Week",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/us-chip-export-curbs-anthropic-s-nasdaq-100-and-open-ai-agents-going-off-script/cNdk8k0Ra7U",
-   "kalla": "Stocktwits"
+   "rubrik": "METR report finds Anthropic struggling to monitor its AI agents",
+   "lank": "https://finance.yahoo.com/video/metr-report-finds-anthropic-struggling-to-monitor-its-ai-agents-143911291.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
+   "kalla": "TipRanks"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+   "lank": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Novo Nordisk's New Weight Loss Drug Is Here. Is the Stock Finally a Buy?",
+   "lank": "https://www.fool.com/investing/2026/12/24/novo-nordisk-s-new-weight-loss-drug-is-here-is-the-stock-finally-a-buy/",
+   "kalla": "Motley Fool"
   }
  ]
 }
