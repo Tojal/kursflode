@@ -1,21 +1,17 @@
 {
- "hamtad": "2026-12-25T01:46:49+00:00",
+ "hamtad": "2026-12-25T07:49:48+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
    "valuta": "USD",
-   "datum": "2026-12-23",
-   "stangning": 3.13,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 3.07,
-   "forandring_pct": 1.95,
+   "datum": "2026-12-24",
+   "stangning": 3.15,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 3.13,
+   "forandring_pct": 0.64,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 3.155
-    },
     {
      "datum": "2026-12-11",
      "stangning": 2.96
@@ -51,24 +47,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 3.13
+    },
+    {
+     "datum": "2026-12-24",
+     "stangning": 3.15
     }
    ],
    "namn": "Alvotech"
   },
   "ASTS": {
    "valuta": "USD",
-   "datum": "2026-12-23",
-   "stangning": 28.56,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 30.12,
-   "forandring_pct": -5.18,
+   "datum": "2026-12-24",
+   "stangning": 27.83,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 28.56,
+   "forandring_pct": -2.56,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 24.93
-    },
     {
      "datum": "2026-12-11",
      "stangning": 23.91
@@ -104,24 +100,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 28.56
+    },
+    {
+     "datum": "2026-12-24",
+     "stangning": 27.83
     }
    ],
    "namn": "AST SpaceMobile"
   },
   "NVDA": {
    "valuta": "USD",
-   "datum": "2026-12-23",
-   "stangning": 140.81,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 134.93,
-   "forandring_pct": 4.36,
+   "datum": "2026-12-24",
+   "stangning": 141.83,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 140.81,
+   "forandring_pct": 0.72,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 125.57
-    },
     {
      "datum": "2026-12-11",
      "stangning": 127.53
@@ -157,24 +153,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 140.81
+    },
+    {
+     "datum": "2026-12-24",
+     "stangning": 141.83
     }
    ],
    "namn": "NVIDIA"
   },
   "PSNY": {
    "valuta": "USD",
-   "datum": "2026-12-23",
-   "stangning": 2.33,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 2.46,
-   "forandring_pct": -5.28,
+   "datum": "2026-12-24",
+   "stangning": 2.23,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 2.33,
+   "forandring_pct": -4.29,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 2.11
-    },
     {
      "datum": "2026-12-11",
      "stangning": 2.2
@@ -210,24 +206,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 2.33
+    },
+    {
+     "datum": "2026-12-24",
+     "stangning": 2.23
     }
    ],
    "namn": "Polestar"
   },
   "SPCX": {
    "valuta": "USD",
-   "datum": "2026-12-23",
-   "stangning": 154.91,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 150.35,
-   "forandring_pct": 3.03,
+   "datum": "2026-12-24",
+   "stangning": 155.15,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 154.91,
+   "forandring_pct": 0.15,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 139.22
-    },
     {
      "datum": "2026-12-11",
      "stangning": 144.76
@@ -263,24 +259,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 154.91
+    },
+    {
+     "datum": "2026-12-24",
+     "stangning": 155.15
     }
    ],
    "namn": "SpaceX"
   },
   "TSLA": {
    "valuta": "USD",
-   "datum": "2026-12-23",
-   "stangning": 394.02,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 392.16,
-   "forandring_pct": 0.47,
+   "datum": "2026-12-24",
+   "stangning": 393.52,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 394.02,
+   "forandring_pct": -0.13,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 347.87
-    },
     {
      "datum": "2026-12-11",
      "stangning": 349.17
@@ -316,24 +312,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 394.02
+    },
+    {
+     "datum": "2026-12-24",
+     "stangning": 393.52
     }
    ],
    "namn": "Tesla"
   },
   "AMD": {
    "valuta": "USD",
-   "datum": "2026-12-23",
-   "stangning": 487.62,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 475.64,
-   "forandring_pct": 2.52,
+   "datum": "2026-12-24",
+   "stangning": 481.1,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 487.62,
+   "forandring_pct": -1.34,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 407.45
-    },
     {
      "datum": "2026-12-11",
      "stangning": 420.28
@@ -369,24 +365,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 487.62
+    },
+    {
+     "datum": "2026-12-24",
+     "stangning": 481.1
     }
    ],
    "namn": "AMD"
   },
   "ANT": {
    "valuta": "USD",
-   "datum": "2026-12-23",
-   "stangning": 152.91,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 137.85,
-   "forandring_pct": 10.92,
+   "datum": "2026-12-24",
+   "stangning": 157.05,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 152.91,
+   "forandring_pct": 2.71,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 116.2
-    },
     {
      "datum": "2026-12-11",
      "stangning": 121.64
@@ -422,6 +418,10 @@
     {
      "datum": "2026-12-23",
      "stangning": 152.91
+    },
+    {
+     "datum": "2026-12-24",
+     "stangning": 157.05
     }
    ],
    "namn": "Anthropic"
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-25",
-   "stangning": 10.4679,
+   "stangning": 10.4847,
    "foregaende_datum": "2026-12-24",
    "foregaende_stangning": 10.5099,
-   "forandring_pct": -0.4,
+   "forandring_pct": -0.24,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-25",
-     "stangning": 10.4679
+     "stangning": 10.4847
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-25",
-   "stangning": 1.4982,
+   "stangning": 1.5003,
    "foregaende_datum": "2026-12-24",
    "foregaende_stangning": 1.5006,
-   "forandring_pct": -0.16,
+   "forandring_pct": -0.02,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-25",
-     "stangning": 1.4982
+     "stangning": 1.5003
     }
    ],
    "namn": "DKK/SEK"
@@ -1109,15 +1109,6 @@
    "kalla": "Insider Monkey"
   },
   {
-   "instrument": "Volvo Cars",
-   "symbol": "VOLCAR-B.ST",
-   "typ": "Nyhet",
-   "datum": "2026-12-23",
-   "rubrik": "Volvo Cars CEO warns of ‘very tough headwinds’ for Europe’s auto industry",
-   "lank": "https://finance.yahoo.com/economy/articles/volvo-cars-ceo-warns-very-115038482.html",
-   "kalla": "Fortune"
-  },
-  {
    "instrument": "Novo Nordisk B",
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
@@ -1194,27 +1185,27 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "US-China extend trade truce, SK Hynix commits $10B to AI, SpaceX admits slowing Ukraine Starlink",
-   "lank": "https://finance.yahoo.com/video/us-china-extend-trade-truce-sk-hynix-commits-10b-to-ai-spacex-admits-slowing-ukraine-starlink-144212130.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "How Starship is rapidly becoming SpaceX's 'secret weapon'",
-   "lank": "https://finance.yahoo.com/video/how-starship-is-rapidly-becoming-spacexs-secret-weapon-140141797.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
    "rubrik": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
    "lank": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
    "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
+   "lank": "https://www.fool.com/investing/2026/12/24/prediction-a-usd10-000-investment-in-spacex-made-now-would-be-worth-this-much-by-year-end-if-it-adds-20-gigawatts-of-compute-capacity/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST SpaceMobile",
+   "lank": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
+   "kalla": "TIKR"
   },
   {
    "instrument": "Tesla",
@@ -1223,24 +1214,6 @@
    "datum": "2026-12-24",
    "rubrik": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
    "lank": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
-   "rubrik": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
-   "lank": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html",
    "kalla": "Yahoo Finance Video"
   },
   {
@@ -1266,15 +1239,6 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-24",
-   "rubrik": "METR report finds Anthropic struggling to monitor its AI agents",
-   "lank": "https://finance.yahoo.com/video/metr-report-finds-anthropic-struggling-to-monitor-its-ai-agents-143911291.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-24",
    "rubrik": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
    "lank": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
    "kalla": "TipRanks"
@@ -1289,6 +1253,15 @@
    "kalla": "Motley Fool"
   },
   {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-24",
+   "rubrik": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+   "lank": "https://www.fool.com/investing/2026/12/24/how-much-alphabet-stake-spacex-anthropic-worth-now-significant-part-of-market-cap/",
+   "kalla": "Motley Fool"
+  },
+  {
    "instrument": "Novo Nordisk B",
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
@@ -1296,6 +1269,24 @@
    "rubrik": "Novo Nordisk's New Weight Loss Drug Is Here. Is the Stock Finally a Buy?",
    "lank": "https://www.fool.com/investing/2026/12/24/novo-nordisk-s-new-weight-loss-drug-is-here-is-the-stock-finally-a-buy/",
    "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+   "lank": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-25",
+   "rubrik": "Uber founder sends Elon Musk a rare message",
+   "lank": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab",
+   "kalla": "TheStreet"
   }
  ]
 }
