@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-26T01:44:40+00:00",
+ "hamtad": "2026-12-26T07:29:43+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -1167,15 +1167,6 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-25",
-   "rubrik": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
    "rubrik": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
    "lank": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/",
    "kalla": "Motley Fool"
@@ -1185,45 +1176,9 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-25",
-   "rubrik": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
-   "lank": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5",
-   "kalla": "TIKR"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
-   "rubrik": "Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices",
-   "lank": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
-   "rubrik": "Tesla's new $29,990 car comes with an expensive catch",
-   "lank": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions",
-   "kalla": "TheStreet"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
-   "rubrik": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
-   "lank": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
-   "rubrik": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
-   "lank": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
-   "kalla": "24/7 Wall St."
+   "rubrik": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
+   "lank": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/?utm_source=yahoo&utm_medium=syndication",
+   "kalla": "BeInCrypto"
   },
   {
    "instrument": "AMD",
@@ -1257,17 +1212,17 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-25",
-   "rubrik": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
-   "lank": "https://www.barchart.com/story/news/9439164/why-2027-could-be-a-game-changing-year-for-anthropic-stock",
-   "kalla": "Barchart"
+   "rubrik": "Why This Cryptographer Says Claude’s 222 Notes ‘Throw Things at the Wall’",
+   "lank": "https://unchainedcrypto.com/why-this-cryptographer-says-claudes-222-notes-throw-things-at-the-wall/",
+   "kalla": "Unchained"
   },
   {
    "instrument": "Anthropic",
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-25",
-   "rubrik": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
-   "lank": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/",
+   "rubrik": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
+   "lank": "https://www.fool.com/investing/2026/12/25/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-out-here-s-the-1-i-d-buy-for-2027/",
    "kalla": "Motley Fool"
   },
   {
@@ -1275,9 +1230,9 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-25",
-   "rubrik": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-   "lank": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
-   "kalla": "TIKR"
+   "rubrik": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
+   "lank": "https://www.barchart.com/story/news/9439164/why-2027-could-be-a-game-changing-year-for-anthropic-stock",
+   "kalla": "Barchart"
   },
   {
    "instrument": "Novo Nordisk B",
@@ -1286,6 +1241,15 @@
    "datum": "2026-12-25",
    "rubrik": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
    "lank": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
+   "rubrik": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+   "lank": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/",
    "kalla": "Motley Fool"
   },
   {
@@ -1302,9 +1266,45 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-26",
+   "rubrik": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html",
+   "kalla": "Benzinga"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
    "rubrik": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
    "lank": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/",
    "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
+   "rubrik": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
+   "rubrik": "Lucid sends Elon Musk a 35,000-car message",
+   "lank": "https://www.thestreet.com/automotive/lucid-scaling-robotaxi-faster-sends-elon-musk-tesla-message",
+   "kalla": "TheStreet"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
+   "rubrik": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html",
+   "kalla": "Benzinga"
   }
  ]
 }
