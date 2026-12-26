@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-26T07:29:43+00:00",
+ "hamtad": "2026-12-26T10:56:07+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -1163,24 +1163,6 @@
    "kalla": "TIKR"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
-   "rubrik": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-   "lank": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
-   "rubrik": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
-   "lank": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/?utm_source=yahoo&utm_medium=syndication",
-   "kalla": "BeInCrypto"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1208,33 +1190,6 @@
    "kalla": "Zacks"
   },
   {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
-   "rubrik": "Why This Cryptographer Says Claude’s 222 Notes ‘Throw Things at the Wall’",
-   "lank": "https://unchainedcrypto.com/why-this-cryptographer-says-claudes-222-notes-throw-things-at-the-wall/",
-   "kalla": "Unchained"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
-   "rubrik": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
-   "lank": "https://www.fool.com/investing/2026/12/25/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-out-here-s-the-1-i-d-buy-for-2027/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-25",
-   "rubrik": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
-   "lank": "https://www.barchart.com/story/news/9439164/why-2027-could-be-a-game-changing-year-for-anthropic-stock",
-   "kalla": "Barchart"
-  },
-  {
    "instrument": "Novo Nordisk B",
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
@@ -1248,8 +1203,8 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-26",
-   "rubrik": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
-   "lank": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/",
+   "rubrik": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+   "lank": "https://www.fool.com/investing/2026/12/26/nvidia-stock-wall-street-analysts-cut-price-targets-sell/",
    "kalla": "Motley Fool"
   },
   {
@@ -1257,8 +1212,26 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-26",
-   "rubrik": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
-   "lank": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/",
+   "rubrik": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
+   "lank": "https://www.fool.com/investing/2026/12/26/should-you-forget-nvidia-and-buy-this-other-ai-semiconductor-stocks-instead/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
+   "rubrik": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now",
+   "lank": "https://www.fool.com/investing/2026/12/26/prediction-this-is-where-spacex-shares-will-trade-2-years-from-now/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
+   "rubrik": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
+   "lank": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/",
    "kalla": "Motley Fool"
   },
   {
@@ -1269,15 +1242,6 @@
    "rubrik": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
    "lank": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html",
    "kalla": "Benzinga"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-26",
-   "rubrik": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
-   "lank": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/",
-   "kalla": "Motley Fool"
   },
   {
    "instrument": "Tesla",
@@ -1305,6 +1269,33 @@
    "rubrik": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
    "lank": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html",
    "kalla": "Benzinga"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
+   "rubrik": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
+   "lank": "https://www.fool.com/investing/2026/12/26/bought-anthropic-at-its-usd83-ipo-price-here-s-what-wall-street-thinks-the-ai-stock-will-be-worth-by-the-end-of-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
+   "rubrik": "Where Will Anthropic Stock Be in 5 Years?",
+   "lank": "https://www.fool.com/investing/2026/12/26/where-will-anthropic-stock-be-in-5-years/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-26",
+   "rubrik": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?",
+   "lank": "https://www.tikr.com/blog/anthropic-has-never-made-a-profit-with-some-asterisks-around-q2-and-is-worth-more-than-meta-buy-meta?ref=yahoofinance&tlnk=yf-261226-5hpqph9p",
+   "kalla": "TIKR"
   }
  ]
 }
