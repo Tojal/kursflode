@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-29T03:59:07+00:00",
+ "hamtad": "2026-12-29T08:34:26+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -428,18 +428,14 @@
   },
   "VOLV-A.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-23",
-   "stangning": 353.2,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 348.2,
-   "forandring_pct": 1.44,
+   "datum": "2026-12-28",
+   "stangning": 352.6,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 353.2,
+   "forandring_pct": -0.17,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-29",
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 341.6
-    },
     {
      "datum": "2026-12-11",
      "stangning": 341.6
@@ -475,24 +471,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 353.2
+    },
+    {
+     "datum": "2026-12-28",
+     "stangning": 352.6
     }
    ],
    "namn": "Volvo A"
   },
   "VOLV-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-23",
-   "stangning": 353.2,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 348.0,
-   "forandring_pct": 1.49,
+   "datum": "2026-12-28",
+   "stangning": 352.7,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 353.2,
+   "forandring_pct": -0.14,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-29",
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 341.6
-    },
     {
      "datum": "2026-12-11",
      "stangning": 341.1
@@ -528,24 +524,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 353.2
+    },
+    {
+     "datum": "2026-12-28",
+     "stangning": 352.7
     }
    ],
    "namn": "Volvo B"
   },
   "VOLCAR-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-23",
-   "stangning": 9.41,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 9.408,
-   "forandring_pct": 0.02,
+   "datum": "2026-12-28",
+   "stangning": 9.266,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 9.41,
+   "forandring_pct": -1.53,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-29",
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 9.36
-    },
     {
      "datum": "2026-12-11",
      "stangning": 8.9
@@ -581,24 +577,24 @@
     {
      "datum": "2026-12-23",
      "stangning": 9.41
+    },
+    {
+     "datum": "2026-12-28",
+     "stangning": 9.266
     }
    ],
    "namn": "Volvo Cars"
   },
   "NOVO-B.CO": {
    "valuta": "DKK",
-   "datum": "2026-12-23",
-   "stangning": 273.95,
-   "foregaende_datum": "2026-12-22",
-   "foregaende_stangning": 273.45,
-   "forandring_pct": 0.18,
+   "datum": "2026-12-28",
+   "stangning": 283.25,
+   "foregaende_datum": "2026-12-23",
+   "foregaende_stangning": 273.95,
+   "forandring_pct": 3.39,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-29",
    "historik": [
-    {
-     "datum": "2026-12-10",
-     "stangning": 286.2
-    },
     {
      "datum": "2026-12-11",
      "stangning": 286.55
@@ -634,6 +630,10 @@
     {
      "datum": "2026-12-23",
      "stangning": 273.95
+    },
+    {
+     "datum": "2026-12-28",
+     "stangning": 283.25
     }
    ],
    "namn": "Novo Nordisk B"
@@ -646,7 +646,7 @@
    "foregaende_stangning": 3364.9099,
    "forandring_pct": 0.36,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-29",
    "historik": [
     {
      "datum": "2026-12-11",
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-29",
-   "stangning": 10.5167,
+   "stangning": 10.5161,
    "foregaende_datum": "2026-12-28",
    "foregaende_stangning": 10.4886,
-   "forandring_pct": 0.27,
+   "forandring_pct": 0.26,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-29",
-     "stangning": 10.5167
+     "stangning": 10.5161
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-29",
-   "stangning": 1.4985,
+   "stangning": 1.4994,
    "foregaende_datum": "2026-12-28",
    "foregaende_stangning": 1.5016,
-   "forandring_pct": -0.21,
+   "forandring_pct": -0.15,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-29",
-     "stangning": 1.4985
+     "stangning": 1.4994
     }
    ],
    "namn": "DKK/SEK"
@@ -1154,15 +1154,6 @@
    "kalla": "Yahoo Finance Video"
   },
   {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
-   "lank": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8",
-   "kalla": "TIKR"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1181,15 +1172,6 @@
    "kalla": "TipRanks"
   },
   {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-   "lank": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html",
-   "kalla": "GuruFocus.com"
-  },
-  {
    "instrument": "Anthropic",
    "symbol": "ANT",
    "typ": "Nyhet",
@@ -1206,15 +1188,6 @@
    "rubrik": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
    "lank": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
    "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
-   "lank": "https://finance.yahoo.com/technology/article/anthropic-stock-has-been-soaring-while-openai-has-a-20-billion-problem-154436873.html",
-   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Novo Nordisk B",
@@ -1248,27 +1221,45 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-29",
+   "rubrik": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
+   "lank": "https://www.fool.com/investing/2026/12/29/elon-musk-just-gave-nvidia-and-spacex-investors-great-news-for-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
+   "rubrik": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
+   "lank": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
    "rubrik": "SpaceX uncovers troubling details behind its Starlink limits",
    "lank": "https://www.thestreet.com/investing/stocks/spcx-elon-musk-spacex-reveals-why-it-slowed-starlink-speeds-in-ukraine",
    "kalla": "TheStreet"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
+   "instrument": "Tesla",
+   "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-29",
-   "rubrik": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
-   "lank": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq",
-   "kalla": "TIKR"
+   "rubrik": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html",
+   "kalla": "Investing.com"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
+   "instrument": "Tesla",
+   "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-29",
-   "rubrik": "Musk: Looped Grok Models Let SpaceX “Set Effort Levels Easily.” That Makes Their Higher Serving Cost Easier to Charge For",
-   "lank": "https://www.tikr.com/blog/musk-looped-grok-models-let-spacex-set-effort-levels-easily-that-makes-their-higher-serving-cost-easier-to-charge-for?ref=yahoofinance&tlnk=yf-261228-652rc9m8",
-   "kalla": "TIKR"
+   "rubrik": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
+   "lank": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-uk-energy-042207432.html",
+   "kalla": "Simply Wall St."
   },
   {
    "instrument": "Tesla",
@@ -1280,13 +1271,22 @@
    "kalla": "Motley Fool"
   },
   {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
+   "instrument": "AMD",
+   "symbol": "AMD",
    "typ": "Nyhet",
    "datum": "2026-12-29",
-   "rubrik": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj",
-   "kalla": "Stocktwits"
+   "rubrik": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
+   "rubrik": "Ross Gerber Says AI Needs Someone With an ‘Ethical Base’ — ‘It’s Not Elon Musk,’ Warns Against Relying Solely on Anthropic's Dario Amodei",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-says-ai-needs-043004326.html",
+   "kalla": "Benzinga"
   }
  ]
 }
