@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-29T08:34:26+00:00",
+ "hamtad": "2026-12-29T12:24:21+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-29",
-   "stangning": 10.5161,
+   "stangning": 10.5249,
    "foregaende_datum": "2026-12-28",
    "foregaende_stangning": 10.4886,
-   "forandring_pct": 0.26,
+   "forandring_pct": 0.35,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-29",
-     "stangning": 10.5161
+     "stangning": 10.5249
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-29",
-   "stangning": 1.4994,
+   "stangning": 1.5006,
    "foregaende_datum": "2026-12-28",
    "foregaende_stangning": 1.5016,
-   "forandring_pct": -0.15,
+   "forandring_pct": -0.07,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-29",
-     "stangning": 1.4994
+     "stangning": 1.5006
     }
    ],
    "namn": "DKK/SEK"
@@ -800,16 +800,11 @@
  },
  "fonder": {
   "Avanza Zero": {
-   "datum": "2026-12-23",
-   "nav": 584.32,
-   "forandring_pct": 1.34,
+   "datum": "2026-12-28",
+   "nav": 586.45,
+   "forandring_pct": 0.36,
    "avanza_id": 41567,
    "historik": [
-    {
-     "datum": "2026-11-24",
-     "nav": 558.14,
-     "forandring_pct": -1.41
-    },
     {
      "datum": "2026-11-25",
      "nav": 553.28,
@@ -904,6 +899,11 @@
      "datum": "2026-12-23",
      "nav": 584.32,
      "forandring_pct": 1.34
+    },
+    {
+     "datum": "2026-12-28",
+     "nav": 586.45,
+     "forandring_pct": 0.36
     }
    ]
   },
@@ -1118,75 +1118,12 @@
    "kalla": "Trefis"
   },
   {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "AST SpaceMobile Slides 5% Despite an FCC Plan That Could Open Up to 482 MHz More Spectrum for Satellite-to-Phone Service",
-   "lank": "https://247wallst.com/investing/2026/12/28/ast-spacemobile-slides-5-despite-an-fcc-plan-that-could-open-up-to-482-mhz-more-spectrum-for-satellite-to-phone-service/",
-   "kalla": "24/7 Wall St."
-  },
-  {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-28",
    "rubrik": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
    "lank": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-   "lank": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-   "lank": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Dear AMD Stock Fans, Mark Your Calendars for January 1",
-   "lank": "https://www.barchart.com/story/news/9457401/dear-amd-stock-fans-mark-your-calendars-for-january-1",
-   "kalla": "Barchart"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html",
-   "kalla": "TipRanks"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Who will matter in 2027 and why Anthropic and OpenAI may not make the list",
-   "lank": "https://finance.yahoo.com/video/who-will-matter-in-2027-and-why-anthropic-and-openai-may-not-make-the-list-182553148.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-   "lank": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
    "kalla": "Yahoo Finance Video"
   },
   {
@@ -1217,6 +1154,51 @@
    "kalla": "TIKR"
   },
   {
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
+   "rubrik": "AST SpaceMobile Holders Could Lose More In A Sell-Off",
+   "lank": "https://www.trefis.com/stock/asts/articles/639693/ast-spacemobile-holders-could-lose-more-in-a-sell-off/2026-12-29",
+   "kalla": "Trefis"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
+   "rubrik": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
+   "lank": "https://finance.yahoo.com/technology/articles/trumps-chip-decision-exposes-bigger-120830091.html",
+   "kalla": "GuruFocus.com"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
+   "rubrik": "Should You Buy Nvidia Stock Before Jan. 5?",
+   "lank": "https://www.fool.com/investing/2026/12/29/should-you-buy-nvidia-stock-before-jan-5/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
+   "rubrik": "SpaceX Is Worth $2.1 Trillion. Here's What Has to Go Right in 2027 to Justify That.",
+   "lank": "https://www.fool.com/investing/2026/12/29/spacex-is-worth-usd2-1-trillion-here-s-what-has-to-go-right-in-2027-to-justify-that/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
+   "rubrik": "Hiltzik: Who profits the most from Musk's donation of SpaceX shares to Trump Accounts? Musk and SpaceX, that's who",
+   "lank": "https://finance.yahoo.com/economy/policy/articles/hiltzik-profits-most-musks-donation-110000788.html",
+   "kalla": "LA Times"
+  },
+  {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
@@ -1226,49 +1208,31 @@
    "kalla": "Motley Fool"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
+   "instrument": "Tesla",
+   "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-29",
-   "rubrik": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
-   "lank": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "SpaceX uncovers troubling details behind its Starlink limits",
-   "lank": "https://www.thestreet.com/investing/stocks/spcx-elon-musk-spacex-reveals-why-it-slowed-starlink-speeds-in-ukraine",
-   "kalla": "TheStreet"
+   "rubrik": "Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles",
+   "lank": "https://finance.yahoo.com/news/tesla-faces-nhtsa-engineering-probe-120903814.html",
+   "kalla": "MT Newswires"
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-29",
-   "rubrik": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html",
-   "kalla": "Investing.com"
+   "rubrik": "Tesla Stock On Its 47 Delivery-Report Days: $10,000 Became $10,400",
+   "lank": "https://www.trefis.com/stock/tsla/articles/637839/tesla-stock-on-its-47-delivery-report-days-10-000-became-10-400/2026-12-29",
+   "kalla": "Trefis"
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-29",
-   "rubrik": "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
-   "lank": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-uk-energy-042207432.html",
-   "kalla": "Simply Wall St."
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "Should You Buy Tesla Stock Before Earnings?",
-   "lank": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
-   "kalla": "Motley Fool"
+   "rubrik": "Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions",
+   "lank": "https://finance.yahoo.com/technology/articles/tesla-faces-nhtsa-engineering-probe-101537280.html",
+   "kalla": "MT Newswires"
   },
   {
    "instrument": "AMD",
@@ -1284,9 +1248,27 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-29",
-   "rubrik": "Ross Gerber Says AI Needs Someone With an ‘Ethical Base’ — ‘It’s Not Elon Musk,’ Warns Against Relying Solely on Anthropic's Dario Amodei",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-says-ai-needs-043004326.html",
-   "kalla": "Benzinga"
+   "rubrik": "Funding Thinking Machines and SSI Is “Throwing Money at Hope and Prayers,” per Jason Lemkin. Anthropic Holders Own the Exception",
+   "lank": "https://www.tikr.com/blog/funding-thinking-machines-and-ssi-is-throwing-money-at-hope-and-prayers-per-jason-lemkin-anthropic-holders-own-the-exception?ref=yahoofinance&tlnk=yf-261229-xch2w3q8",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
+   "rubrik": "“Anthropic Has Lost the Plot” Over a Hidden Claude Desktop Test, per Gary Marcus. Enterprise Buyers Will Notice",
+   "lank": "https://www.tikr.com/blog/anthropic-has-lost-the-plot-over-a-hidden-claude-desktop-test-per-gary-marcus-enterprise-buyers-will-notice?ref=yahoofinance&tlnk=yf-261229-hfrrgj5h",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-29",
+   "rubrik": "Anthropic Removes Claude Fraud Prevention Test After Privacy Concerns",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/anthropic-removes-claude-fraud-prevention-100108310.html",
+   "kalla": "MT Newswires"
   }
  ]
 }
