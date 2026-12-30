@@ -1,21 +1,17 @@
 {
- "hamtad": "2026-12-30T02:13:15+00:00",
+ "hamtad": "2026-12-30T08:08:28+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
    "valuta": "USD",
-   "datum": "2026-12-28",
-   "stangning": 3.13,
-   "foregaende_datum": "2026-12-24",
-   "foregaende_stangning": 3.15,
-   "forandring_pct": -0.63,
+   "datum": "2026-12-29",
+   "stangning": 3.23,
+   "foregaende_datum": "2026-12-28",
+   "foregaende_stangning": 3.13,
+   "forandring_pct": 3.19,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 2.63
-    },
     {
      "datum": "2026-12-15",
      "stangning": 2.6
@@ -51,24 +47,24 @@
     {
      "datum": "2026-12-28",
      "stangning": 3.13
+    },
+    {
+     "datum": "2026-12-29",
+     "stangning": 3.23
     }
    ],
    "namn": "Alvotech"
   },
   "ASTS": {
    "valuta": "USD",
-   "datum": "2026-12-28",
-   "stangning": 26.5,
-   "foregaende_datum": "2026-12-24",
-   "foregaende_stangning": 27.83,
-   "forandring_pct": -4.78,
+   "datum": "2026-12-29",
+   "stangning": 26.47,
+   "foregaende_datum": "2026-12-28",
+   "foregaende_stangning": 26.5,
+   "forandring_pct": -0.11,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 23.43
-    },
     {
      "datum": "2026-12-15",
      "stangning": 22.98
@@ -104,24 +100,24 @@
     {
      "datum": "2026-12-28",
      "stangning": 26.5
+    },
+    {
+     "datum": "2026-12-29",
+     "stangning": 26.47
     }
    ],
    "namn": "AST SpaceMobile"
   },
   "NVDA": {
    "valuta": "USD",
-   "datum": "2026-12-28",
-   "stangning": 141.85,
-   "foregaende_datum": "2026-12-24",
-   "foregaende_stangning": 141.83,
-   "forandring_pct": 0.01,
+   "datum": "2026-12-29",
+   "stangning": 140.11,
+   "foregaende_datum": "2026-12-28",
+   "foregaende_stangning": 141.85,
+   "forandring_pct": -1.23,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 123.62
-    },
     {
      "datum": "2026-12-15",
      "stangning": 119.22
@@ -157,24 +153,24 @@
     {
      "datum": "2026-12-28",
      "stangning": 141.85
+    },
+    {
+     "datum": "2026-12-29",
+     "stangning": 140.11
     }
    ],
    "namn": "NVIDIA"
   },
   "PSNY": {
    "valuta": "USD",
-   "datum": "2026-12-28",
-   "stangning": 2.12,
-   "foregaende_datum": "2026-12-24",
-   "foregaende_stangning": 2.23,
-   "forandring_pct": -4.93,
+   "datum": "2026-12-29",
+   "stangning": 2.0,
+   "foregaende_datum": "2026-12-28",
+   "foregaende_stangning": 2.12,
+   "forandring_pct": -5.66,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 2.11
-    },
     {
      "datum": "2026-12-15",
      "stangning": 2.11
@@ -210,24 +206,24 @@
     {
      "datum": "2026-12-28",
      "stangning": 2.12
+    },
+    {
+     "datum": "2026-12-29",
+     "stangning": 2.0
     }
    ],
    "namn": "Polestar"
   },
   "SPCX": {
    "valuta": "USD",
-   "datum": "2026-12-28",
-   "stangning": 154.47,
-   "foregaende_datum": "2026-12-24",
-   "foregaende_stangning": 155.15,
-   "forandring_pct": -0.44,
+   "datum": "2026-12-29",
+   "stangning": 154.5,
+   "foregaende_datum": "2026-12-28",
+   "foregaende_stangning": 154.47,
+   "forandring_pct": 0.02,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 146.95
-    },
     {
      "datum": "2026-12-15",
      "stangning": 149.25
@@ -263,24 +259,24 @@
     {
      "datum": "2026-12-28",
      "stangning": 154.47
+    },
+    {
+     "datum": "2026-12-29",
+     "stangning": 154.5
     }
    ],
    "namn": "SpaceX"
   },
   "TSLA": {
    "valuta": "USD",
-   "datum": "2026-12-28",
-   "stangning": 385.83,
-   "foregaende_datum": "2026-12-24",
-   "foregaende_stangning": 393.52,
-   "forandring_pct": -1.95,
+   "datum": "2026-12-29",
+   "stangning": 384.24,
+   "foregaende_datum": "2026-12-28",
+   "foregaende_stangning": 385.83,
+   "forandring_pct": -0.41,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 362.57
-    },
     {
      "datum": "2026-12-15",
      "stangning": 366.18
@@ -316,24 +312,24 @@
     {
      "datum": "2026-12-28",
      "stangning": 385.83
+    },
+    {
+     "datum": "2026-12-29",
+     "stangning": 384.24
     }
    ],
    "namn": "Tesla"
   },
   "AMD": {
    "valuta": "USD",
-   "datum": "2026-12-28",
-   "stangning": 484.13,
-   "foregaende_datum": "2026-12-24",
-   "foregaende_stangning": 481.1,
-   "forandring_pct": 0.63,
+   "datum": "2026-12-29",
+   "stangning": 476.95,
+   "foregaende_datum": "2026-12-28",
+   "foregaende_stangning": 484.13,
+   "forandring_pct": -1.48,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 408.5
-    },
     {
      "datum": "2026-12-15",
      "stangning": 415.79
@@ -369,24 +365,24 @@
     {
      "datum": "2026-12-28",
      "stangning": 484.13
+    },
+    {
+     "datum": "2026-12-29",
+     "stangning": 476.95
     }
    ],
    "namn": "AMD"
   },
   "ANT": {
    "valuta": "USD",
-   "datum": "2026-12-28",
-   "stangning": 154.16,
-   "foregaende_datum": "2026-12-24",
-   "foregaende_stangning": 157.05,
-   "forandring_pct": -1.84,
+   "datum": "2026-12-29",
+   "stangning": 150.34,
+   "foregaende_datum": "2026-12-28",
+   "foregaende_stangning": 154.16,
+   "forandring_pct": -2.48,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 123.21
-    },
     {
      "datum": "2026-12-15",
      "stangning": 129.22
@@ -422,6 +418,10 @@
     {
      "datum": "2026-12-28",
      "stangning": 154.16
+    },
+    {
+     "datum": "2026-12-29",
+     "stangning": 150.34
     }
    ],
    "namn": "Anthropic"
@@ -434,7 +434,7 @@
    "foregaende_stangning": 353.2,
    "forandring_pct": -0.17,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-30",
    "historik": [
     {
      "datum": "2026-12-11",
@@ -487,7 +487,7 @@
    "foregaende_stangning": 353.2,
    "forandring_pct": -0.14,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-30",
    "historik": [
     {
      "datum": "2026-12-11",
@@ -540,7 +540,7 @@
    "foregaende_stangning": 9.41,
    "forandring_pct": -1.53,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-30",
    "historik": [
     {
      "datum": "2026-12-11",
@@ -593,7 +593,7 @@
    "foregaende_stangning": 273.95,
    "forandring_pct": 3.39,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-30",
    "historik": [
     {
      "datum": "2026-12-11",
@@ -640,18 +640,14 @@
   },
   "^OMX": {
    "valuta": "SEK",
-   "datum": "2026-12-28",
-   "stangning": 3377.1001,
-   "foregaende_datum": "2026-12-23",
-   "foregaende_stangning": 3364.9099,
-   "forandring_pct": 0.36,
+   "datum": "2026-12-29",
+   "stangning": 3380.52,
+   "foregaende_datum": "2026-12-28",
+   "foregaende_stangning": 3377.1001,
+   "forandring_pct": 0.1,
    "slutkurs": true,
-   "pagaende_datum": null,
+   "pagaende_datum": "2026-12-30",
    "historik": [
-    {
-     "datum": "2026-12-11",
-     "stangning": 3287.9399
-    },
     {
      "datum": "2026-12-14",
      "stangning": 3291.6101
@@ -687,6 +683,10 @@
     {
      "datum": "2026-12-28",
      "stangning": 3377.1001
+    },
+    {
+     "datum": "2026-12-29",
+     "stangning": 3380.52
     }
    ],
    "namn": "OMXS30"
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-30",
-   "stangning": 10.5543,
+   "stangning": 10.5769,
    "foregaende_datum": "2026-12-29",
    "foregaende_stangning": 10.5028,
-   "forandring_pct": 0.49,
+   "forandring_pct": 0.71,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-30",
-     "stangning": 10.5543
+     "stangning": 10.5769
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-30",
-   "stangning": 1.4984,
+   "stangning": 1.5003,
    "foregaende_datum": "2026-12-29",
    "foregaende_stangning": 1.4998,
-   "forandring_pct": -0.09,
+   "forandring_pct": 0.03,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-30",
-     "stangning": 1.4984
+     "stangning": 1.5003
     }
    ],
    "namn": "DKK/SEK"
@@ -1163,48 +1163,12 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-29",
    "rubrik": "SpaceX stock rises after seeking approval to bring Starlink-like network to the moon",
    "lank": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-seeking-approval-to-bring-starlink-like-network-to-the-moon-161004502.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?",
-   "lank": "https://finance.yahoo.com/video/did-elon-musk-just-unlock-a-secret-weapon-for-spacex-in-the-ai-arms-race-150534994.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "US dramatically expands Tesla door handle investigation to include all 5 models",
-   "lank": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
    "kalla": "Yahoo Finance"
   },
   {
@@ -1262,22 +1226,49 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
    "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "Anthropic admits undisclosed data tracking of Claude users",
-   "lank": "https://finance.yahoo.com/video/anthropic-admits-undisclosed-data-tracking-of-claude-users-141401519.html",
-   "kalla": "Yahoo Finance Video"
+   "datum": "2026-12-30",
+   "rubrik": "China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/china-says-us-chip-curbs-could-hurt-taiwan-s-chip-supply-chain-tsm-nvda-gain-overnight-in-relief-pump/cNdyromRaQT",
+   "kalla": "Stocktwits"
   },
   {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-   "lank": "https://www.fool.com/investing/2026/12/29/prediction-a-10000-investment-in-nvidia-right-now-could-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
+   "rubrik": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
+   "lank": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/",
    "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Starlink, Explained: The Engine Behind SpaceX Stock",
+   "lank": "https://www.fool.com/investing/2026/12/30/starlink-explained-the-engine-behind-spacex-stock/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Amazon sends a surprising signal to SpaceX stock investors",
+   "lank": "https://www.thestreet.com/technology/amazon-leo-falls-behind-spacex-starlink",
+   "kalla": "TheStreet"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
+   "kalla": "Stocktwits"
   },
   {
    "instrument": "Tesla",
@@ -1286,6 +1277,15 @@
    "datum": "2026-12-30",
    "rubrik": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
    "lank": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv",
    "kalla": "Stocktwits"
   }
  ]
