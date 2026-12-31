@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-31T08:10:13+00:00",
+ "hamtad": "2026-12-31T12:12:51+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -428,18 +428,14 @@
   },
   "VOLV-A.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-29",
-   "stangning": 353.0,
-   "foregaende_datum": "2026-12-28",
-   "foregaende_stangning": 352.6,
-   "forandring_pct": 0.11,
+   "datum": "2026-12-30",
+   "stangning": 353.6,
+   "foregaende_datum": "2026-12-29",
+   "foregaende_stangning": 353.0,
+   "forandring_pct": 0.17,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 343.0
-    },
     {
      "datum": "2026-12-15",
      "stangning": 336.0
@@ -475,24 +471,24 @@
     {
      "datum": "2026-12-29",
      "stangning": 353.0
+    },
+    {
+     "datum": "2026-12-30",
+     "stangning": 353.6
     }
    ],
    "namn": "Volvo A"
   },
   "VOLV-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-29",
-   "stangning": 353.6,
-   "foregaende_datum": "2026-12-28",
-   "foregaende_stangning": 352.7,
-   "forandring_pct": 0.26,
+   "datum": "2026-12-30",
+   "stangning": 354.2,
+   "foregaende_datum": "2026-12-29",
+   "foregaende_stangning": 353.6,
+   "forandring_pct": 0.17,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 342.4
-    },
     {
      "datum": "2026-12-15",
      "stangning": 335.8
@@ -528,24 +524,24 @@
     {
      "datum": "2026-12-29",
      "stangning": 353.6
+    },
+    {
+     "datum": "2026-12-30",
+     "stangning": 354.2
     }
    ],
    "namn": "Volvo B"
   },
   "VOLCAR-B.ST": {
    "valuta": "SEK",
-   "datum": "2026-12-29",
-   "stangning": 9.234,
-   "foregaende_datum": "2026-12-28",
-   "foregaende_stangning": 9.266,
-   "forandring_pct": -0.35,
+   "datum": "2026-12-30",
+   "stangning": 9.252,
+   "foregaende_datum": "2026-12-29",
+   "foregaende_stangning": 9.234,
+   "forandring_pct": 0.19,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 9.166
-    },
     {
      "datum": "2026-12-15",
      "stangning": 9.472
@@ -581,24 +577,24 @@
     {
      "datum": "2026-12-29",
      "stangning": 9.234
+    },
+    {
+     "datum": "2026-12-30",
+     "stangning": 9.252
     }
    ],
    "namn": "Volvo Cars"
   },
   "NOVO-B.CO": {
    "valuta": "DKK",
-   "datum": "2026-12-29",
-   "stangning": 282.05,
-   "foregaende_datum": "2026-12-28",
-   "foregaende_stangning": 283.25,
-   "forandring_pct": -0.42,
+   "datum": "2026-12-30",
+   "stangning": 283.2,
+   "foregaende_datum": "2026-12-29",
+   "foregaende_stangning": 282.05,
+   "forandring_pct": 0.41,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-14",
-     "stangning": 278.9
-    },
     {
      "datum": "2026-12-15",
      "stangning": 274.35
@@ -634,6 +630,10 @@
     {
      "datum": "2026-12-29",
      "stangning": 282.05
+    },
+    {
+     "datum": "2026-12-30",
+     "stangning": 283.2
     }
    ],
    "namn": "Novo Nordisk B"
@@ -694,10 +694,10 @@
   "USDSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-31",
-   "stangning": 10.6284,
+   "stangning": 10.593,
    "foregaende_datum": "2026-12-30",
    "foregaende_stangning": 10.5627,
-   "forandring_pct": 0.62,
+   "forandring_pct": 0.29,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -739,7 +739,7 @@
     },
     {
      "datum": "2026-12-31",
-     "stangning": 10.6284
+     "stangning": 10.593
     }
    ],
    "namn": "USD/SEK"
@@ -747,10 +747,10 @@
   "DKKSEK=X": {
    "valuta": "SEK",
    "datum": "2026-12-31",
-   "stangning": 1.4983,
+   "stangning": 1.4971,
    "foregaende_datum": "2026-12-30",
    "foregaende_stangning": 1.5017,
-   "forandring_pct": -0.23,
+   "forandring_pct": -0.31,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
@@ -792,7 +792,7 @@
     },
     {
      "datum": "2026-12-31",
-     "stangning": 1.4983
+     "stangning": 1.4971
     }
    ],
    "namn": "DKK/SEK"
@@ -1103,15 +1103,6 @@
    "instrument": "AST SpaceMobile",
    "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "Why Is AST SpaceMobile (ASTS) Central To A New Push To End Dead Zones?",
-   "lank": "https://finance.yahoo.com/technology/articles/why-ast-spacemobile-asts-central-180606924.html",
-   "kalla": "Simply Wall St."
-  },
-  {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
    "datum": "2026-12-30",
    "rubrik": "AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Get ASTS Stock Back to $30?",
    "lank": "https://247wallst.com/investing/2026/12/30/ast-spacemobile-is-down-7-today-and-66-this-year-as-its-carrier-deal-rally-fades-what-will-it-take-to-get-asts-stock-back-to-30/",
@@ -1134,33 +1125,6 @@
    "rubrik": "Zacks Industry Outlook Highlights Yamaha, Li Auto, Nissan Motor and Polestar Automotive",
    "lank": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-yamaha-075900812.html",
    "kalla": "Zacks"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-30",
-   "rubrik": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-   "lank": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-30",
-   "rubrik": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-   "lank": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-30",
-   "rubrik": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-   "lank": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
-   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Novo Nordisk B",
@@ -1199,22 +1163,49 @@
    "kalla": "Stocktwits"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
-   "lank": "https://www.fool.com/investing/2026/12/31/nvidia-stock-is-down-about-25-this-year-but-vanguard-s-tech-etf-is-up-about-15-here-s-my-pick/",
-   "kalla": "Motley Fool"
+   "rubrik": "Starlink Is “Sucking Up All the Oxygen,” but Carriers Need a Hedge, per Steve Grasso. Time to Buy AST SpaceMobile?",
+   "lank": "https://www.tikr.com/blog/starlink-is-sucking-up-all-the-oxygen-but-carriers-need-a-hedge-per-steve-grasso-time-to-buy-ast-spacemobile?ref=yahoofinance&tlnk=yf-261231-99fmg7h6",
+   "kalla": "TIKR"
   },
   {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html",
+   "rubrik": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+   "lank": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
+   "lank": "https://www.tikr.com/blog/michael-burry-vs-gavin-baker-nvidia-stock?ref=yahoofinance&tlnk=yf-261231-h27v5jh6",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Elon Musk Pushes Back on Report of Nvidia Giving SpaceX Special Treatment: ‘We’re Paying the Same Price as Everyone Else’",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/elon-musk-pushes-back-report-104505755.html",
    "kalla": "Benzinga"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Could SpaceX Actually Climb 49%? Or Is Stifel Totally Wrong?",
+   "lank": "https://www.tikr.com/blog/could-spacex-actually-climb-49-or-is-stifel-totally-wrong?ref=yahoofinance&tlnk=yf-261231-vcq73wq8",
+   "kalla": "TIKR"
   },
   {
    "instrument": "SpaceX",
@@ -1226,21 +1217,12 @@
    "kalla": "Motley Fool"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/spacex-shoots-for-moon-2026-final-weekly-space-race-spcx-slips-beats-echo-rdw-rklb-fly-lunr-asts/cN3GvtdRaX1",
-   "kalla": "Stocktwits"
-  },
-  {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
-   "lank": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem",
+   "rubrik": "Elon Musk’s Optimus has a customer problem Tesla can’t fix yet",
+   "lank": "https://www.thestreet.com/technology/elon-musks-optimus-has-a-customer-problem-tesla-cant-fix-yet",
    "kalla": "TheStreet"
   },
   {
@@ -1248,18 +1230,27 @@
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html",
-   "kalla": "Benzinga"
+   "rubrik": "Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/elon-musk-fires-back-anthropic-110947741.html",
+   "kalla": "GuruFocus.com"
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
-   "lank": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning",
-   "kalla": "TheStreet"
+   "rubrik": "Can Tesla Stock Fall 40%?",
+   "lank": "https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31",
+   "kalla": "Trefis"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html",
+   "kalla": "GuruFocus.com"
   },
   {
    "instrument": "AMD",
@@ -1275,18 +1266,27 @@
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
-   "lank": "https://www.fool.com/investing/2026/12/31/anthropic-jumped-13-before-joining-the-nasdaq-100-then-fell-4-2-on-day-one/",
-   "kalla": "Motley Fool"
+   "rubrik": "Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/elon-musk-fires-back-anthropic-110947741.html",
+   "kalla": "GuruFocus.com"
   },
   {
    "instrument": "Anthropic",
    "symbol": "ANT",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "After Spyware Debacle, Anthropic Makes Security Top Priority For 2027 — Bats For Legislation",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/after-spyware-debacle-anthropic-makes-security-top-priority-for-2027-bats-for-legislation/cN3GuDQRaX0",
-   "kalla": "Stocktwits"
+   "rubrik": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html",
+   "kalla": "Investing.com"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Market Chatter: Anthropic Targeted in Hacking Attack Similar to Google",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html",
+   "kalla": "MT Newswires"
   }
  ]
 }
