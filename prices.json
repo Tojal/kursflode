@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-30T11:48:20+00:00",
+ "hamtad": "2026-12-31T01:55:25+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -434,7 +434,7 @@
    "foregaende_stangning": 352.6,
    "forandring_pct": 0.11,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-30",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-14",
@@ -487,7 +487,7 @@
    "foregaende_stangning": 352.7,
    "forandring_pct": 0.26,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-30",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-14",
@@ -540,7 +540,7 @@
    "foregaende_stangning": 9.266,
    "forandring_pct": -0.35,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-30",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-14",
@@ -593,7 +593,7 @@
    "foregaende_stangning": 283.25,
    "forandring_pct": -0.42,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-30",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-14",
@@ -646,7 +646,7 @@
    "foregaende_stangning": 3377.1001,
    "forandring_pct": 0.1,
    "slutkurs": true,
-   "pagaende_datum": "2026-12-30",
+   "pagaende_datum": null,
    "historik": [
     {
      "datum": "2026-12-14",
@@ -693,18 +693,14 @@
   },
   "USDSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-30",
-   "stangning": 10.5764,
-   "foregaende_datum": "2026-12-29",
-   "foregaende_stangning": 10.5028,
-   "forandring_pct": 0.7,
+   "datum": "2026-12-31",
+   "stangning": 10.5945,
+   "foregaende_datum": "2026-12-30",
+   "foregaende_stangning": 10.5627,
+   "forandring_pct": 0.3,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-16",
-     "stangning": 10.5368
-    },
     {
      "datum": "2026-12-17",
      "stangning": 10.6499
@@ -739,25 +735,25 @@
     },
     {
      "datum": "2026-12-30",
-     "stangning": 10.5764
+     "stangning": 10.5627
+    },
+    {
+     "datum": "2026-12-31",
+     "stangning": 10.5945
     }
    ],
    "namn": "USD/SEK"
   },
   "DKKSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-30",
-   "stangning": 1.4985,
-   "foregaende_datum": "2026-12-29",
-   "foregaende_stangning": 1.4998,
-   "forandring_pct": -0.09,
+   "datum": "2026-12-31",
+   "stangning": 1.4987,
+   "foregaende_datum": "2026-12-30",
+   "foregaende_stangning": 1.5017,
+   "forandring_pct": -0.2,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-16",
-     "stangning": 1.5166
-    },
     {
      "datum": "2026-12-17",
      "stangning": 1.5204
@@ -792,7 +788,11 @@
     },
     {
      "datum": "2026-12-30",
-     "stangning": 1.4985
+     "stangning": 1.5017
+    },
+    {
+     "datum": "2026-12-31",
+     "stangning": 1.4987
     }
    ],
    "namn": "DKK/SEK"
@@ -800,16 +800,11 @@
  },
  "fonder": {
   "Avanza Zero": {
-   "datum": "2026-12-28",
-   "nav": 586.45,
-   "forandring_pct": 0.36,
+   "datum": "2026-12-29",
+   "nav": 587.03,
+   "forandring_pct": 0.1,
    "avanza_id": 41567,
    "historik": [
-    {
-     "datum": "2026-11-25",
-     "nav": 553.28,
-     "forandring_pct": -0.87
-    },
     {
      "datum": "2026-11-26",
      "nav": 564.3,
@@ -904,20 +899,20 @@
      "datum": "2026-12-28",
      "nav": 586.45,
      "forandring_pct": 0.36
+    },
+    {
+     "datum": "2026-12-29",
+     "nav": 587.03,
+     "forandring_pct": 0.1
     }
    ]
   },
   "Spiltan Aktiefond Investmentbolag": {
-   "datum": "2026-12-29",
-   "nav": 1055.56,
-   "forandring_pct": 0.06,
+   "datum": "2026-12-30",
+   "nav": 1052.73,
+   "forandring_pct": -0.27,
    "avanza_id": 325406,
    "historik": [
-    {
-     "datum": "2026-11-30",
-     "nav": 1030.91,
-     "forandring_pct": -0.04
-    },
     {
      "datum": "2026-12-01",
      "nav": 1024.46,
@@ -1012,6 +1007,11 @@
      "datum": "2026-12-29",
      "nav": 1055.56,
      "forandring_pct": 0.06
+    },
+    {
+     "datum": "2026-12-30",
+     "nav": 1052.73,
+     "forandring_pct": -0.27
     }
    ]
   }
@@ -1103,33 +1103,6 @@
    "instrument": "AST SpaceMobile",
    "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "Hennessy Sees AST SpaceMobile’s Government Business Alone at $2.4 Billion to $4.4 Billion a Year. Time to Buy?",
-   "lank": "https://www.tikr.com/blog/hennessy-sees-ast-spacemobiles-government-business-alone-at-2-4-billion-to-4-4-billion-a-year-time-to-buy?ref=yahoofinance&tlnk=yf-261228-vmggr934",
-   "kalla": "TIKR"
-  },
-  {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
-   "lank": "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-28",
-   "rubrik": "European Equities Rise in Monday Trading; Novo Nordisk's Glemway Added to Weight Watchers' Program",
-   "lank": "https://finance.yahoo.com/markets/stocks/articles/european-equities-rise-monday-trading-170235371.html",
-   "kalla": "MT Newswires"
-  },
-  {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
    "datum": "2026-12-29",
    "rubrik": "Why Is AST SpaceMobile (ASTS) Central To A New Push To End Dead Zones?",
    "lank": "https://finance.yahoo.com/technology/articles/why-ast-spacemobile-asts-central-180606924.html",
@@ -1145,40 +1118,31 @@
    "kalla": "Trefis"
   },
   {
-   "instrument": "AMD",
-   "symbol": "AMD",
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-   "lank": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-29",
-   "rubrik": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-   "lank": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
-   "kalla": "Investing.com"
+   "datum": "2026-12-30",
+   "rubrik": "AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Get ASTS Stock Back to $30?",
+   "lank": "https://247wallst.com/investing/2026/12/30/ast-spacemobile-is-down-7-today-and-66-this-year-as-its-carrier-deal-rally-fades-what-will-it-take-to-get-asts-stock-back-to-30/",
+   "kalla": "24/7 Wall St."
   },
   {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/nvidia-anthropic-face-new-threats-in-2027-says-jeff-park-but-crypto-is-set-for-a-great-comeback/cNdyDIyRaQ9",
-   "kalla": "Stocktwits"
+   "rubrik": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+   "lank": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
-   "lank": "https://www.fool.com/investing/2026/12/30/jim-cramer-just-called-these-2-artificial-intelligence-ai-stocks-generational-companies-nvidia-wasn-t-one-of-them/",
-   "kalla": "Motley Fool"
+   "rubrik": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+   "lank": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Polestar",
@@ -1194,90 +1158,144 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa",
-   "kalla": "Stocktwits"
+   "rubrik": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+   "lank": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "SpaceX Just Made History. The Stock Will Do This in 2027, According to Wall Street.",
-   "lank": "https://www.fool.com/investing/2026/12/30/spacex-made-history-stock-do-this-2027-wall-street/",
-   "kalla": "Motley Fool"
+   "rubrik": "Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow",
+   "lank": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "Starlink, Explained: The Engine Behind SpaceX Stock",
-   "lank": "https://www.fool.com/investing/2026/12/30/starlink-explained-the-engine-behind-spacex-stock/",
-   "kalla": "Motley Fool"
+   "rubrik": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
+   "lank": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa",
-   "kalla": "Stocktwits"
+   "rubrik": "Tesla is headed for its biggest annual stock decline since 2022",
+   "lank": "https://finance.yahoo.com/technology/article/tesla-is-headed-for-its-biggest-annual-stock-decline-since-2022-153234891.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "“BYD and Geely Caught Up” After Tesla Sold in China. Nvidia’s China Push Risks the Same Ending",
-   "lank": "https://www.tikr.com/blog/byd-and-geely-caught-up-after-tesla-sold-in-china-nvidias-china-push-risks-the-same-ending?ref=yahoofinance&tlnk=yf-261230-jgvppqrw",
-   "kalla": "TIKR"
+   "rubrik": "Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow",
+   "lank": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html",
+   "kalla": "Yahoo Finance Video"
   },
   {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-   "kalla": "Stocktwits"
+   "rubrik": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
+   "lank": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years",
-   "lank": "https://www.fool.com/investing/2026/12/30/prediction-a-usd1-000-investment-in-amd-stock-will-be-worth-this-much-in-5-years/",
+   "rubrik": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+   "lank": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/",
    "kalla": "Motley Fool"
   },
   {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
+   "instrument": "AMD",
+   "symbol": "AMD",
    "typ": "Nyhet",
    "datum": "2026-12-30",
-   "rubrik": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/nvidia-anthropic-face-new-threats-in-2027-says-jeff-park-but-crypto-is-set-for-a-great-comeback/cNdyDIyRaQ9",
-   "kalla": "Stocktwits"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-30",
-   "rubrik": "CIFR Stock’s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/cifr-stock-anthropic-rally-fades-insider-sales-rising-data-center-costs/cNdyHjZRaQe",
-   "kalla": "Stocktwits"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-30",
-   "rubrik": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027.",
-   "lank": "https://www.fool.com/investing/2026/12/30/openai-burned-13-billion-last-quarter-and-missed-its-targets-here-s-what-it-means-for-anthropic-in-2027/",
+   "rubrik": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+   "lank": "https://www.fool.com/investing/2026/12/30/amd-stock-has-beaten-nvidia-stock-this-year-can-it-crush-its-rival-once-again-in-2027/",
    "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
+   "lank": "https://www.tikr.com/blog/the-china-bill-stops-almost-any-export-of-any-advanced-microchip-nvidia-holders-should-model-china-at-zero?ref=yahoofinance&tlnk=yf-261230-8m8pp424",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+   "lank": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Anthropic scrambles to win back trust after Claude app test",
+   "lank": "https://www.thestreet.com/investing/stocks/anthropic-scrambles-to-win-back-trust-after-claude-app-test",
+   "kalla": "TheStreet"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Why Novo Nordisk (NVO) Dipped More Than Broader Market Today",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/why-novo-nordisk-nvo-dipped-214504375.html",
+   "kalla": "Zacks"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Forget Novo Nordisk. This Weight Loss Stock Is the Smarter Buy Heading Into 2027.",
+   "lank": "https://www.fool.com/investing/2026/12/30/forget-novo-nordisk-this-weight-loss-stock-is-the-smarter-buy-heading-into-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Novo Nordisk Lost Its Crown, Launched a Pill, and Everyone Left—I Can’t Stop Buying",
+   "lank": "https://247wallst.com/investing/2026/12/30/novo-nordisk-lost-its-crown-launched-a-pill-and-everyone-left-i-cant-stop-buying/",
+   "kalla": "24/7 Wall St."
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Nvidia-linked stock hits 52-week high despite declining revenue",
+   "lank": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
+   "kalla": "TheStreet"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
+   "lank": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
+   "kalla": "TIKR"
   }
  ]
 }
