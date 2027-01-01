@@ -1,5 +1,5 @@
 {
- "hamtad": "2027-01-01T08:39:22+00:00",
+ "hamtad": "2027-01-01T12:42:35+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -1136,24 +1136,6 @@
    "kalla": "24/7 Wall St."
   },
   {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "The $1 Trillion Satellite Opportunity Behind ASTS",
-   "lank": "https://247wallst.com/investing/2026/12/31/the-1-trillion-satellite-opportunity-behind-asts/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "Tesla debuts Optimus V3 in action",
-   "lank": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1199,15 +1181,6 @@
    "kalla": "Yahoo Finance Video"
   },
   {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "Anthropic stock is off to the best start of any giant US IPO since 1999",
-   "lank": "https://finance.yahoo.com/markets/article/anthropic-stock-is-off-to-the-best-start-of-any-giant-us-ipo-since-1999-150812910.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "Novo Nordisk B",
    "symbol": "NOVO-B.CO",
    "typ": "Nyhet",
@@ -1226,48 +1199,66 @@
    "kalla": "Insider Monkey"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
    "typ": "Nyhet",
    "datum": "2027-01-01",
-   "rubrik": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
-   "kalla": "Benzinga"
+   "rubrik": "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled",
+   "lank": "https://www.trefis.com/stock/asts/articles/640675/what-matters-now-for-asts-stock/2026-12-31",
+   "kalla": "Trefis"
   },
   {
    "instrument": "NVIDIA",
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2027-01-01",
-   "rubrik": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html",
-   "kalla": "Benzinga"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "Is SpaceX Worth $2.1 Trillion? 1 Reason Why It Is.",
-   "lank": "https://www.fool.com/investing/2027/01/01/is-spacex-worth-usd2-1-trillion-1-reason-why-it-is/",
+   "rubrik": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027.",
+   "lank": "https://www.fool.com/investing/2027/01/01/alphabet-could-make-as-many-ai-chips-as-nvidia-next-year-heres-what-that-could-mean-for-nvidia-stock-in-2027/",
    "kalla": "Motley Fool"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2027-01-01",
-   "rubrik": "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’",
-   "lank": "https://finance.yahoo.com/technology/articles/elon-musk-starlink-getting-too-003004334.html",
-   "kalla": "Benzinga"
+   "rubrik": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027",
+   "lank": "https://www.tikr.com/blog/forget-google-broadcom-is-the-real-winner-if-googles-tpus-match-nvidias-chip-volumes-in-2027?ref=yahoofinance&tlnk=yf-270101-j6ff5wxp",
+   "kalla": "TIKR"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2027-01-01",
-   "rubrik": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-   "lank": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
+   "rubrik": "Why SpaceX Investors Could Make Sense of ETFs",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/why-spacex-investors-could-sense-120724105.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2027-01-01",
+   "rubrik": "Robinhood Is the Broker Behind Trump Accounts, Now at $13 Billion After Musk’s SpaceX Gift",
+   "lank": "https://www.tikr.com/blog/robinhood-is-the-broker-behind-trump-accounts-now-at-13-billion-after-musks-spacex-gift?ref=yahoofinance&tlnk=yf-270101-f8r3rfjq",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2027-01-01",
+   "rubrik": "SpaceX Is Building Itself “Into the Next Biggest Hyperscaler,” per Dan Ives. Jim Chanos Sees a Neocloud. Who’s Right?",
+   "lank": "https://www.tikr.com/blog/spacex-is-building-itself-into-the-next-biggest-hyperscaler-per-dan-ives-jim-chanos-sees-a-neocloud-whos-right?ref=yahoofinance&tlnk=yf-270101-48973mg9",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2027-01-01",
+   "rubrik": "Is a $29,990 Cybercab a Better Investment Than $29,990 of Tesla Stock?",
+   "lank": "https://www.fool.com/investing/2027/01/01/is-a-29990-cybercab-a-better-investment-than-29990-of-tesla-stock/",
    "kalla": "Motley Fool"
   },
   {
@@ -1278,6 +1269,15 @@
    "rubrik": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
    "lank": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html",
    "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2027-01-01",
+   "rubrik": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+   "lank": "https://www.fool.com/investing/2027/01/01/openai-anthropic-and-meta-just-went-all-in-on-voice-ai-here-s-what-that-means-for-soundhound-ai-in-2027/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "Novo Nordisk B",
