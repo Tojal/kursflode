@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-31T12:12:51+00:00",
+ "hamtad": "2027-01-01T02:06:45+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -693,18 +693,14 @@
   },
   "USDSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-31",
-   "stangning": 10.593,
-   "foregaende_datum": "2026-12-30",
-   "foregaende_stangning": 10.5627,
-   "forandring_pct": 0.29,
+   "datum": "2027-01-01",
+   "stangning": 10.6584,
+   "foregaende_datum": "2026-12-31",
+   "foregaende_stangning": 10.5877,
+   "forandring_pct": 0.67,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-17",
-     "stangning": 10.6499
-    },
     {
      "datum": "2026-12-18",
      "stangning": 10.5427
@@ -739,25 +735,25 @@
     },
     {
      "datum": "2026-12-31",
-     "stangning": 10.593
+     "stangning": 10.5877
+    },
+    {
+     "datum": "2027-01-01",
+     "stangning": 10.6584
     }
    ],
    "namn": "USD/SEK"
   },
   "DKKSEK=X": {
    "valuta": "SEK",
-   "datum": "2026-12-31",
-   "stangning": 1.4971,
-   "foregaende_datum": "2026-12-30",
-   "foregaende_stangning": 1.5017,
-   "forandring_pct": -0.31,
+   "datum": "2027-01-01",
+   "stangning": 1.5009,
+   "foregaende_datum": "2026-12-31",
+   "foregaende_stangning": 1.5008,
+   "forandring_pct": 0.01,
    "slutkurs": true,
    "pagaende_datum": null,
    "historik": [
-    {
-     "datum": "2026-12-17",
-     "stangning": 1.5204
-    },
     {
      "datum": "2026-12-18",
      "stangning": 1.5132
@@ -792,7 +788,11 @@
     },
     {
      "datum": "2026-12-31",
-     "stangning": 1.4971
+     "stangning": 1.5008
+    },
+    {
+     "datum": "2027-01-01",
+     "stangning": 1.5009
     }
    ],
    "namn": "DKK/SEK"
@@ -1100,24 +1100,6 @@
    "kalla": "Yahoo Finance"
   },
   {
-   "instrument": "AST SpaceMobile",
-   "symbol": "ASTS",
-   "typ": "Nyhet",
-   "datum": "2026-12-30",
-   "rubrik": "AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Get ASTS Stock Back to $30?",
-   "lank": "https://247wallst.com/investing/2026/12/30/ast-spacemobile-is-down-7-today-and-66-this-year-as-its-carrier-deal-rally-fades-what-will-it-take-to-get-asts-stock-back-to-30/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2026-12-30",
-   "rubrik": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-   "lank": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
-   "kalla": "Yahoo Finance Video"
-  },
-  {
    "instrument": "Polestar",
    "symbol": "PSNY",
    "typ": "Nyhet",
@@ -1125,6 +1107,15 @@
    "rubrik": "Zacks Industry Outlook Highlights Yamaha, Li Auto, Nissan Motor and Polestar Automotive",
    "lank": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-yamaha-075900812.html",
    "kalla": "Zacks"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-30",
+   "rubrik": "Tesla stock suffers second-worst annual decline of all time",
+   "lank": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html",
+   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Novo Nordisk B",
@@ -1136,21 +1127,12 @@
    "kalla": "Zacks"
   },
   {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
+   "instrument": "AST SpaceMobile",
+   "symbol": "ASTS",
    "typ": "Nyhet",
-   "datum": "2026-12-30",
-   "rubrik": "Forget Novo Nordisk. This Weight Loss Stock Is the Smarter Buy Heading Into 2027.",
-   "lank": "https://www.fool.com/investing/2026/12/30/forget-novo-nordisk-this-weight-loss-stock-is-the-smarter-buy-heading-into-2027/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Novo Nordisk B",
-   "symbol": "NOVO-B.CO",
-   "typ": "Nyhet",
-   "datum": "2026-12-30",
-   "rubrik": "Novo Nordisk Lost Its Crown, Launched a Pill, and Everyone Left—I Can’t Stop Buying",
-   "lank": "https://247wallst.com/investing/2026/12/30/novo-nordisk-lost-its-crown-launched-a-pill-and-everyone-left-i-cant-stop-buying/",
+   "datum": "2026-12-31",
+   "rubrik": "A 65-Year-Old Who Bought 1,000 AST SpaceMobile Shares at $8 Just Watched a Space-Stock Selloff Send It Down 4%. Here’s What’s Left of His $16,000 Gain",
+   "lank": "https://247wallst.com/investing/2026/12/31/a-65-year-old-who-bought-1000-ast-spacemobile-shares-at-8-just-watched-a-space-stock-selloff-send-it-down-4-heres-whats-left-of-his-16000-gain/",
    "kalla": "24/7 Wall St."
   },
   {
@@ -1158,18 +1140,18 @@
    "symbol": "ASTS",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/spacex-shoots-for-moon-2026-final-weekly-space-race-spcx-slips-beats-echo-rdw-rklb-fly-lunr-asts/cN3GvtdRaX1",
-   "kalla": "Stocktwits"
+   "rubrik": "Sell AST SpaceMobile Near $25: Howard Marks’ Cycle Warning Flags the One Dilution Clue Most Retail Bulls Are Ignoring",
+   "lank": "https://247wallst.com/investing/2026/12/31/sell-ast-spacemobile-near-25-howard-marks-cycle-warning-flags-the-one-dilution-clue-most-retail-bulls-are-ignoring/",
+   "kalla": "24/7 Wall St."
   },
   {
    "instrument": "AST SpaceMobile",
    "symbol": "ASTS",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "Starlink Is “Sucking Up All the Oxygen,” but Carriers Need a Hedge, per Steve Grasso. Time to Buy AST SpaceMobile?",
-   "lank": "https://www.tikr.com/blog/starlink-is-sucking-up-all-the-oxygen-but-carriers-need-a-hedge-per-steve-grasso-time-to-buy-ast-spacemobile?ref=yahoofinance&tlnk=yf-261231-99fmg7h6",
-   "kalla": "TIKR"
+   "rubrik": "The $1 Trillion Satellite Opportunity Behind ASTS",
+   "lank": "https://247wallst.com/investing/2026/12/31/the-1-trillion-satellite-opportunity-behind-asts/",
+   "kalla": "24/7 Wall St."
   },
   {
    "instrument": "NVIDIA",
@@ -1185,108 +1167,135 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
-   "lank": "https://www.tikr.com/blog/michael-burry-vs-gavin-baker-nvidia-stock?ref=yahoofinance&tlnk=yf-261231-h27v5jh6",
-   "kalla": "TIKR"
+   "rubrik": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "lank": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/",
+   "kalla": "Motley Fool"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2026-12-31",
-   "rubrik": "Elon Musk Pushes Back on Report of Nvidia Giving SpaceX Special Treatment: ‘We’re Paying the Same Price as Everyone Else’",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/elon-musk-pushes-back-report-104505755.html",
+   "rubrik": "Shots Fired: “There Is No Satellite Competitor,” Says Verizon’s CEO. Is He Underestimating Starlink?",
+   "lank": "https://www.tikr.com/blog/shots-fired-there-is-no-satellite-competitor-says-verizons-ceo-is-he-underestimating-starlink?ref=yahoofinance&tlnk=yf-261231-jxg7qvxq",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Tesla debuts Optimus V3 in action",
+   "lank": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
+   "lank": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+   "lank": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+   "lank": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3",
+   "kalla": "TIKR"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Anthropic's privacy problem just hit Wall Street",
+   "lank": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Anthropic ends 2026 with a sell-off but remains the AI company to beat",
+   "lank": "https://finance.yahoo.com/video/anthropic-ends-2026-with-a-sell-off-but-remains-the-ai-company-to-beat-211229136.html",
+   "kalla": "Yahoo Finance Video"
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Anthropic stock is off to the best start of any giant US IPO since 1999",
+   "lank": "https://finance.yahoo.com/markets/article/anthropic-stock-is-off-to-the-best-start-of-any-giant-us-ipo-since-1999-150812910.html",
+   "kalla": "Yahoo Finance"
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "What Is Novo Nordisk (NVO) Signaling With Its Higher 2026 Guidance?",
+   "lank": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-nvo-signaling-higher-210836784.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "Novo Nordisk B",
+   "symbol": "NOVO-B.CO",
+   "typ": "Nyhet",
+   "datum": "2026-12-31",
+   "rubrik": "Here’s Why GreensKeeper Asset Management Exited Novo Nordisk A/S (NVO)",
+   "lank": "https://finance.yahoo.com/markets/stocks/articles/why-greenskeeper-asset-management-exited-165307439.html",
+   "kalla": "Insider Monkey"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2027-01-01",
+   "rubrik": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+   "lank": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2027-01-01",
+   "rubrik": "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’",
+   "lank": "https://finance.yahoo.com/technology/articles/elon-musk-starlink-getting-too-003004334.html",
    "kalla": "Benzinga"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "Could SpaceX Actually Climb 49%? Or Is Stifel Totally Wrong?",
-   "lank": "https://www.tikr.com/blog/could-spacex-actually-climb-49-or-is-stifel-totally-wrong?ref=yahoofinance&tlnk=yf-261231-vcq73wq8",
-   "kalla": "TIKR"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "2 Customers Brought In More Than Half of SpaceX's Revenue Last Quarter",
-   "lank": "https://www.fool.com/investing/2026/12/31/2-customers-brought-in-more-than-half-of-spacex-s-revenue-last-quarter/",
+   "datum": "2027-01-01",
+   "rubrik": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+   "lank": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
    "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "Elon Musk’s Optimus has a customer problem Tesla can’t fix yet",
-   "lank": "https://www.thestreet.com/technology/elon-musks-optimus-has-a-customer-problem-tesla-cant-fix-yet",
-   "kalla": "TheStreet"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/elon-musk-fires-back-anthropic-110947741.html",
-   "kalla": "GuruFocus.com"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "Can Tesla Stock Fall 40%?",
-   "lank": "https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31",
-   "kalla": "Trefis"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html",
-   "kalla": "GuruFocus.com"
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
-   "lank": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK",
-   "kalla": "Stocktwits"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/elon-musk-fires-back-anthropic-110947741.html",
-   "kalla": "GuruFocus.com"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html",
-   "kalla": "Investing.com"
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2026-12-31",
-   "rubrik": "Market Chatter: Anthropic Targeted in Hacking Attack Similar to Google",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/market-chatter-anthropic-targeted-hacking-092437153.html",
-   "kalla": "MT Newswires"
   }
  ]
 }
