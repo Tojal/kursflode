@@ -1,5 +1,5 @@
 {
- "hamtad": "2027-01-02T07:58:40+00:00",
+ "hamtad": "2027-01-02T11:23:11+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -1145,15 +1145,6 @@
    "kalla": "Trefis"
   },
   {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
-   "kalla": "Fortune"
-  },
-  {
    "instrument": "Tesla",
    "symbol": "TSLA",
    "typ": "Nyhet",
@@ -1163,24 +1154,6 @@
    "kalla": "BeInCrypto"
   },
   {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "Tesla faces a looming test that could redefine its future",
-   "lank": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test",
-   "kalla": "TheStreet"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
-   "lank": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy/",
-   "kalla": "Motley Fool"
-  },
-  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1188,15 +1161,6 @@
    "rubrik": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
    "lank": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/",
    "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
-   "lank": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr",
-   "kalla": "TIKR"
   },
   {
    "instrument": "Anthropic",
@@ -1215,15 +1179,6 @@
    "rubrik": "What Is Anthropic (ANT) Signaling By Slowing AI Development For Security?",
    "lank": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-signaling-slowing-ai-210722986.html",
    "kalla": "Simply Wall St."
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "“People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop",
-   "lank": "https://www.tikr.com/blog/people-are-declauding-terawulf-has-19-billion-riding-on-anthropic-after-anthropics-6-drop?ref=yahoofinance&tlnk=yf-270101-v68rw2mp",
-   "kalla": "TIKR"
   },
   {
    "instrument": "Novo Nordisk B",
@@ -1248,17 +1203,8 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2027-01-02",
-   "rubrik": "US restricts China's access to AI chips following Nvidia scandal",
-   "lank": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
-   "kalla": "Reuters"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2027-01-02",
-   "rubrik": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027",
-   "lank": "https://www.fool.com/investing/2027/01/02/prediction-jensen-huang-will-be-out-as-nvidia-s-ceo-again-by-the-end-of-2027/",
+   "rubrik": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell",
+   "lank": "https://www.fool.com/investing/2027/01/02/2-reasons-to-buy-nvidia-stock-in-the-new-year-and-1-reason-to-sell/",
    "kalla": "Motley Fool"
   },
   {
@@ -1266,8 +1212,17 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2027-01-02",
-   "rubrik": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
-   "lank": "https://www.fool.com/investing/2027/01/01/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-after-a-down-year/",
+   "rubrik": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+   "lank": "https://www.fool.com/investing/2027/01/02/nvidia-stock-investors-got-great-news-wall-street/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger.",
+   "lank": "https://www.fool.com/investing/2027/01/02/will-nvidia-stock-get-back-to-240-in-2027-this-wall-street-analyst-says-think-bigger/",
    "kalla": "Motley Fool"
   },
   {
@@ -1275,18 +1230,72 @@
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2027-01-02",
-   "rubrik": "Elon Musk Says Starship Will Enable ‘Radical Breakthroughs’ in Space Exploration, Calls Rivals’ Goals ‘Simply Too Low’",
-   "lank": "https://finance.yahoo.com/technology/articles/elon-musk-says-starship-enable-033006813.html",
-   "kalla": "Benzinga"
+   "rubrik": "Musk needs new plan for Tesla after SpaceX mega-deal collapses",
+   "lank": "https://uk.finance.yahoo.com/news/musk-needs-plan-tesla-spacex-110000421.html",
+   "kalla": "The Telegraph"
   },
   {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
    "datum": "2027-01-02",
-   "rubrik": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
-   "lank": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html",
-   "kalla": "Benzinga"
+   "rubrik": "Wall Street Thinks SpaceX Is a Buy at $150. Here's Why I'm Not So Sure.",
+   "lank": "https://www.fool.com/investing/2027/01/02/wall-street-thinks-spacex-is-a-buy-at-150-heres-why-im-not-so-sure/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+   "lank": "https://www.fool.com/investing/2027/01/02/anthropic-vs-spacex-which-2026-ipo-is-the-best-pick-for-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "Musk needs new plan for Tesla after SpaceX mega-deal collapses",
+   "lank": "https://uk.finance.yahoo.com/news/musk-needs-plan-tesla-spacex-110000421.html",
+   "kalla": "The Telegraph"
+  },
+  {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "Gary Black Compares Tesla Bulls To Titanic Captain, Says Robotaxi Success Isn't Enough To Save TSLA Stock — 'Never Saw The Giant Iceberg'",
+   "lank": "https://stocktwits.com/news-articles/markets/equity/gary-black-tesla-bulls-titanic-captain-robotaxi-not-enough-save-tsla-stock/cAuXvAyRaW0",
+   "kalla": "Stocktwits"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "Prediction: AMD Will Be a $1 Trillion Company in 2027",
+   "lank": "https://www.fool.com/investing/2027/01/02/prediction-amd-will-be-a-usd1-trillion-company-in-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "AMD",
+   "symbol": "AMD",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "3 US AI Infrastructure Stocks as Marvell, Cadence and AMD Face a Strong Dollar",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-090722406.html",
+   "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+   "lank": "https://www.fool.com/investing/2027/01/02/anthropic-vs-spacex-which-2026-ipo-is-the-best-pick-for-2027/",
+   "kalla": "Motley Fool"
   }
  ]
 }
