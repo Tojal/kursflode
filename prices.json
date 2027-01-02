@@ -1,5 +1,5 @@
 {
- "hamtad": "2027-01-02T02:12:14+00:00",
+ "hamtad": "2027-01-02T07:58:40+00:00",
  "kalla": "Yahoo Finance via yfinance; fonder från Avanza",
  "kurser": {
   "ALVO": {
@@ -1145,24 +1145,6 @@
    "kalla": "Trefis"
   },
   {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-   "lank": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
-   "instrument": "NVIDIA",
-   "symbol": "NVDA",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
-   "lank": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/",
-   "kalla": "Motley Fool"
-  },
-  {
    "instrument": "SpaceX",
    "symbol": "SPCX",
    "typ": "Nyhet",
@@ -1170,33 +1152,6 @@
    "rubrik": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
    "lank": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
    "kalla": "Fortune"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "SpaceX Celebrates “Five Starship Flights” in 2026. UBS’s $230 Target Needs 1,500 a Year by 2031",
-   "lank": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j",
-   "kalla": "TIKR"
-  },
-  {
-   "instrument": "SpaceX",
-   "symbol": "SPCX",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "Is SpaceX Stock a Buy Below $160?",
-   "lank": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/",
-   "kalla": "Motley Fool"
-  },
-  {
-   "instrument": "Tesla",
-   "symbol": "TSLA",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-   "lank": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
-   "kalla": "Yahoo Finance"
   },
   {
    "instrument": "Tesla",
@@ -1217,6 +1172,15 @@
    "kalla": "TheStreet"
   },
   {
+   "instrument": "Tesla",
+   "symbol": "TSLA",
+   "typ": "Nyhet",
+   "datum": "2027-01-01",
+   "rubrik": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
+   "lank": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy/",
+   "kalla": "Motley Fool"
+  },
+  {
    "instrument": "AMD",
    "symbol": "AMD",
    "typ": "Nyhet",
@@ -1235,24 +1199,6 @@
    "kalla": "TIKR"
   },
   {
-   "instrument": "AMD",
-   "symbol": "AMD",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
-   "lank": "https://247wallst.com/investing/2027/01/01/amd-is-now-bigger-than-micron-which-earns-17-times-as-much/",
-   "kalla": "24/7 Wall St."
-  },
-  {
-   "instrument": "Anthropic",
-   "symbol": "ANT",
-   "typ": "Nyhet",
-   "datum": "2027-01-01",
-   "rubrik": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-   "lank": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
-   "kalla": "Yahoo Finance"
-  },
-  {
    "instrument": "Anthropic",
    "symbol": "ANT",
    "typ": "Nyhet",
@@ -1269,6 +1215,15 @@
    "rubrik": "What Is Anthropic (ANT) Signaling By Slowing AI Development For Security?",
    "lank": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-signaling-slowing-ai-210722986.html",
    "kalla": "Simply Wall St."
+  },
+  {
+   "instrument": "Anthropic",
+   "symbol": "ANT",
+   "typ": "Nyhet",
+   "datum": "2027-01-01",
+   "rubrik": "“People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop",
+   "lank": "https://www.tikr.com/blog/people-are-declauding-terawulf-has-19-billion-riding-on-anthropic-after-anthropics-6-drop?ref=yahoofinance&tlnk=yf-270101-v68rw2mp",
+   "kalla": "TIKR"
   },
   {
    "instrument": "Novo Nordisk B",
@@ -1293,9 +1248,45 @@
    "symbol": "NVDA",
    "typ": "Nyhet",
    "datum": "2027-01-02",
-   "rubrik": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
-   "lank": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html",
-   "kalla": "Simply Wall St."
+   "rubrik": "US restricts China's access to AI chips following Nvidia scandal",
+   "lank": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
+   "kalla": "Reuters"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027",
+   "lank": "https://www.fool.com/investing/2027/01/02/prediction-jensen-huang-will-be-out-as-nvidia-s-ceo-again-by-the-end-of-2027/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "NVIDIA",
+   "symbol": "NVDA",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+   "lank": "https://www.fool.com/investing/2027/01/01/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-after-a-down-year/",
+   "kalla": "Motley Fool"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "Elon Musk Says Starship Will Enable ‘Radical Breakthroughs’ in Space Exploration, Calls Rivals’ Goals ‘Simply Too Low’",
+   "lank": "https://finance.yahoo.com/technology/articles/elon-musk-says-starship-enable-033006813.html",
+   "kalla": "Benzinga"
+  },
+  {
+   "instrument": "SpaceX",
+   "symbol": "SPCX",
+   "typ": "Nyhet",
+   "datum": "2027-01-02",
+   "rubrik": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
+   "lank": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html",
+   "kalla": "Benzinga"
   }
  ]
 }
